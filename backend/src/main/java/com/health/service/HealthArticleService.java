@@ -25,6 +25,15 @@ public interface HealthArticleService {
     HealthArticle getArticleById(Long id);
 
     /**
+     * 含已逻辑删除的文章。
+     *
+     * 只给「删除 / 恢复」这类需要看到已删数据的动作使用 —— 它们要先判断归属
+     * 才能决定有没有权限，已删的文章也必须判得出来。
+     * **不得**用于任何面向读者的接口，否则等于绕过了软删。
+     */
+    HealthArticle getArticleByIdIncludeDeleted(Long id);
+
+    /**
      * 根据ID获取文章（支持用户ID参数）
      * @param id 文章ID
      * @param userId 用户ID
@@ -112,6 +121,9 @@ public interface HealthArticleService {
      * @return 是否删除成功
      */
     boolean deleteArticle(Long id);
+
+    /** 恢复一篇被逻辑删除的文章：把 deleted_at 写回 NULL。 */
+    boolean restoreArticle(Long id);
 
     /**
      * 记录用户阅读文章

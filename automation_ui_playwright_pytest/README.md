@@ -1,6 +1,6 @@
 # UI 自动化（Playwright + Page Object）
 
-被测前端是 `front2/`（Vue 3 + Vite 5，端口 5174），共 **8 个业务域 / 38 条用例**。
+被测前端是 `front2/`（Vue 3 + Vite 5，端口 5174），共 **8 个业务域 / 47 条用例**。
 登录态走 **接口取 token 直注**（跳过 UI 登录），失败自动留截图与 trace，按周随回归跑。
 
 覆盖的业务对象：
@@ -36,7 +36,7 @@ cd ..\front2 && npm run dev
 
 ```bash
 cd automation_ui_playwright_pytest
-python -m pytest                     # 全量（38 条，约 2 分钟，含 2 条 AI 流式用例）
+python -m pytest                     # 全量（47 条，约 2 分钟，含 2 条 AI 流式用例）
 python -m pytest -m smoke            # 冒烟：不依赖模型的 7 个域（30 条，约 65s）
 python -m pytest -m weekly           # 每周回归（全部，含 AI 两条）
 python -m pytest test_cases/goal     # 单个域
@@ -59,6 +59,7 @@ allure serve artifacts/allure-results
 | `common/auth_state.py` | 接口登录拿 token、拼 `sh_session` 注入脚本、健康档案预建、越权对照组的第二个账号 |
 | `common/artifacts.py` | 截图 / trace / 页面文本留存，挂 Allure |
 | `common/cleanup.py` | **用例建的业务数据自己删**（食谱 / 文章 / 恢复原值），见第 6 节 |
+| `common/db.py` | 直连库的测试辅助：**物理清**逻辑删除留下的行、断言 `deleted_at` 这类接口层看不到的字段 |
 | `common/seed.py` | 前置数据走接口造（编辑/删除类用例只测被测动作本身） |
 | `pages/base_page.py` | POM 底座：导航、DOM 定位辅助（`.field` / `.seg` / `.chip` / toast / modal）、断言封装 |
 | `pages/*_page.py` | 一个页面一个文件，只放"怎么操作这个页面"（14 个页面对象） |
@@ -161,7 +162,7 @@ teardown 时用例可能已经清完场，最该看的那一屏没了。
 | 触发 | 跑什么 |
 |---|---|
 | push / PR（改了 UI 套件、front2、backend、database） | `-m smoke`（30 条） |
-| 每周五 23:00（北京时间，错开接口层 1 小时） | `-m weekly`（38 条） |
+| 每周五 23:00（北京时间，错开接口层 1 小时） | `-m weekly`（47 条） |
 | 手动 workflow_dispatch | 选 smoke / weekly |
 
 CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → 后端 **8081**
@@ -224,7 +225,7 @@ CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → �
 | 文章表加 `user_id`（`author` 是用户可自定义的署名，不能当归属） | `HealthArticle.java`、`schema.sql`、`database/2026-11-08_add_article_user_id.sql` |
 | publish 强制用会话里的 userId 覆盖请求体，忽略客户端传的归属 | `HealthArticleController.publishArticle` |
 | 删除权限改为「作者本人 or 管理员」 | `canDeleteArticle()` |
-| 删除前先清四张子表，再删主表（`@Transactional`） | `HealthArticleServiceImpl.deleteArticle` |
+| 删除前先清四张子表，再删主表（`@Transactional`）—— **同日被逻辑删除取代，见下一节** | `HealthArticleServiceImpl.deleteArticle` |
 | 新增 `GET /article/my`（含已下架），前端加「我的文章」页 `/my-articles` | controller + `MyArticlesView.vue` |
 
 历史数据的兼容：加列之前的文章 `user_id` 为空，权限判定里退化为
@@ -236,7 +237,45 @@ CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → �
 **归属伪造**（publish 时塞别人的 userId / 冒用别人署名，文章仍算自己）。
 这两条用例以前写不出来，因为连"归属"这个概念在库里都不存在。
 
-**缺陷 4：服务端日期依赖主机时区**（2026-11-08）
+**缺陷 4：硬删除会连坐别人的行为数据**（2026-11-08 发现，当日改为逻辑删除）
+
+写「我的文章」时顺手发现的问题，但它比缺陷 2/3 更值得记 —— 因为它不是接口坏了，
+而是**建模错了**：
+
+- 一条 `user_article_like` 同时被两端消费：按 `user_id` 查出用户的「我赞过的」，
+  按 `article_id` 数出这篇文章的 `like_count`。它有两个锚点，不是文章的私有财产
+- 上一版删除是物理删 + 先清四张子表，等于作者一点删除，就替别的用户抹掉了
+  他自己的行为痕迹 —— 而且用户侧是**静默消失**，「我的收藏」里的条目凭空不见，
+  没有任何提示
+- 误删不可挽回
+
+上一版代码注释里其实写了理由：「软删要在每个查询处补条件，漏一处等于没删干净」。
+这个理由不成立 —— 漏一处是**工程收口**问题，不是放弃软删的理由。收口方案：
+
+| 改动 | 说明 |
+| --- | --- |
+| `health_article` 加 `deleted_at`（非空即已删） | 选 datetime 而非 boolean：留删除时间才能支撑保留期策略，排查时也能看到何时删的 |
+| 删除只置 `deleted_at`，子表一行不动 | 外键永远不会被触发，缺陷 3 自然消失，不再需要「下架兜底」 |
+| **不改 `status`** | `status=0` 是「草稿」，混进去前端分不清两者，恢复时还会把草稿恢复成已发布 |
+| `findVisible()` 作为唯一公开读入口 | 审查"漏没漏"只需一条命令：`grep "healthArticleMapper.selectById"`，结果里只应出现在本人列表/管理统计/恢复/删除自身 |
+| Mapper 里四个自定义 `@Select` 手写 `deleted_at IS NULL` | `@TableLogic` 对注解 SQL **不生效**，这正是软删最经典的漏点 |
+| 新增 `PUT /article/restore/{id}` | 恢复权限与删除同源。前端「我的文章」页删除后行**不消失**，状态变「已删除」并可点恢复 |
+| 点赞/收藏/评论/阅读四个写接口加已删校验 | 只拦**新增关联**，不拦撤销 —— 文章删了之后用户仍应能清掉自己残留的记录 |
+
+用例 `test_cases/article/test_article_soft_delete.py` 9 条，分三类断言，互相不能替代：
+
+- **读接口**（列表 / 搜索 / 详情）：删了就得处处看不见。三条分别打不同 SQL 路径，
+  因为「列表看不到」推不出「详情打不开」—— 用户拿着分享链接照样能进
+- **写接口**：不能往已删文章上挂新数据，也不能用 `PUT /article/update` 把它改活
+  （软删特有的越权放大点），重复删除要幂等
+- **数据库**：`deleted_at` 真的落库了、四张子表**没有被连坐**。这两条接口层根本观测不到 ——
+  接口回 200 只证明它答应了，改回物理删也照样 200
+
+顺带一个测试卫生问题：逻辑删除的行不会自己消失，只走接口清理会让 test 库随跑批无限膨胀。
+所以 `cleanup.article` 变成两步 —— 走接口软删（顺带把「作者可删」这条权限覆盖一遍）
++ 直连库物理清（`common/db.py`）。跑完 47 条后库里 `deleted_at IS NOT NULL` 仍为 0 行。
+
+**缺陷 5：服务端日期依赖主机时区**（2026-11-08）
 前端把日期算在浏览器时区（本套用例固定 Asia/Shanghai），后端用 JVM 默认时区。
 CI runner 是 UTC，于是同一时刻前端认为"今天 = 11-08"、后端存成"11-07"，
 饮食记录按日期过滤就查不到 —— 表现为"保存成功了但列表是空的"。
@@ -246,11 +285,13 @@ CI runner 是 UTC，于是同一时刻前端认为"今天 = 11-08"、后端存�
 下一步，按性价比排序：
 
 1. 修缺陷 1（后端加 pattern 或换演示问题）—— 修完会出现 XPASS 提示。
-2. 修缺陷 4（后端固定时区）—— 修完 CI 就不必靠 `TZ` 环境变量兜。
+2. 修缺陷 5（后端固定时区）—— 修完 CI 就不必靠 `TZ` 环境变量兜。
 3. **给关键元素加 `data-testid`**。现在全靠 placeholder 和文案定位，文案一改选择器就断。
    这是可测性改进，该提给前端 —— 在简历里它比多写 20 条用例更能说明问题。
 4. 补记录域的聚合联调用例：现在只验"记录删了列表消失"，没验当日热量/BMI 跟着变。
 5. 补运营后台（`/admin`）的一套：它走独立登录（`sh_admin_session`）、独立布局，
    是唯一还没覆盖的模块。
-6. 「我的文章」页还差一条：删除后分页/计数（`total`）是否同步。
-   现在只验了列表里那一行消失。
+6. **收藏 / 点赞列表里的已删文章**，是软删之后**还没解决**的那半截：
+   `/article/collect/list` 现在直接把已删文章过滤掉了 —— 对用户来说这仍然是
+   「条目凭空消失」，只是从硬删换了个入口。要做对，得用一个能跨过软删过滤的联表查询，
+   把已删内容渲染成「该内容已删除」的占位条目。现在这条路径没有任何用例覆盖。

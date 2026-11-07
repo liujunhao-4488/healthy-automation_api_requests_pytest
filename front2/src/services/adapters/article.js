@@ -167,6 +167,10 @@ export function toArticle(be) {
     liked: !!a.liked,
     collected: !!a.collected,
     status: a.status,
+    // 已逻辑删除标记。只有「我的文章」这种本人视角会拿到已删文章，
+    // 公开列表/搜索/详情里已删内容根本不出现，所以其他页面不需要处理它。
+    deleted: !!a.deletedAt,
+    deletedAt: a.deletedAt || null,
     content: a.content || '',
     publishDate: a.publishDate,
     readTime: a.readTime || null,
@@ -298,6 +302,17 @@ export async function fetchMyArticles({ page = 1, pageSize = 50 } = {}) {
  */
 export function deleteArticle(articleId) {
   return http.del('/article/delete/' + articleId)
+}
+
+/**
+ * PUT /article/restore/{id} 把已逻辑删除的文章恢复回来。
+ *
+ * 删除是逻辑删除（只置 deleted_at，评论/点赞/收藏一行不动），所以恢复之后
+ * 那些互动数据还在，文章的 like_count、评论列表都和删除前一致 —— 不需要回填。
+ * 权限同删除：作者本人或管理员。
+ */
+export function restoreArticle(articleId) {
+  return http.put('/article/restore/' + articleId)
 }
 
 /** GET /article/detail/{id} */

@@ -70,14 +70,28 @@ class MyArticlesPage(BasePage):
     def row(self, title):
         """按标题圈定一行。
 
-        用可访问名精确匹配标题：Vue 模板渲染出来的 innerText 带换行缩进，
-        has_text 的 ^title$ 锚点匹配不上（登录页踩过同样的坑）。
+        用 `.my-title` 而不是 `get_by_role("link", name=title)`：
+        已逻辑删除的那一行标题渲染成 `<span class="my-title gone-title">`
+        （不给链接，因为详情接口对已删内容返回「不存在」），
+        用 link 角色定位会对已删行直接匹配不到 —— 而"验证已删除的行还在、
+        还能点恢复"恰恰要操作它。
+
+        has_text 是子串匹配，标题由 unique() 生成带时间戳，不会误命中别的行。
         """
-        return self.rows.filter(has=self.page.get_by_role("link", name=title, exact=True))
+        return self.rows.filter(has=self.page.locator(".my-title", has_text=title)).first
 
     def status_of(self, title):
-        """读某行的状态文案（已发布 / 已下架）。"""
+        """读某行的状态文案（已发布 / 已下架 / 已删除）。"""
         return self.row(title).locator(".my-status").inner_text().strip()
+
+    def expect_status(self, title, text, timeout=EXPECT_TIMEOUT):
+        """等某行状态文案变成指定值。
+
+        删除/恢复之后列表是就地改状态、不重新拉取，裸读 inner_text 会撞在
+        重渲染的前一帧上，所以用 expect 的重试机制等它稳定。
+        """
+        expect(self.row(title).locator(".my-status")).to_have_text(text, timeout=timeout)
+        return self
 
     # ---------------- 删除 ----------------
 
@@ -104,4 +118,18 @@ class MyArticlesPage(BasePage):
             "button", name=re.compile("^取消$")
         ).click()
         expect(self.page.locator(".overlay.open .modal")).to_be_hidden(timeout=EXPECT_TIMEOUT)
+        return self
+
+    # ---------------- 恢复 ----------------
+
+    def restore(self, title):
+        """点某行的「恢复」，撤销一次逻辑删除。
+
+        恢复按钮只在**已删除**的行上出现（未删的行是「删除」+「查看」），
+        所以能点下去本身就说明这行处于已删除态 —— 这是状态判断的间接证据，
+        断言时不必额外读一遍 class。
+
+        按钮文案在请求中是「恢复中…」，用非精确匹配兼容两种状态。
+        """
+        self.row(title).get_by_role("button", name=re.compile("恢复")).click()
         return self

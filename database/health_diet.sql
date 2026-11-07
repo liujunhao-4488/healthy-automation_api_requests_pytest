@@ -1564,6 +1564,7 @@ CREATE TABLE `health_article` (
   `comment_count` int DEFAULT '0' COMMENT '评论数',
   `publish_date` date DEFAULT NULL,
   `status` tinyint DEFAULT '1' COMMENT '状态: 0-草稿, 1-已发布',
+  `deleted_at` datetime DEFAULT NULL COMMENT '逻辑删除时间；非空即已删除，公开列表/搜索/详情都不再返回',
   `create_time` datetime DEFAULT CURRENT_TIMESTAMP,
   `update_time` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`) USING BTREE,

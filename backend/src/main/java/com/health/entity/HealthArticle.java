@@ -67,6 +67,17 @@ public class HealthArticle implements Serializable {
     @TableField("status")
     private Integer status;
 
+    /**
+     * 逻辑删除时间，非空表示已删除。
+     *
+     * 为什么不是 isDeleted 布尔：留删除时间才能支撑「保留 N 天后物理清理」，
+     * 排查时也能看到何时被删，布尔值给不了这些信息。
+     * 为什么不复用 status：status 的 0 是「草稿」，混进去前端就分不清
+     * 草稿和已删除，恢复时还会把草稿恢复成已发布。
+     */
+    @TableField("deleted_at")
+    private Date deletedAt;
+
     @TableField("create_time")
     private Date createTime;
 
@@ -197,6 +208,19 @@ public class HealthArticle implements Serializable {
 
     public void setStatus(Integer status) {
         this.status = status;
+    }
+
+    public Date getDeletedAt() {
+        return deletedAt;
+    }
+
+    public void setDeletedAt(Date deletedAt) {
+        this.deletedAt = deletedAt;
+    }
+
+    /** 是否已被逻辑删除。Service 层判重用，避免各处重复写 deletedAt != null。 */
+    public boolean isDeleted() {
+        return deletedAt != null;
     }
 
     public Date getCreateTime() {

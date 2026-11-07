@@ -17,8 +17,10 @@
 #   这是设计正确，但也意味着水平越权在页面上**无法触发**。
 #   越权是服务端该守的边界，所以这条用例直接打接口，用第二个真实账号当对照组。
 #
-# 数据卫生：文章现在能被真正删掉了（以前删不掉只能下架），
-#   所以 cleanup.article 走的是真删；用例本身也会删自己造的那篇。
+# 数据卫生：业务已改为**逻辑删除**（后端只把 deleted_at 置非空，子表一行不动），
+#   所以 cleanup.article 是两步 —— 接口软删（顺带验证「作者可删」这条权限）
+#   + 直连库物理清（收尸）。只做接口那一步的话，跑一次就在库里攒一批
+#   「UI自动化测试-...」的已删文章，比以前的硬删更难收拾。
 
 import re
 
@@ -106,18 +108,25 @@ class TestMyArticles:
             f"状态显示为 {page.status_of(title)!r}，应该是「已下架」"
         )
 
-    def test_删除自己的文章_列表和详情同步消失(
+    def test_删除后_列表标记为已删除_详情打不开(
         self, user_page, account, cleanup, unique
     ):
-        """删除的主链路，必须两段都验：
-             ① 列表里那行消失（前端状态）
-             ② 直连详情页打不开（后端真的删了）
-        只验①的话，后端返回 200 但没真删，用例照样绿 ——
-        而用户下次刷新或从收藏点进来，文章还在。
+        """删除的主链路，三段都要验：
+
+             ① 列表里那行**还在**，但状态变成「已删除」（不是消失）
+             ② 标题不再是链接（点不进详情）
+             ③ 直连详情页打不开（后端确实让它不可见了）
+
+        ① 为什么是"还在"而不是"消失"：
+          删除已改成逻辑删除，行保留是产品决策 —— 用户要能看见它、并能点恢复。
+          如果这行直接消失，那就回到了硬删语义：用户再想撤销也无处可点。
+          所以这里的断言方向和以前**相反**，是这次改造最容易被写错的地方。
+
+        ② 只验 ①③ 的话，"标题还能点、点进去报错"这种半成品实现会漏过去。
         """
         title = unique("待删除文章")
         aid = seed_article(account, title)
-        # 双保险：UI 删除万一失败，teardown 还会再删一次，不留残骸
+        # 双保险：UI 删除万一失败，teardown 还会再删一次并物理清
         cleanup.article(aid)
 
         page = MyArticlesPage(user_page).open()
@@ -126,8 +135,17 @@ class TestMyArticles:
 
         page.delete(title)
         page.toast(re.compile("删除"))
-        page.expect_title_gone(title)
 
+        # ① 行还在，状态变了
+        page.expect_title(title)
+        page.expect_status(title, "已删除")
+
+        # ② 已删行不该再有「查看」链接（详情对已删内容是「不存在」）
+        assert page.row(title).get_by_role("link").count() == 0, (
+            "已删除的行还留着链接，点进去只会看到「文章不存在」"
+        )
+
+        # ③ 后端层面确实不可见了
         ArticleDetailPage(user_page).open(aid).expect_missing()
 
     def test_取消删除_文章还在(self, user_page, account, cleanup, unique):

@@ -1,6 +1,7 @@
 package com.health.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
+import com.baomidou.mybatisplus.core.conditions.update.UpdateWrapper;
 import com.health.entity.ArticleComment;
 import com.health.entity.HealthArticle;
 import com.health.entity.UserDietPreference;
@@ -50,6 +51,10 @@ public class HealthArticleServiceImpl implements HealthArticleService {
     @Autowired
     private UserArticleCollectMapper userArticleCollectMapper;
 
+    /**
+     * 管理视角：全部文章，含草稿与已逻辑删除的。
+     * 只给运营统计用（/article/admin/collect-stats），不能拿去当公开列表。
+     */
     @Override
     public List<HealthArticle> getAllArticles() {
         return healthArticleMapper.selectList(new QueryWrapper<HealthArticle>().orderByDesc("publish_date", "create_time"));
@@ -57,12 +62,20 @@ public class HealthArticleServiceImpl implements HealthArticleService {
 
     @Override
     public HealthArticle getArticleById(Long id) {
-        return healthArticleMapper.selectById(id);
+        return findVisible(id);
     }
 
+    /**
+     * 详情。已删除与不存在一律返回 null —— 包括作者本人。
+     *
+     * 为什么作者也看不到自己已删的文章详情：链接一旦被分享出去，
+     * 「作者能看到、别人看不到」会让"已删除"变成薛定谔的状态；
+     * 作者要看自己的已删内容，入口在「我的文章」列表（带已删除标记 + 恢复按钮），
+     * 那里依赖的是 getArticlesByUserId，不走这里。
+     */
     @Override
     public HealthArticle getHealthArticleById(Long id, Long userId) {
-        return healthArticleMapper.selectById(id);
+        return findVisible(id);
     }
 
     @Override
@@ -130,13 +143,20 @@ public class HealthArticleServiceImpl implements HealthArticleService {
     @Override
     public HealthArticle updateArticle(HealthArticle article) {
         HealthArticle existing = article.getId() == null ? null : healthArticleMapper.selectById(article.getId());
-        if (existing != null) {
-            if (article.getPublishDate() == null) {
-                article.setPublishDate(existing.getPublishDate());
-            }
-            if (article.getStatus() == null) {
-                article.setStatus(existing.getStatus());
-            }
+        if (existing == null) {
+            return null;
+        }
+        // 已删除的文章不允许被 PUT 改活。否则「删除」就成了假动作：
+        // 作者删完、随手再保存一次就重新上线了。
+        // 恢复必须走 restoreArticle，那条路径有独立的权限校验，语义也明确。
+        if (existing.isDeleted()) {
+            return null;
+        }
+        if (article.getPublishDate() == null) {
+            article.setPublishDate(existing.getPublishDate());
+        }
+        if (article.getStatus() == null) {
+            article.setStatus(existing.getStatus());
         }
         if ((article.getSummary() == null || article.getSummary().trim().isEmpty()) && article.getContent() != null) {
             String content = article.getContent().trim().replaceAll("\\s+", " ");
@@ -147,16 +167,33 @@ public class HealthArticleServiceImpl implements HealthArticleService {
     }
 
     /**
-     * 删除文章（物理删除）。
+     * 逻辑删除文章：只置 deleted_at，子表一行不动。
      *
-     * 必须先清子表：article_comment / user_article_like / user_article_collect /
-     * user_read_record 四张表都以 ON DELETE RESTRICT 引用 health_article.id。
-     * 只要文章被点过一次赞、收到过一条评论、被读过一次，直接 deleteById
-     * 就会抛外键约束失败 —— 这正是「管理员也删不掉文章」的根因，
-     * 以前一直靠「下架」兜底，数据其实从未被真正清理过。
+     * ## 为什么推翻了上一版的物理删
      *
-     * 为什么物理删而不是软删：UGC 撤回的用户预期是内容彻底消失；
-     * 软删则要在每个查询处补 is_deleted 条件，漏一处就等于没删干净。
+     * 上一版是物理删 + 先清四张子表，注释里写的理由是「软删要在每个查询处补
+     * 条件，漏一处就等于没删干净」。这个理由站不住 —— 漏一处是**工程收口**
+     * 问题，靠 findVisible() 单一入口 + Mapper 里显式写 deleted_at IS NULL
+     * 就能兜住，代价是一次审查，而不是放弃软删。
+     *
+     * 而物理删的代价是真实且不可逆的产品损失：
+     *   · 一条点赞记录同时被两端引用 —— 按 user_id 是用户的「我赞过的」，
+     *     按 article_id 是这篇文章的 like_count。它有两个锚点，不是文章的
+     *     私有财产，作者无权替别人抹掉自己的行为痕迹；
+     *   · 作者删文会连带清掉别人的收藏与点赞，用户侧是**静默消失**，
+     *     连「内容已删除」的提示都没有，「我的收藏」里条目凭空不见；
+     *   · 误删不可挽回。
+     *
+     * 顺带解决的一个老问题：四张子表 ON DELETE RESTRICT 导致「管理员也删不掉
+     * 文章」（缺陷 #3）。不删主表行，外键就永远不会被触发，这个缺陷自然消失，
+     * 不再需要「下架兜底」。
+     *
+     * ## 两个刻意的选择
+     *
+     * 1）不改 status。status=0 是「草稿」，把删除态塞进这个字段会让前端分不清
+     *    两者，恢复时还会把一篇草稿恢复成已发布。
+     * 2）重复删除返回 true（幂等）。调用方关心的是「最终已删」，
+     *    不是「这次有没有真的改动一行」。
      */
     @Transactional
     @Override
@@ -164,11 +201,43 @@ public class HealthArticleServiceImpl implements HealthArticleService {
         if (id == null) {
             return false;
         }
-        articleCommentMapper.delete(new QueryWrapper<ArticleComment>().eq("article_id", id));
-        userArticleLikeMapper.delete(new QueryWrapper<UserArticleLike>().eq("article_id", id));
-        userArticleCollectMapper.delete(new QueryWrapper<UserArticleCollect>().eq("article_id", id));
-        userReadRecordMapper.delete(new QueryWrapper<UserReadRecord>().eq("article_id", id));
-        return healthArticleMapper.deleteById(id) > 0;
+        HealthArticle existing = healthArticleMapper.selectById(id);
+        if (existing == null) {
+            return false;
+        }
+        if (existing.isDeleted()) {
+            return true;
+        }
+        HealthArticle patch = new HealthArticle();
+        patch.setId(id);
+        patch.setDeletedAt(new Date());
+        return healthArticleMapper.updateById(patch) > 0;
+    }
+
+    /**
+     * 恢复一篇被逻辑删除的文章。
+     *
+     * 这里有一个 MyBatis-Plus 的坑：updateById 默认只更新**非 null** 字段
+     * （NOT_NULL 策略），所以 `patch.setDeletedAt(null)` 不会生成 `deleted_at = NULL`，
+     * 语句里压根不会有这一列，恢复看起来"执行成功"但数据没变。
+     * 必须用 UpdateWrapper 显式 set，才能把列写回 NULL。
+     *
+     * 恢复时用的是原始 status —— 删除时没动 status，所以草稿恢复后仍是草稿。
+     */
+    @Transactional
+    @Override
+    public boolean restoreArticle(Long id) {
+        if (id == null) {
+            return false;
+        }
+        HealthArticle existing = healthArticleMapper.selectById(id);
+        if (existing == null || !existing.isDeleted()) {
+            return false;
+        }
+        healthArticleMapper.update(null, new UpdateWrapper<HealthArticle>()
+            .eq("id", id)
+            .set("deleted_at", null));
+        return true;
     }
 
     @Transactional
@@ -213,7 +282,9 @@ public class HealthArticleServiceImpl implements HealthArticleService {
         List<Map<String, Object>> articles = new ArrayList<>();
 
         for (UserReadRecord record : records) {
-            HealthArticle article = healthArticleMapper.selectById(record.getArticleId());
+            // 已删文章的阅读记录不再展示：详情已经 404，留一条点不开的条目只会让用户困惑。
+            // 记录本身保留（那是用户自己的行为数据），只是不在列表里出现。
+            HealthArticle article = findVisible(record.getArticleId());
             if (article != null) {
                 Map<String, Object> item = new HashMap<>();
                 item.put("article", article);
@@ -283,12 +354,41 @@ public class HealthArticleServiceImpl implements HealthArticleService {
         healthArticleMapper.updateById(article);
     }
 
+    /**
+     * 公开可见的文章：已发布 且 未删除。
+     * 分类、标签、搜索三处的兜底查询都走它，改这里等于同时改这三处。
+     */
     private List<HealthArticle> getPublishedArticles() {
         return healthArticleMapper.selectList(
             new QueryWrapper<HealthArticle>()
                 .eq("status", 1)
+                .isNull("deleted_at")
                 .orderByDesc("publish_date", "create_time")
         );
+    }
+
+    /**
+     * 公开视角取单篇文章：不存在或已逻辑删除都返回 null。
+     *
+     * 这是软删的**唯一收口点**。审查"读路径漏没漏"只需一条命令：
+     *   grep -n "healthArticleMapper.selectById" HealthArticleServiceImpl.java
+     * 结果里只应出现在三种地方 —— 本人列表、管理统计、恢复/删除自身。
+     * 其他任何地方用 selectById 取文章给读者看，都是漏拦。
+     *
+     * 已删与不存在返回同一个 null 是有意的：不向调用方泄露"这篇曾经存在过"。
+     */
+    private HealthArticle findVisible(Long id) {
+        if (id == null) {
+            return null;
+        }
+        HealthArticle article = healthArticleMapper.selectById(id);
+        return (article == null || article.isDeleted()) ? null : article;
+    }
+
+    /** 含已删的取法：删除/恢复要判归属，已删的也得判得出来。别用在读者接口上。 */
+    @Override
+    public HealthArticle getArticleByIdIncludeDeleted(Long id) {
+        return id == null ? null : healthArticleMapper.selectById(id);
     }
 
     private List<HealthArticle> filterByKeyword(List<HealthArticle> source, String keyword) {
@@ -465,7 +565,7 @@ public class HealthArticleServiceImpl implements HealthArticleService {
         }
 
         return readRecordMap.keySet().stream()
-            .map(healthArticleMapper::selectById)
+            .map(this::findVisible)
             .filter(Objects::nonNull)
             .sorted(Comparator.comparingInt((HealthArticle article) -> {
                 UserReadRecord record = readRecordMap.get(article.getId());

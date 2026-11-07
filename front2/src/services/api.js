@@ -45,6 +45,7 @@ import {
   fetchArticleDetail,
   fetchMyArticles,
   deleteArticle,
+  restoreArticle,
   fetchArticleComments,
   postArticleComment,
   fetchArticleRecommend,
@@ -439,6 +440,10 @@ export const articlesApi = {
   // DELETE /article/delete/{id}  作者本人或管理员；删失败会返回「无权删除该文章」
   async remove(id) {
     return deleteArticle(id)
+  },
+  // PUT /article/restore/{id}  撤销删除（逻辑删除才能恢复）
+  async restore(id) {
+    return restoreArticle(id)
   },
   // GET /article/detail/{id}
   async get(id) {

@@ -17,6 +17,7 @@
 
 import requests
 
+from common import db
 from config.config import ADMIN_USER, BACKEND_URL
 
 # 为什么用 Session 而不是 requests.request()：
@@ -84,33 +85,16 @@ def admin_token():
     return _admin_token
 
 
-def _article_gone(article_id, token):
-    """确认文章真的没了（删除是"写了就算成功"的典型，必须回查）。
-
-    为什么要回查：/article/delete 对"文章不存在"也返回 HTTP 200 + code 200，
-    只看状态码会把「压根没删掉」当成「删掉了」—— 测试库就是这么慢慢变脏的。
-    """
-    resp = api("GET", f"/article/detail/{article_id}", token)
-    body = resp.json() if resp.text else {}
-    return body.get("code") != 200 or not body.get("data")
-
-
-def _unpublish_article(article_id, adm):
-    """把文章下架（status=0）。
-
-    这是最后一道兜底：真删失败时至少让它从所有列表/搜索里消失。
-    以前它是**唯一**手段 —— /article/delete 卡在四张子表的外键上
-    （2026-11-08 已在后端补了级联清理，现在正常情况走真删）。
-    """
-    resp = api("GET", f"/article/detail/{article_id}", adm)
-    body = resp.json() if resp.text else {}
-    art = body.get("data")
-    if not isinstance(art, dict):
-        return False, f"取不到文章详情，无法下架：{resp.text[:100]}"
-    art["status"] = 0
-    r = api("PUT", "/article/update", adm, art)
-    ok = r.status_code < 400 and (r.json().get("code") == 200)
-    return ok, ("已下架" if ok else f"下架失败 {r.status_code} {r.text[:100]}")
+# 这里原本有两个辅助函数，改成逻辑删除后都删掉了。留个记录，免得有人再写回来：
+#
+#   _article_gone()      回查「文章在接口层是否已不可见」。
+#                        现在这件事交给用例自己断言 —— 删除之后列表 / 搜索 / 详情
+#                        三处都要验，清理阶段不该假装自己是断言。
+#
+#   _unpublish_article() 真删失败时降级「下架」（status=0）。
+#                        它是缺陷 3 年代的兜底：当时四张子表 ON DELETE RESTRICT
+#                        让删除永远失败，只能靠下架让内容从列表消失。
+#                        现在删除是逻辑删除，本身就是最强的不可见，降级没有意义。
 
 
 class Cleanup:
@@ -166,34 +150,45 @@ class Cleanup:
         return self
 
     def article(self, article_id, token=None):
-        """删一篇用例造的文章。
+        """清一篇用例造的文章。
 
-        三级策略（2026-11-08 后）：
-          1) 用**作者自己的身份**删 —— 走的是这次新放开的"作者可删"真实权限路径，
-             顺带把这条权限本身也覆盖了一遍；
-          2) 不行就换管理员删 —— 清理越权对照组的文章时会走这里；
-          3) 还不行才降级下架，并喊出来。
+        业务改成**逻辑删除**之后（后端只置 deleted_at，子表一行不动），
+        清理必须两步，缺一步都算没清干净：
 
-        每一步都回查文章是否真的没了（_article_gone），
-        不把"接口返 200 但没删掉"当成成功。
+          1) 走接口 DELETE —— 这是被测的真实行为，顺带把「作者可删」这条
+             权限路径也覆盖一遍；失败就换管理员再试。
+          2) 直连库**物理清** —— 逻辑删除的行还留在库里。只做第 1 步的话，
+             跑 100 次就攒 100 篇垃圾，比以前的硬删更难收拾（硬删至少真没了）。
+
+        为什么第 1 步不省略成"直接物理清"：
+          清理同时是那条权限路径的兜底哨兵 —— 全绕过接口去删，
+          「作者可删」被改坏时，用例之外没有任何地方会察觉。
+          但它的结果**不阻断**物理清：环境卫生优先于副业。
         """
         aid = article_id
         tok = token or self.token
 
         def _del():
+            steps = []
+
+            # 1) 接口逻辑删除（失败不阻断第 2 步）
             try:
                 ok, msg = delete(f"/article/delete/{aid}", tok)
-                if ok and _article_gone(aid, tok):
-                    return True, "已删除"
-
-                adm = admin_token()
-                ok, msg = delete(f"/article/delete/{aid}", adm)
-                if ok and _article_gone(aid, adm):
-                    return True, "已删除（管理员）"
-
-                return _unpublish_article(aid, adm)
+                steps.append("接口删除" if ok else f"接口删除失败({msg})")
+                if not ok:
+                    adm = admin_token()
+                    ok2, msg2 = delete(f"/article/delete/{aid}", adm)
+                    steps.append("管理员删除" if ok2 else f"管理员删除失败({msg2})")
             except Exception as exc:  # noqa: BLE001
-                return False, str(exc)[:160]
+                steps.append(f"接口删除异常({str(exc)[:60]})")
+
+            # 2) 物理收尸：逻辑删除的行不会自己消失
+            if db.purge_article(aid):
+                steps.append("已物理清除")
+                return True, " / ".join(steps)
+
+            steps.append("物理清除不可用，数据行仍残留")
+            return False, " / ".join(steps)
 
         self._tasks.append(_del)
         return self

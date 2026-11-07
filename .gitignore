@@ -47,6 +47,9 @@ venv/
 # ------------------------------------------------------------
 node_modules/
 dist/
+# 验证构建用的临时输出目录（npx vite build --outDir .build-check），
+# 用来确认新页面能否打包，跑完就该删。忽略掉避免误提交几 MB 产物。
+.build-check/
 unpackage/
 .vite/
 npm-debug.log*

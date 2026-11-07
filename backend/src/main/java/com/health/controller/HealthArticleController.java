@@ -217,6 +217,10 @@ public class HealthArticleController {
         }
 
         try {
+            ResponseEntity<?> gone = rejectIfArticleGone(articleId);
+            if (gone != null) {
+                return gone;
+            }
             Long userId = Long.parseLong(principal.getName());
             Integer readDuration = parseIntegerValue(payload == null ? null : payload.get("readDuration"));
             Integer scrollPercent = parseIntegerValue(payload == null ? null : payload.get("scrollPercent"));
@@ -245,6 +249,10 @@ public class HealthArticleController {
         }
 
         try {
+            ResponseEntity<?> gone = rejectIfArticleGone(articleId);
+            if (gone != null) {
+                return gone;
+            }
             Long userId = Long.parseLong(principal.getName());
             QueryWrapper<UserArticleLike> wrapper = new QueryWrapper<>();
             wrapper.eq("user_id", userId).eq("article_id", articleId);
@@ -316,6 +324,10 @@ public class HealthArticleController {
         }
 
         try {
+            ResponseEntity<?> gone = rejectIfArticleGone(articleId);
+            if (gone != null) {
+                return gone;
+            }
             Long userId = Long.parseLong(principal.getName());
             QueryWrapper<UserArticleCollect> wrapper = new QueryWrapper<>();
             wrapper.eq("user_id", userId).eq("article_id", articleId);
@@ -424,6 +436,10 @@ public class HealthArticleController {
         }
 
         try {
+            ResponseEntity<?> gone = rejectIfArticleGone(articleId);
+            if (gone != null) {
+                return gone;
+            }
             String content = payload == null ? null : String.valueOf(payload.get("content"));
             if (!StringUtils.hasText(content)) {
                 return badRequestResponse("评论内容不能为空");
@@ -570,7 +586,14 @@ public class HealthArticleController {
     public ResponseEntity<?> updateArticle(@RequestBody HealthArticle article, Principal principal) {
         try {
             requireAdmin(principal);
-            return successResponse("更新文章成功", toArticleView(healthArticleService.updateArticle(article), null));
+            HealthArticle updated = healthArticleService.updateArticle(article);
+            // 服务层对「不存在」和「已逻辑删除」都返回 null。
+            // 不判空直接 toArticleView 会在 getId() 上 NPE，被 catch 成一句
+            // 「null」返回给调用方 —— 看起来是报错了，但错在哪完全看不出来。
+            if (updated == null) {
+                return badRequestResponse("文章不存在或已删除");
+            }
+            return successResponse("更新文章成功", toArticleView(updated, null));
         } catch (Exception e) {
             log.error("更新文章失败: {}", e.getMessage(), e);
             return badRequestResponse(e.getMessage());
@@ -593,7 +616,10 @@ public class HealthArticleController {
 
         try {
             Long userId = Long.parseLong(principal.getName());
-            HealthArticle article = healthArticleService.getArticleById(articleId);
+            // 用「含已删」的取法而不是 getArticleById：已删的文章也要能判归属，
+            // 否则重复删除会在权限校验前就被当成「文章不存在」，
+            // 作者看到的是报错，而不是「已经删掉了」。
+            HealthArticle article = healthArticleService.getArticleByIdIncludeDeleted(articleId);
             if (article == null) {
                 return badRequestResponse("文章不存在");
             }
@@ -607,11 +633,68 @@ public class HealthArticleController {
             }
 
             boolean deleted = healthArticleService.deleteArticle(articleId);
-            return successResponse(deleted ? "删除文章成功" : "文章不存在", deleted);
+            return successResponse(article.isDeleted() ? "文章已是删除状态" : "删除文章成功", deleted);
         } catch (Exception e) {
             log.error("删除文章失败: {}", e.getMessage(), e);
             return badRequestResponse(e.getMessage());
         }
+    }
+
+    /**
+     * 恢复一篇被逻辑删除的文章。
+     *
+     * 权限与删除完全一致（作者本人或管理员），直接复用 canDeleteArticle：
+     * 能删不能恢复会把「误点删除」变成不可挽回，删除权本身就应当包含恢复权。
+     *
+     * 用 PUT 而不是 POST：变更是幂等的 —— 恢复一篇未删的文章不该反复产生副作用，
+     * 这里直接返回 400 明确告知「无需恢复」。
+     */
+    @PutMapping("/restore/{articleId}")
+    public ResponseEntity<?> restoreArticle(@PathVariable Long articleId, Principal principal) {
+        if (principal == null) {
+            return unauthorizedResponse();
+        }
+
+        try {
+            Long userId = Long.parseLong(principal.getName());
+            HealthArticle article = healthArticleService.getArticleByIdIncludeDeleted(articleId);
+            if (article == null) {
+                return badRequestResponse("文章不存在");
+            }
+
+            User user = userService.findById(userId);
+            if (user == null) {
+                return unauthorizedResponse();
+            }
+            if (!canDeleteArticle(article, user)) {
+                return badRequestResponse("无权恢复该文章");
+            }
+            if (!article.isDeleted()) {
+                return badRequestResponse("文章未被删除，无需恢复");
+            }
+
+            boolean restored = healthArticleService.restoreArticle(articleId);
+            return successResponse(restored ? "文章已恢复" : "恢复失败", restored);
+        } catch (Exception e) {
+            log.error("恢复文章失败: {}", e.getMessage(), e);
+            return badRequestResponse(e.getMessage());
+        }
+    }
+
+    /**
+     * 写接口的可见性前置校验：文章不存在或已逻辑删除时返回错误响应，正常返回 null。
+     *
+     * 只用于**新增关联**（点赞、收藏、评论、阅读记录）。撤销类接口
+     * （取消点赞、取消收藏）故意不拦 —— 文章被删之后，用户仍应能把残留的
+     * 点赞记录清掉；拦掉等于让他的数据永远清不干净。
+     *
+     * 已删和不存在返回同一句提示，不区分：区分开等于告诉调用方"这个 id 曾经存在"。
+     */
+    private ResponseEntity<?> rejectIfArticleGone(Long articleId) {
+        if (healthArticleService.getArticleById(articleId) == null) {
+            return badRequestResponse("文章不存在或已删除");
+        }
+        return null;
     }
 
     /**
@@ -729,6 +812,9 @@ public class HealthArticleController {
         data.put("createTime", article.getCreateTime());
         data.put("updateTime", article.getUpdateTime());
         data.put("status", article.getStatus());
+        // 非空表示已被逻辑删除。只有「我的文章」这类本人列表会拿到已删文章，
+        // 前端据此显示「已删除」标记并把删除按钮换成恢复按钮。
+        data.put("deletedAt", article.getDeletedAt());
         data.put("liked", userId != null && hasLiked(userId, article.getId()));
         data.put("collected", userId != null && hasCollected(userId, article.getId()));
         data.put("recommendReason", article.getRecommendReason());
