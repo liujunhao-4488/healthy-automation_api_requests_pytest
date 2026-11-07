@@ -269,6 +269,37 @@ export async function publishArticle(payload) {
   }
 }
 
+/**
+ * GET /article/my  当前登录用户发布的文章（含已下架）
+ *
+ * 和 list 的区别：list 只返回 status=1 的对外内容，
+ * 这里连自己的下架稿一起返回 —— 否则撤回之后用户连「我发过什么」都查不到。
+ */
+export async function fetchMyArticles({ page = 1, pageSize = 50 } = {}) {
+  const res = await http.get('/article/my', { page, pageSize })
+  if (res.code !== 200) return res
+  const d = res.data || {}
+  const raw = Array.isArray(d.list) ? d.list : []
+  return {
+    code: 200,
+    message: res.message,
+    data: {
+      list: raw.map(toArticle),
+      total: Number(d.total) || 0,
+      page: Number(d.page) || page,
+      pageSize: Number(d.pageSize) || pageSize
+    }
+  }
+}
+
+/**
+ * DELETE /article/delete/{id}
+ * 权限：文章发布者本人或管理员，其他人会被后端拒绝（无权删除该文章）。
+ */
+export function deleteArticle(articleId) {
+  return http.del('/article/delete/' + articleId)
+}
+
 /** GET /article/detail/{id} */
 export async function fetchArticleDetail(id) {
   const res = await http.get('/article/detail/' + id)

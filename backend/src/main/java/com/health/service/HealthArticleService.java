@@ -40,6 +40,13 @@ public interface HealthArticleService {
     List<HealthArticle> getArticlesByCategory(String category);
 
     /**
+     * 获取某个用户发布的文章（含已下架，用户要能看到自己的全部内容）
+     * @param userId 发布者用户ID
+     * @return 文章列表，按发布时间倒序
+     */
+    List<HealthArticle> getArticlesByUserId(Long userId);
+
+    /**
      * 根据分类、页码、每页大小获取文章
      * @param category 文章分类
      * @param page 页码

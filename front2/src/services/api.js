@@ -43,6 +43,8 @@ import { toMealList, toMealGroups } from './adapters/recommend'
 import {
   fetchArticleList,
   fetchArticleDetail,
+  fetchMyArticles,
+  deleteArticle,
   fetchArticleComments,
   postArticleComment,
   fetchArticleRecommend,
@@ -429,6 +431,14 @@ export const articlesApi = {
       pageSize,
       sort
     })
+  },
+  // GET /article/my  当前用户发布的文章（含已下架），数据来源是「我的文章」页
+  async my({ page = 1, pageSize = 50 } = {}) {
+    return fetchMyArticles({ page, pageSize })
+  },
+  // DELETE /article/delete/{id}  作者本人或管理员；删失败会返回「无权删除该文章」
+  async remove(id) {
+    return deleteArticle(id)
   },
   // GET /article/detail/{id}
   async get(id) {

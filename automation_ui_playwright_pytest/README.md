@@ -1,6 +1,6 @@
 # UI 自动化（Playwright + Page Object）
 
-被测前端是 `front2/`（Vue 3 + Vite 5，端口 5174），共 **8 个业务域 / 32 条用例**。
+被测前端是 `front2/`（Vue 3 + Vite 5，端口 5174），共 **8 个业务域 / 38 条用例**。
 登录态走 **接口取 token 直注**（跳过 UI 登录），失败自动留截图与 trace，按周随回归跑。
 
 覆盖的业务对象：
@@ -14,7 +14,7 @@
 | `goal` | 饮食目标（类型、热量、营养素配平、持久化） | 5 |
 | `account` | 个人资料 / 饮食偏好 | 4 |
 | `recipe` | 自定义食谱（增 / 改 / 删 / 搜索） | 5 |
-| `article` | 发布文章 / 文章互动（点赞） | 4 |
+| `article` | 发布文章 / 互动（点赞）/ 我的文章 / 自助删除 / 归属与越权 | 10 |
 
 ---
 
@@ -36,7 +36,7 @@ cd ..\front2 && npm run dev
 
 ```bash
 cd automation_ui_playwright_pytest
-python -m pytest                     # 全量（32 条，约 75s）
+python -m pytest                     # 全量（38 条，约 2 分钟，含 2 条 AI 流式用例）
 python -m pytest -m smoke            # 冒烟：不依赖模型的 7 个域（30 条，约 65s）
 python -m pytest -m weekly           # 每周回归（全部，含 AI 两条）
 python -m pytest test_cases/goal     # 单个域
@@ -56,12 +56,12 @@ allure serve artifacts/allure-results
 | 路径 | 职责 |
 |---|---|
 | `conftest.py` | 浏览器三层对象、登录态夹具、数据清理夹具、失败留痕、分层标记（自动挂，用例里不写装饰器） |
-| `common/auth_state.py` | 接口登录拿 token、拼 `sh_session` 注入脚本、健康档案预建 |
+| `common/auth_state.py` | 接口登录拿 token、拼 `sh_session` 注入脚本、健康档案预建、越权对照组的第二个账号 |
 | `common/artifacts.py` | 截图 / trace / 页面文本留存，挂 Allure |
 | `common/cleanup.py` | **用例建的业务数据自己删**（食谱 / 文章 / 恢复原值），见第 6 节 |
 | `common/seed.py` | 前置数据走接口造（编辑/删除类用例只测被测动作本身） |
 | `pages/base_page.py` | POM 底座：导航、DOM 定位辅助（`.field` / `.seg` / `.chip` / toast / modal）、断言封装 |
-| `pages/*_page.py` | 一个页面一个文件，只放"怎么操作这个页面"（13 个页面对象） |
+| `pages/*_page.py` | 一个页面一个文件，只放"怎么操作这个页面"（14 个页面对象） |
 | `test_cases/<域>/` | 按业务域分目录，一个域一个文件 |
 | `config/config.py` | 地址、账号（含管理员）、超时、档案基线 —— 全部可用环境变量覆盖 |
 
@@ -161,7 +161,7 @@ teardown 时用例可能已经清完场，最该看的那一屏没了。
 | 触发 | 跑什么 |
 |---|---|
 | push / PR（改了 UI 套件、front2、backend、database） | `-m smoke`（30 条） |
-| 每周五 23:00（北京时间，错开接口层 1 小时） | `-m weekly`（32 条） |
+| 每周五 23:00（北京时间，错开接口层 1 小时） | `-m weekly`（38 条） |
 | 手动 workflow_dispatch | 选 smoke / weekly |
 
 CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → 后端 **8081**
@@ -195,7 +195,7 @@ CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → �
 | 食谱库页头找不到"新建食谱" | 该按钮在 `v-else` 分支（只在"我的食谱"视图出现），库里是搜索 + 换一批 |
 | 本地全绿、CI 上"搜不到 / 列表为空" | CI 的库是 `database/init_test_db.py`（schema + `seed_test.sql`）重建的，**没有食谱和文章**。用例不能依赖"库里有某条数据"，要自己造（`common/seed.py`） |
 | 记录用例在 CI 上"保存了但列表没有" | runner 是 UTC、前端浏览器固定 Asia/Shanghai、后端 JVM 跟主机时区 —— 三者不一致时"按日期过滤"会跨天。CI 已固定 `TZ: Asia/Shanghai` |
-| 文章 / 食谱删除 400「仅管理员可执行该操作」 | 见第 9 节 |
+| 文章删除 400「无权删除该文章」 | 2026-11-08 起权限是「作者本人 or 管理员」。拿测试主账号删**别人**的文章就会命中 —— 清理别人的数据要传作者 token：`cleanup.article(id, token=other["token"])` |
 
 ---
 
@@ -207,16 +207,34 @@ CI 里把整套被测系统拉起来：MySQL(3306) → 算法服务(5000) → �
 礼貌拒绝，回答走正常通道、没有拦截样式。页面文案却承诺"涉及诊断、用药与处方的问题
 会被安全护栏拦截"。用例标 `xfail`；后端补规则后会自动变 **XPASS**。
 
-**缺陷 2：用户发了文章，自己删不掉**（2026-11-08）
-`/article/publish` 只要求登录（发布即上架），但 `/article/delete` 是 `@requireAdmin`。
-UGC 没有撤回通道：发错了、发漏了，用户只能找管理员。产品上要么给"作者可删自己的文章"，
-要么前端明确提示"发布后不可撤回"。用例的清理因此改走管理员身份。
+**缺陷 2 + 3：UGC 没有撤回通道，删除接口本身也是坏的**（2026-11-08 发现，同日修复）
 
-**缺陷 3：管理员删除文章被外键拦住**（2026-11-08）
-即便有管理员权限，`DELETE /article/delete/{id}` 仍然 400：
-`SQLIntegrityConstraintViolation` —— 文章被评论 / 点赞 / 阅读历史引用，后端既没有先清
-子表也没有级联删除。**这个删除接口实际上是不可用的**。
-用例的清理因此降级为"下架"（`status=0`，列表与搜索都不再显示），污染面归零但数据行仍在。
+两个缺陷是一件事的两面：
+- `/article/publish` 只要求登录（发布即上架），但 `/article/delete` 是 `@requireAdmin` ——
+  用户发错了、发漏了，只能找管理员。UGC 没有撤回通道。
+- 就算换成管理员也删不掉：`DELETE /article/delete/{id}` 抛
+  `SQLIntegrityConstraintViolation`。文章被 `article_comment` / `user_article_like` /
+  `user_article_collect` / `user_read_record` 四张表以 `ON DELETE RESTRICT` 引用，
+  后端既没先清子表也没级联。**这个接口实际上从来没人成功用过**。
+
+修复（顺带补了归属建模，因为"谁能删"必须先能回答"这是谁的"）：
+
+| 改动 | 位置 |
+| --- | --- |
+| 文章表加 `user_id`（`author` 是用户可自定义的署名，不能当归属） | `HealthArticle.java`、`schema.sql`、`database/2026-11-08_add_article_user_id.sql` |
+| publish 强制用会话里的 userId 覆盖请求体，忽略客户端传的归属 | `HealthArticleController.publishArticle` |
+| 删除权限改为「作者本人 or 管理员」 | `canDeleteArticle()` |
+| 删除前先清四张子表，再删主表（`@Transactional`） | `HealthArticleServiceImpl.deleteArticle` |
+| 新增 `GET /article/my`（含已下架），前端加「我的文章」页 `/my-articles` | controller + `MyArticlesView.vue` |
+
+历史数据的兼容：加列之前的文章 `user_id` 为空，权限判定里退化为
+「署名 == 本人用户名」（`username` 有唯一索引，不会误认领）；署名对不上任何用户的
+（如「健康管理编辑部」）保持 NULL，只有管理员能删。开发库那 3 篇可用 UPDATE 认领。
+
+回归：`test_cases/article/test_my_articles.py` 6 条。其中两条是安全用例 ——
+**水平越权**（B 用自己的合法 token 删 A 的文章，必须被拒且文章还在）和
+**归属伪造**（publish 时塞别人的 userId / 冒用别人署名，文章仍算自己）。
+这两条用例以前写不出来，因为连"归属"这个概念在库里都不存在。
 
 **缺陷 4：服务端日期依赖主机时区**（2026-11-08）
 前端把日期算在浏览器时区（本套用例固定 Asia/Shanghai），后端用 JVM 默认时区。
@@ -228,10 +246,11 @@ CI runner 是 UTC，于是同一时刻前端认为"今天 = 11-08"、后端存�
 下一步，按性价比排序：
 
 1. 修缺陷 1（后端加 pattern 或换演示问题）—— 修完会出现 XPASS 提示。
-2. 修缺陷 3（删除前先清子表，或改级联）—— 修完清理就不必降级为下架。
-3. 修缺陷 4（后端固定时区）—— 修完 CI 就不必靠 `TZ` 环境变量兜。
-4. **给关键元素加 `data-testid`**。现在全靠 placeholder 和文案定位，文案一改选择器就断。
+2. 修缺陷 4（后端固定时区）—— 修完 CI 就不必靠 `TZ` 环境变量兜。
+3. **给关键元素加 `data-testid`**。现在全靠 placeholder 和文案定位，文案一改选择器就断。
    这是可测性改进，该提给前端 —— 在简历里它比多写 20 条用例更能说明问题。
-5. 补记录域的聚合联调用例：现在只验"记录删了列表消失"，没验当日热量/BMI 跟着变。
-6. 补运营后台（`/admin`）的一套：它走独立登录（`sh_admin_session`）、独立布局，
+4. 补记录域的聚合联调用例：现在只验"记录删了列表消失"，没验当日热量/BMI 跟着变。
+5. 补运营后台（`/admin`）的一套：它走独立登录（`sh_admin_session`）、独立布局，
    是唯一还没覆盖的模块。
+6. 「我的文章」页还差一条：删除后分页/计数（`total`）是否同步。
+   现在只验了列表里那一行消失。

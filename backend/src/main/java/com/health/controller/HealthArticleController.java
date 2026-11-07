@@ -87,9 +87,43 @@ public class HealthArticleController {
         }
     }
 
-    @GetMapping("/tags")
-    public ResponseEntity<?> getArticleTags() {
+    /**
+     * 我的文章：当前登录用户发布的全部内容（含已下架）。
+     *
+     * 为什么不复用 /article/list 加个 mine 参数：
+     *   list 的语义是「对外可见的内容库」，只查 status=1；
+     *   用户自己的草稿/下架稿必须能在自己的列表里看到，否则撤回之后
+     *   等于凭空消失、连"我发过什么"都查不到。两者过滤条件天生不同。
+     */
+    @GetMapping("/my")
+    public ResponseEntity<?> getMyArticles(
+        Principal principal,
+        @RequestParam(required = false, defaultValue = "1") Integer page,
+        @RequestParam(required = false, defaultValue = "20") Integer pageSize
+    ) {
+        if (principal == null) {
+            return unauthorizedResponse();
+        }
+
         try {
+            Long userId = Long.parseLong(principal.getName());
+            List<HealthArticle> mine = healthArticleService.getArticlesByUserId(userId);
+            List<HealthArticle> paged = paginate(mine, page, pageSize);
+
+            Map<String, Object> data = new HashMap<>();
+            data.put("list", paged.stream().map(article -> toArticleView(article, userId)).collect(Collectors.toList()));
+            data.put("total", mine.size());
+            data.put("page", page);
+            data.put("pageSize", pageSize);
+            return successResponse("获取我的文章成功", data);
+        } catch (Exception e) {
+            log.error("获取我的文章失败: {}", e.getMessage(), e);
+            return badRequestResponse(e.getMessage());
+        }
+    }
+
+    @GetMapping("/tags")
+    public ResponseEntity<?> getArticleTags() {        try {
             return successResponse("获取文章标签成功", buildTagList());
         } catch (Exception e) {
             log.error("获取文章标签失败: {}", e.getMessage(), e);
@@ -453,6 +487,8 @@ public class HealthArticleController {
             }
 
             article.setId(null);
+            // 归属强制取自会话，忽略请求体里的 userId —— 否则谁都能把文章挂到别人名下
+            article.setUserId(user.getId());
             article.setAuthor(StringUtils.hasText(article.getAuthor()) ? article.getAuthor().trim() : user.getUsername());
             article.setCategory(StringUtils.hasText(article.getCategory()) ? article.getCategory().trim() : "健康知识");
             article.setStatus(1);
@@ -541,16 +577,60 @@ public class HealthArticleController {
         }
     }
 
+    /**
+     * 删除文章：管理员，或文章发布者本人。
+     *
+     * 改造前这里是 @requireAdmin —— 普通用户没有任何撤回自己 UGC 的通道，
+     * 发错一篇（比如标题写错、正文贴了隐私）只能等管理员处理。
+     * 放开给作者本人的前提是把归属落到 user_id 上（见 HealthArticle.userId），
+     * 不能靠 author 署名判定，否则改个署名就能删别人的文章。
+     */
     @DeleteMapping("/delete/{articleId}")
     public ResponseEntity<?> deleteArticle(@PathVariable Long articleId, Principal principal) {
+        if (principal == null) {
+            return unauthorizedResponse();
+        }
+
         try {
-            requireAdmin(principal);
+            Long userId = Long.parseLong(principal.getName());
+            HealthArticle article = healthArticleService.getArticleById(articleId);
+            if (article == null) {
+                return badRequestResponse("文章不存在");
+            }
+
+            User user = userService.findById(userId);
+            if (user == null) {
+                return unauthorizedResponse();
+            }
+            if (!canDeleteArticle(article, user)) {
+                return badRequestResponse("无权删除该文章");
+            }
+
             boolean deleted = healthArticleService.deleteArticle(articleId);
             return successResponse(deleted ? "删除文章成功" : "文章不存在", deleted);
         } catch (Exception e) {
             log.error("删除文章失败: {}", e.getMessage(), e);
             return badRequestResponse(e.getMessage());
         }
+    }
+
+    /**
+     * 谁能删一篇：管理员，或发布者本人。
+     *
+     * 归属优先看 user_id。为空（加列之前的历史文章）时退化为
+     * 「署名 == 本人用户名」——user.username 有唯一索引，不会误认领；
+     * 代价是本人改过署名的历史文章只有管理员能删。
+     */
+    private boolean canDeleteArticle(HealthArticle article, User user) {
+        if (userService.isAdmin(user)) {
+            return true;
+        }
+        if (article.getUserId() != null) {
+            return article.getUserId().equals(user.getId());
+        }
+        String author = article.getAuthor();
+        String username = user.getUsername();
+        return author != null && username != null && username.trim().equals(author.trim());
     }
 
     private List<HealthArticle> queryArticles(String category, String tag, String keyword, String sort) {
@@ -629,6 +709,8 @@ public class HealthArticleController {
         User authorUser = findUserByUsername(article.getAuthor());
 
         data.put("id", article.getId() == null ? null : String.valueOf(article.getId()));
+        // 前端据此判断「这篇是不是我的」，决定要不要显示删除入口
+        data.put("userId", article.getUserId() == null ? null : String.valueOf(article.getUserId()));
         data.put("title", article.getTitle());
         data.put("summary", article.getSummary());
         data.put("content", article.getContent());

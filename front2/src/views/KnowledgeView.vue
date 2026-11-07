@@ -158,6 +158,10 @@ onMounted(() => {
           @input="onSearchInput"
         />
       </div>
+      <!-- 我的文章：自己发布的内容 + 自助删除 -->
+      <RouterLink class="btn btn-outline" to="/my-articles">
+        <SvgIcon name="notebook" />我的文章
+      </RouterLink>
       <!-- 用户发帖入口：后端 /article/publish 仅需登录，发布即上架 -->
       <RouterLink class="btn btn-primary" to="/knowledge/new">
         <SvgIcon name="plus" />发布文章

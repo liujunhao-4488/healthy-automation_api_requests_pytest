@@ -110,6 +110,43 @@ def login_via_api(email=None, password=None, timeout=10):
     )
 
 
+def ensure_user(email, password, username, timeout=10):
+    """拿一个**非主账号**普通用户的会话；不存在就先注册。返回登录 data。
+
+    为什么需要第二个身份：
+      越权类用例必须有对照组。测「A 能不能删 B 的文章」时，两个身份要是
+      两条真实会话；用同一个 token 改改参数是测不出水平越权的。
+
+    固定邮箱 + 固定用户名，已注册就直接登录 —— 不会每跑一次往库里堆一个新用户。
+    注册不走 login_via_api 的自动补建，因为那里用户名写死成 TEST_USERNAME，
+    第二个账号会撞用户名唯一索引。
+    """
+    resp = requests.post(
+        BACKEND_URL + LOGIN_PATH,
+        json={"email": email, "password": password},
+        timeout=timeout,
+    )
+    body = _json(resp)
+    data = body.get("data") or {}
+    if _ok(resp.status_code, body) and data.get("token"):
+        return data
+
+    reg = requests.post(
+        BACKEND_URL + REGISTER_PATH,
+        json={"username": username, "email": email, "password": password},
+        timeout=timeout,
+    )
+    reg_body = _json(reg)
+    reg_data = reg_body.get("data") or {}
+    if not (_ok(reg.status_code, reg_body) and reg_data.get("token")):
+        raise AuthBootstrapError(
+            f"越权对照组账号准备失败：{email}\n"
+            f"  · 登录响应：{body}\n"
+            f"  · 注册响应：{reg_body}"
+        )
+    return reg_data
+
+
 def token_exp_seconds(token):
     """从 JWT 里读 exp（秒），读不到返回 None。
 

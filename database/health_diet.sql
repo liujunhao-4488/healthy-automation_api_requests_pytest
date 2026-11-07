@@ -1556,6 +1556,7 @@ CREATE TABLE `health_article` (
   `category` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT '分类: 饮食指南/营养知识/减肥指南/增肌指南/饮食误区',
   `tags` text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT '标签(JSON数组)',
   `author` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT '作者',
+  `user_id` bigint DEFAULT NULL COMMENT '发布者用户id；加列前的历史文章为空',
   `suitable_for` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT '适宜人群',
   `goal_type` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL COMMENT '关联目标: 减肥/增肌/控糖/通用',
   `read_count` int DEFAULT '0',
@@ -1565,7 +1566,8 @@ CREATE TABLE `health_article` (
   `status` tinyint DEFAULT '1' COMMENT '状态: 0-草稿, 1-已发布',
   `create_time` datetime DEFAULT CURRENT_TIMESTAMP,
   `update_time` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`) USING BTREE
+  PRIMARY KEY (`id`) USING BTREE,
+  KEY `idx_health_article_user` (`user_id`) USING BTREE
 ) ENGINE=InnoDB AUTO_INCREMENT=2038627116093902856 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
 /*!40101 SET character_set_client = @saved_cs_client */;
 

@@ -27,6 +27,16 @@ class ArticleDetailPage(BasePage):
     def title(self):
         return self.page.locator("h1.page-title").inner_text().strip()
 
+    def expect_missing(self, timeout=EXPECT_TIMEOUT):
+        """详情页的兜底态：「文章不存在或已下线」。
+
+        删除类用例必须走到这一步才算验完 ——
+        "列表里没了"只是前端的本地 splice，后端没删掉的话，
+        刷新或直连 URL 仍然打得开，而用户以为删干净了。
+        """
+        expect(self.page.get_by_text("文章不存在或已下线")).to_be_visible(timeout=timeout)
+        return self
+
     def article_id(self):
         """从 URL 取文章 id（/knowledge/123 → 123），给清理和互动复位用。"""
         m = re.search(r"/knowledge/(\d+)", self.page.url)

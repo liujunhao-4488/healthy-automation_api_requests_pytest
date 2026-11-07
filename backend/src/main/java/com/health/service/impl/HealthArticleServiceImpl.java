@@ -4,10 +4,12 @@ import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.health.entity.ArticleComment;
 import com.health.entity.HealthArticle;
 import com.health.entity.UserDietPreference;
+import com.health.entity.UserArticleCollect;
 import com.health.entity.UserArticleLike;
 import com.health.entity.UserReadRecord;
 import com.health.mapper.ArticleCommentMapper;
 import com.health.mapper.HealthArticleMapper;
+import com.health.mapper.UserArticleCollectMapper;
 import com.health.mapper.UserArticleLikeMapper;
 import com.health.mapper.UserDietPreferenceMapper;
 import com.health.mapper.UserReadRecordMapper;
@@ -45,6 +47,9 @@ public class HealthArticleServiceImpl implements HealthArticleService {
     @Autowired
     private ArticleCommentMapper articleCommentMapper;
 
+    @Autowired
+    private UserArticleCollectMapper userArticleCollectMapper;
+
     @Override
     public List<HealthArticle> getAllArticles() {
         return healthArticleMapper.selectList(new QueryWrapper<HealthArticle>().orderByDesc("publish_date", "create_time"));
@@ -66,6 +71,19 @@ public class HealthArticleServiceImpl implements HealthArticleService {
             return getPublishedArticles();
         }
         return healthArticleMapper.selectByCategory(category.trim());
+    }
+
+    @Override
+    public List<HealthArticle> getArticlesByUserId(Long userId) {
+        if (userId == null) {
+            return new ArrayList<>();
+        }
+        // 不加 status 条件：用户要看得到自己已下架（草稿）的文章，否则撤回后就"消失得找不到了"
+        return healthArticleMapper.selectList(
+            new QueryWrapper<HealthArticle>()
+                .eq("user_id", userId)
+                .orderByDesc("create_time")
+        );
     }
 
     @Override
@@ -128,8 +146,28 @@ public class HealthArticleServiceImpl implements HealthArticleService {
         return healthArticleMapper.selectById(article.getId());
     }
 
+    /**
+     * 删除文章（物理删除）。
+     *
+     * 必须先清子表：article_comment / user_article_like / user_article_collect /
+     * user_read_record 四张表都以 ON DELETE RESTRICT 引用 health_article.id。
+     * 只要文章被点过一次赞、收到过一条评论、被读过一次，直接 deleteById
+     * 就会抛外键约束失败 —— 这正是「管理员也删不掉文章」的根因，
+     * 以前一直靠「下架」兜底，数据其实从未被真正清理过。
+     *
+     * 为什么物理删而不是软删：UGC 撤回的用户预期是内容彻底消失；
+     * 软删则要在每个查询处补 is_deleted 条件，漏一处就等于没删干净。
+     */
+    @Transactional
     @Override
     public boolean deleteArticle(Long id) {
+        if (id == null) {
+            return false;
+        }
+        articleCommentMapper.delete(new QueryWrapper<ArticleComment>().eq("article_id", id));
+        userArticleLikeMapper.delete(new QueryWrapper<UserArticleLike>().eq("article_id", id));
+        userArticleCollectMapper.delete(new QueryWrapper<UserArticleCollect>().eq("article_id", id));
+        userReadRecordMapper.delete(new QueryWrapper<UserReadRecord>().eq("article_id", id));
         return healthArticleMapper.deleteById(id) > 0;
     }
 

@@ -34,6 +34,18 @@ public class HealthArticle implements Serializable {
     @TableField("author")
     private String author;
 
+    /**
+     * 发布者用户 id。
+     *
+     * 为什么在 author 之外还要存这个：
+     *   author 是「署名」，用户可以随便改（publish 允许自定义 author），
+     *   拿它判归属等于让用户改个名字就能认领别人的文章。
+     *   历史数据这一列为空（加列之前发布的文章），
+     *   所以删除权限判定里保留了「作者名 == 本人用户名」的退化分支。
+     */
+    @TableField("user_id")
+    private Long userId;
+
     @TableField("suitable_for")
     private String suitableFor;
 
@@ -121,6 +133,14 @@ public class HealthArticle implements Serializable {
 
     public void setAuthor(String author) {
         this.author = author;
+    }
+
+    public Long getUserId() {
+        return userId;
+    }
+
+    public void setUserId(Long userId) {
+        this.userId = userId;
     }
 
     public String getSuitableFor() {

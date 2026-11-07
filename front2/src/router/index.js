@@ -108,6 +108,14 @@ const routes = [
         meta: { nav: 'knowledge', title: '文章详情 · 膳衡' }
       },
       {
+        /* 我的文章：自己发布的内容列表 + 自助删除。
+           nav 挂 knowledge，因为它是「知识」这条业务线的个人视角 */
+        path: 'my-articles',
+        name: 'my-articles',
+        component: () => import('@/views/MyArticlesView.vue'),
+        meta: { nav: 'knowledge', title: '我的文章 · 膳衡' }
+      },
+      {
         path: 'assistant',
         name: 'assistant',
         component: () => import('@/views/AssistantView.vue'),

@@ -84,14 +84,23 @@ def admin_token():
     return _admin_token
 
 
+def _article_gone(article_id, token):
+    """确认文章真的没了（删除是"写了就算成功"的典型，必须回查）。
+
+    为什么要回查：/article/delete 对"文章不存在"也返回 HTTP 200 + code 200，
+    只看状态码会把「压根没删掉」当成「删掉了」—— 测试库就是这么慢慢变脏的。
+    """
+    resp = api("GET", f"/article/detail/{article_id}", token)
+    body = resp.json() if resp.text else {}
+    return body.get("code") != 200 or not body.get("data")
+
+
 def _unpublish_article(article_id, adm):
     """把文章下架（status=0）。
 
-    为什么需要这个兜底：/article/delete 目前**删不掉** ——
-    文章被评论 / 点赞 / 阅读历史外键引用，删除时直接
-    SQLIntegrityConstraintViolation（后端没有先清子表也没有级联）。
-    这是接口缺陷（见 README「已知缺陷」），但用例不能因为接口坏了就放任数据堆积，
-    所以退一步：下架。下架后所有列表/搜索都看不到它，污染面归零。
+    这是最后一道兜底：真删失败时至少让它从所有列表/搜索里消失。
+    以前它是**唯一**手段 —— /article/delete 卡在四张子表的外键上
+    （2026-11-08 已在后端补了级联清理，现在正常情况走真删）。
     """
     resp = api("GET", f"/article/detail/{article_id}", adm)
     body = resp.json() if resp.text else {}
@@ -156,16 +165,32 @@ class Cleanup:
         self._tasks.append(lambda: delete(f"/recipe/delete/{rid}", self.token))
         return self
 
-    def article(self, article_id):
+    def article(self, article_id, token=None):
+        """删一篇用例造的文章。
+
+        三级策略（2026-11-08 后）：
+          1) 用**作者自己的身份**删 —— 走的是这次新放开的"作者可删"真实权限路径，
+             顺带把这条权限本身也覆盖了一遍；
+          2) 不行就换管理员删 —— 清理越权对照组的文章时会走这里；
+          3) 还不行才降级下架，并喊出来。
+
+        每一步都回查文章是否真的没了（_article_gone），
+        不把"接口返 200 但没删掉"当成成功。
+        """
         aid = article_id
+        tok = token or self.token
 
         def _del():
             try:
+                ok, msg = delete(f"/article/delete/{aid}", tok)
+                if ok and _article_gone(aid, tok):
+                    return True, "已删除"
+
                 adm = admin_token()
                 ok, msg = delete(f"/article/delete/{aid}", adm)
-                if ok:
-                    return True, msg
-                # 删除被外键挡住是**已知接口缺陷**，不是用例的问题 —— 自动降级为下架
+                if ok and _article_gone(aid, adm):
+                    return True, "已删除（管理员）"
+
                 return _unpublish_article(aid, adm)
             except Exception as exc:  # noqa: BLE001
                 return False, str(exc)[:160]
