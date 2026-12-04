@@ -1,0 +1,2 @@
+21:52:38 I → GET  /user/profile      200      4ms
+21:52:38 I → PUT  /user/profile      200     10ms

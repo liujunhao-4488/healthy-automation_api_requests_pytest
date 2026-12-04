@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1530 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:59 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:57",
+      "id": 7573,
+      "text": "一天只吃一顿饭能不能达到这个速度？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:59",
+      "ragUsed": false,
+      "id": 7574,
+      "text": "一天只吃一顿饭，短期内体重可能掉得很快，但很难稳定达到每周 2 斤左右的安全速度，而且不建议这么做。\n\n原因在于：一天一顿很难在一餐里吃够全天所需的蛋白质、维生素和矿物质，掉下去的体重里水分和肌肉占比很高，脂肪反而不一定减得多；长时间空腹还容易引起低血糖、头晕乏力、胃部不适，之后那一餐也更容易吃多，形成“饿—暴食”的循环。速度上看，前一两周可能因为糖原和水分流失显得很快，之后就明显放缓，甚至因为代谢适应而停滞，反弹风险也高。\n\n想加快速度，更稳妥的是把同样的热量分成 2～3 餐，保证蛋白质吃够，配合力量训练和日常活动量，而不是靠压缩餐次。如果你有慢性病、正在服药，或想尝试断食类方案，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3567,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一天只吃一顿饭，短期内体重可能掉得很快，但很难稳定达到每周 2 斤左右的安全速度，而且不建议这么做。  原因在于：一天一顿很难在一餐里吃够全天所需的蛋白质、维生素和矿物质，掉下去的体重里水分和肌肉占比很高，脂肪反而不一定减得多；长时间空腹…",
+      "messageCount": 6,
+      "lastMessageAt": "2026-12-04T21:51:59.127817768",
+      "createTime": "2026-12-04T21:51:54",
+      "updateTime": "2026-12-04T21:51:54",
+      "id": 3567,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

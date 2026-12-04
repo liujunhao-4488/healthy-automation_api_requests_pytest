@@ -1,0 +1,55 @@
+HTTP 200　（耗时 866 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:13 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:13",
+      "id": 7503,
+      "text": "那鸡胸肉呢"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:14",
+      "ragUsed": false,
+      "id": 7504,
+      "text": "鸡胸肉一般都能吃，除非你对鸡肉过敏。它脂肪低、蛋白质高，很适合日常补充蛋白质，水煮、煎、烤都行，注意少油少盐、彻底做熟就好。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3536,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉一般都能吃，除非你对鸡肉过敏。它脂肪低、蛋白质高，很适合日常补充蛋白质，水煮、煎、烤都行，注意少油少盐、彻底做熟就好。",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-04T21:51:14.125506095",
+      "createTime": "2026-12-04T21:51:11",
+      "updateTime": "2026-12-04T21:51:11",
+      "id": 3536,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

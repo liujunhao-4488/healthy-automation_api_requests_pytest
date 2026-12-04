@@ -1,0 +1,5 @@
+21:50:34 I → POST /assistant/chat    200   1380ms
+21:50:34 I · AI    问「牛奶可以用什么代替」  → 牛奶的替代品主要看你想替代它的哪部分作用： 如果是为了补钙和蛋白质，无糖豆浆、强化钙的豆奶、低乳糖奶或酸奶都可以；对乳糖不耐受的人，酸奶和低乳糖奶通常更容易接受。 如果是为了烹饪或饮品口感，燕麦奶适合…
+21:50:34 I → DELETE /assistant/conversations/3491 200      6ms
+21:50:34 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3491,) | affected=2 | 1.0ms
+21:50:34 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3491,) | affected=1 | 0.8ms

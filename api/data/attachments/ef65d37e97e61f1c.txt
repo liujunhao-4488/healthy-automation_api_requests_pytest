@@ -1,0 +1,11 @@
+21:52:07 I → POST /assistant/chat    200   1292ms
+21:52:07 I · AI    问「什么是食物的升糖指数」  → 食物的升糖指数（GI）是衡量食物对血糖影响大小的一个参数：它反映人体进食一定量富含碳水化合物的食物后，2小时内血糖变化的大小。以一次性摄入50克葡萄糖的GI定为100，摄入含等量碳水化合物的其他食物后…
+21:52:08 I → POST /assistant/chat    200   1386ms
+21:52:08 I · AI    问「什么是食物的升糖指数」  → 升糖指数（GI）是衡量食物升高血糖快慢的一个参数。按《成人糖尿病食养指南》的定义，它以摄入 50g 葡萄糖后的血糖反应为 100，再比较含等量碳水化合物的某种食物在进食后 2 小时内引起的血糖变化大小…
+21:52:10 I → POST /assistant/chat    200   1544ms
+21:52:10 I · AI    问「什么是食物的升糖指数」  → 升糖指数（GI）是衡量食物引起餐后血糖变化的一个参数：以摄入 50g 葡萄糖的血糖反应为 100，吃含等量碳水化合物的某种食物后，2 小时内血糖变化的大小与之相比，就得出这种食物的 GI 值。GI 越…
+21:52:10 I → DELETE /assistant/conversations/3574 200      6ms
+21:52:10 I → DELETE /assistant/conversations/3575 200      7ms
+21:52:10 I → DELETE /assistant/conversations/3576 200      7ms
+21:52:10 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s,%s) | args=(3574, 3575, 3576) | affected=6 | 1.4ms
+21:52:10 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s,%s) | args=(3574, 3575, 3576) | affected=3 | 0.9ms

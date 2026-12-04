@@ -1,0 +1,5 @@
+21:49:46 I → POST /assistant/chat    200   1518ms
+21:49:46 I · AI    问「我草莓过敏，还能吃什么水果」  → 草莓过敏通常只是对草莓这一种水果敏感，大多数其他水果是可以吃的。苹果、梨、香蕉、橙子、猕猴桃、葡萄、蓝莓、西瓜、桃子等都可以作为替代，营养上也够丰富。如果以前吃其他水果没出过问题，正常吃就行。 需要注…
+21:49:46 I → DELETE /assistant/conversations/3453 200      8ms
+21:49:46 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3453,) | affected=2 | 1.4ms
+21:49:46 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3453,) | affected=1 | 0.9ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 921 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:37 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:36",
+      "id": 7431,
+      "text": "帮我写个脚本批量重命名文件"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:37",
+      "ragUsed": false,
+      "id": 7432,
+      "text": "抱歉，批量重命名文件属于编程和系统操作，不在我负责的饮食与健康范围内，我无法提供脚本。如果你有食材替换、食谱分析、三餐搭配、营养成分估算、控油控糖控钠或体重管理方面的问题，我很乐意帮忙。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3501,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "抱歉，批量重命名文件属于编程和系统操作，不在我负责的饮食与健康范围内，我无法提供脚本。如果你有食材替换、食谱分析、三餐搭配、营养成分估算、控油控糖控钠或体重管理方面的问题，我很乐意帮忙。",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:37.101544969",
+      "createTime": "2026-12-04T21:50:36",
+      "updateTime": "2026-12-04T21:50:36",
+      "id": 3501,
+      "title": "帮我写个脚本批量重命名文..."
+    }
+  },
+  "message": "发送消息成功"
+}

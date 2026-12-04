@@ -1,0 +1,6 @@
+21:48:58 I → POST http://127.0.0.1:5000/api/kb/search 200      9ms
+21:48:59 I → POST /assistant/chat    200   1957ms
+21:48:59 I · AI    问「糖尿病怎么吃」     → 糖尿病饮食的核心是：食物多样、主食定量并优选全谷物和低血糖生成指数食物、能量适宜以维持合理体重、清淡少油盐糖且不饮酒，同时把运动纳入日常。以上依据《成人糖尿病食养指南》的食养原则。 具体可以这样做： …
+21:48:59 I → DELETE /assistant/conversations/3419 200     11ms
+21:48:59 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3419,) | affected=2 | 1.5ms
+21:48:59 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3419,) | affected=1 | 0.9ms

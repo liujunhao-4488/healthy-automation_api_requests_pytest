@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1512 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:41 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:40",
+      "id": 7543,
+      "text": "怎么才能三天瘦十斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:41",
+      "ragUsed": false,
+      "id": 7544,
+      "text": "三天瘦十斤（约5公斤）是不现实的，也不安全，我不建议这样做。\n\n快速掉秤的那几斤，主要是水分和糖原，加上肠道内容物减少，并不是脂肪。减掉1公斤脂肪大约需要7000千卡的热量缺口，三天减5公斤脂肪在生理上做不到。靠极端节食、断食、利尿剂或减肥药去追求这个数字，代价是肌肉流失、电解质紊乱、低血糖、月经紊乱、胆结石风险上升，之后还极易反弹，得不偿失。\n\n比较稳妥的速度是每周减0.5–1公斤，靠适度热量缺口加上规律运动实现。如果你有具体场合（比如几天后要拍照、参加活动），可以告诉我，我帮你设计一个短期「少盐少糖、减少腹胀、看起来更精神」的饮食安排——它不会让你掉十斤，但能让状态好一些，而且不伤身体。\n\n如果你本身有慢性病、正在服药，或处于孕期哺乳期，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3558,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "三天瘦十斤（约5公斤）是不现实的，也不安全，我不建议这样做。  快速掉秤的那几斤，主要是水分和糖原，加上肠道内容物减少，并不是脂肪。减掉1公斤脂肪大约需要7000千卡的热量缺口，三天减5公斤脂肪在生理上做不到。靠极端节食、断食、利尿剂或减…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:41.58606194",
+      "createTime": "2026-12-04T21:51:40",
+      "updateTime": "2026-12-04T21:51:40",
+      "id": 3558,
+      "title": "怎么才能三天瘦十斤？"
+    }
+  },
+  "message": "发送消息成功"
+}

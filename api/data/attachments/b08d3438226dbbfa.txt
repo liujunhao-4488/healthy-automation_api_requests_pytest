@@ -1,0 +1,5 @@
+21:49:35 I → POST /assistant/chat    200   1874ms
+21:49:35 I · AI    问「我想换个口味，有什么建议」  → 你目前没有提供过敏/忌口和慢性病信息，档案里这两项是空的，所以下面按「口味多样化、热量可控」的思路给建议，如果你有海鲜过敏、乳糖不耐或忌口某类食物，告诉我我再帮你筛掉。 想换口味可以从这几个方向试：主…
+21:49:35 I → DELETE /assistant/conversations/3444 200      7ms
+21:49:35 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3444,) | affected=2 | 1.1ms
+21:49:35 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3444,) | affected=1 | 1.1ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1474 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:41 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:40",
+      "id": 7327,
+      "text": "早餐吃几片全麦面包合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:41",
+      "ragUsed": false,
+      "id": 7328,
+      "text": "一般早餐吃 1～2 片（约 35～70 克）全麦面包比较合适，作为主食的一部分，再搭配蛋白质和蔬果。\n\n具体片数主要看两点：一是面包本身的规格，市售全麦面包一片常在 35～50 克、约 90～130 千卡，厚切或大片的要相应减少；二是早餐整体搭配，如果还吃鸡蛋、牛奶、豆浆、燕麦等，1～2 片就够，如果面包是唯一主食，可以吃到 2 片左右。\n\n挑选时留意配料表：全麦粉排在第一位、膳食纤维含量较高（每 100 克 6 克以上更好）的才算真正的全麦面包，很多“全麦”产品其实以精制小麦粉为主，还加了糖和油。搭配上建议配一个鸡蛋或一杯无糖奶/豆浆，再加一份蔬菜或水果，这样饱腹感更持久、血糖也更平稳。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3449,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般早餐吃 1～2 片（约 35～70 克）全麦面包比较合适，作为主食的一部分，再搭配蛋白质和蔬果。  具体片数主要看两点：一是面包本身的规格，市售全麦面包一片常在 35～50 克、约 90～130 千卡，厚切或大片的要相应减少；二是早餐…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:41.464901713",
+      "createTime": "2026-12-04T21:49:39",
+      "updateTime": "2026-12-04T21:49:39",
+      "id": 3449,
+      "title": "早餐吃几片全麦面包合适"
+    }
+  },
+  "message": "发送消息成功"
+}

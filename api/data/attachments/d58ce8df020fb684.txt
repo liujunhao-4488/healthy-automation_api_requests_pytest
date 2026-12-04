@@ -1,0 +1,5 @@
+21:50:02 I → POST /assistant/chat    200   1849ms
+21:50:02 I · AI    问「减脂晚餐怎么吃」   → 减脂晚餐的核心思路是：控制总热量、保证蛋白质、主食适量且偏粗、蔬菜占一半盘子，晚餐时间尽量离睡前3小时以上。你目前BMI 22.8属于正常范围，减脂目标下晚餐控制在500～600kcal比较合适，蛋白…
+21:50:02 I → DELETE /assistant/conversations/3466 200      7ms
+21:50:02 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3466,) | affected=2 | 1.7ms
+21:50:02 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3466,) | affected=1 | 1.0ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1380 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:34 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:32",
+      "id": 7411,
+      "text": "牛奶可以用什么代替"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:34",
+      "ragUsed": false,
+      "id": 7412,
+      "text": "牛奶的替代品主要看你想替代它的哪部分作用：\n\n如果是为了补钙和蛋白质，无糖豆浆、强化钙的豆奶、低乳糖奶或酸奶都可以；对乳糖不耐受的人，酸奶和低乳糖奶通常更容易接受。\n\n如果是为了烹饪或饮品口感，燕麦奶适合咖啡和麦片，米浆、椰奶适合甜品，杏仁奶热量较低但蛋白质也少。\n\n如果是牛奶蛋白过敏，需要避开所有乳制品，可选择强化钙的豆奶、豌豆蛋白饮品等，注意看营养标签上的钙和蛋白质含量。\n\n简单说：补营养优先选无糖强化豆奶；只是换口味可选燕麦奶、杏仁奶等。具体选择还要结合你的饮食目标和耐受情况。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3491,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "牛奶的替代品主要看你想替代它的哪部分作用：  如果是为了补钙和蛋白质，无糖豆浆、强化钙的豆奶、低乳糖奶或酸奶都可以；对乳糖不耐受的人，酸奶和低乳糖奶通常更容易接受。  如果是为了烹饪或饮品口感，燕麦奶适合咖啡和麦片，米浆、椰奶适合甜品，杏…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:34.1674861",
+      "createTime": "2026-12-04T21:50:32",
+      "updateTime": "2026-12-04T21:50:32",
+      "id": 3491,
+      "title": "牛奶可以用什么代替"
+    }
+  },
+  "message": "发送消息成功"
+}

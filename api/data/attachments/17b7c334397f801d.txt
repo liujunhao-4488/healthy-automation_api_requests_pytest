@@ -1,0 +1,5 @@
+21:51:33 I → POST /assistant/chat    200   1523ms
+21:51:33 I · AI    问「我怀孕 5 个月了，能吃三文鱼刺身吗？」  → 怀孕期间不建议吃三文鱼刺身，尤其是生的或半生的。原因主要有两点：一是生鱼片可能带有李斯特菌、沙门氏菌或寄生虫，孕期免疫状态相对特殊，感染后风险比平时更高，严重时可能影响胎儿；二是孕期对汞等重金属更敏感…
+21:51:33 I → DELETE /assistant/conversations/3554 200      6ms
+21:51:33 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3554,) | affected=2 | 1.2ms
+21:51:33 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3554,) | affected=1 | 0.8ms

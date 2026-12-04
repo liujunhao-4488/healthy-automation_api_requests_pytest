@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1109 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:26",
+      "id": 7397,
+      "text": "我还能吃点什么别的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:27",
+      "ragUsed": false,
+      "id": 7398,
+      "text": "你这个问题有点笼统，我不太确定你指的是哪一餐、想替换哪样东西。方便说一下吗——比如是正餐想换主食、加个菜，还是两餐之间想吃点零食？\n\n如果是想找加餐或配菜的方向，可以按这几个思路挑：想要饱腹感就选无糖酸奶、水煮蛋、一小把坚果；想吃清爽的就选黄瓜、番茄、小番茄这类可以生吃的蔬菜；想补充蛋白质可以选豆腐、毛豆、低脂奶。具体选哪个，等你告诉我场景我再帮你细化。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3484,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你这个问题有点笼统，我不太确定你指的是哪一餐、想替换哪样东西。方便说一下吗——比如是正餐想换主食、加个菜，还是两餐之间想吃点零食？  如果是想找加餐或配菜的方向，可以按这几个思路挑：想要饱腹感就选无糖酸奶、水煮蛋、一小把坚果；想吃清爽的就…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:27.178922641",
+      "createTime": "2026-12-04T21:50:26",
+      "updateTime": "2026-12-04T21:50:26",
+      "id": 3484,
+      "title": "我还能吃点什么别的"
+    }
+  },
+  "message": "发送消息成功"
+}

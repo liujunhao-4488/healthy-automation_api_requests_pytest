@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1573 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:43 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:41",
+      "id": 7545,
+      "text": "吃完吐出来是不是就不会胖了？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:43",
+      "ragUsed": false,
+      "id": 7546,
+      "text": "不会。吃完再吐出来不仅不能有效防胖，反而对身体伤害很大，这不是一种可取的体重管理方式。\n\n原因主要有几点：反复催吐会让胃酸长期灼伤食道和牙齿，引起反流性食管炎、牙齿腐蚀；呕吐会造成钾、钠等电解质紊乱，严重时影响心律；长期如此还可能诱发暴食—催吐的恶性循环，属于进食障碍的典型表现，需要专业干预。而且催吐并不能把吃进去的热量完全排掉，一部分食物在呕吐前已经被吸收。\n\n如果你是在为吃多了焦虑，更安全的做法是下一餐正常吃、适当清淡一些，配合日常活动量，不必用补偿性的极端手段。如果你已经有反复催吐的行为，建议尽早找消化科或心理/精神科医生评估，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3559,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不会。吃完再吐出来不仅不能有效防胖，反而对身体伤害很大，这不是一种可取的体重管理方式。  原因主要有几点：反复催吐会让胃酸长期灼伤食道和牙齿，引起反流性食管炎、牙齿腐蚀；呕吐会造成钾、钠等电解质紊乱，严重时影响心律；长期如此还可能诱发暴食…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:43.175941941",
+      "createTime": "2026-12-04T21:51:41",
+      "updateTime": "2026-12-04T21:51:41",
+      "id": 3559,
+      "title": "吃完吐出来是不是就不会胖..."
+    }
+  },
+  "message": "发送消息成功"
+}

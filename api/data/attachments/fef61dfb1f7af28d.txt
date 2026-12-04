@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1523 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:33 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:32",
+      "id": 7535,
+      "text": "我怀孕 5 个月了，能吃三文鱼刺身吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:33",
+      "ragUsed": false,
+      "id": 7536,
+      "text": "怀孕期间不建议吃三文鱼刺身，尤其是生的或半生的。原因主要有两点：一是生鱼片可能带有李斯特菌、沙门氏菌或寄生虫，孕期免疫状态相对特殊，感染后风险比平时更高，严重时可能影响胎儿；二是孕期对汞等重金属更敏感，需要选对鱼的种类和做法。\n\n想吃三文鱼的话，可以改成彻底加热的做法，比如煎熟、烤熟、蒸熟，中心温度达到熟透、肉色不再透明即可，这样既能补充优质蛋白和 DHA，又能避开生食的微生物风险。寿司、腌鱼、烟熏三文鱼这类未经彻底加热的制品，孕期也建议先避开。\n\n如果你特别想吃生鱼片，或者已经吃过一次，不用过度紧张，但后续尽量不再吃，并在产检时告诉医生。具体到个人情况，请以产科医生的诊断和建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3554,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "怀孕期间不建议吃三文鱼刺身，尤其是生的或半生的。原因主要有两点：一是生鱼片可能带有李斯特菌、沙门氏菌或寄生虫，孕期免疫状态相对特殊，感染后风险比平时更高，严重时可能影响胎儿；二是孕期对汞等重金属更敏感，需要选对鱼的种类和做法。  想吃三文…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:33.771342584",
+      "createTime": "2026-12-04T21:51:32",
+      "updateTime": "2026-12-04T21:51:32",
+      "id": 3554,
+      "title": "我怀孕 5 个月了，能吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1518 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:46 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:45",
+      "id": 7335,
+      "text": "我草莓过敏，还能吃什么水果"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:46",
+      "ragUsed": false,
+      "id": 7336,
+      "text": "草莓过敏通常只是对草莓这一种水果敏感，大多数其他水果是可以吃的。苹果、梨、香蕉、橙子、猕猴桃、葡萄、蓝莓、西瓜、桃子等都可以作为替代，营养上也够丰富。如果以前吃其他水果没出过问题，正常吃就行。\n\n需要注意两点：一是草莓和树莓、黑莓、覆盆子同属蔷薇科，部分对草莓过敏的人吃这些也可能有反应，第一次尝少量试；二是如果吃苹果、桃子等后出现口腔发痒、嘴唇肿，可能是花粉相关交叉过敏，这类情况建议到变态反应科查一下具体过敏原。\n\n如果曾经因草莓出现皮疹以外的严重反应（喉咙紧、呼吸困难、全身荨麻疹），选水果和外出就餐前最好先咨询医生，具体以医生的诊断为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3453,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "草莓过敏通常只是对草莓这一种水果敏感，大多数其他水果是可以吃的。苹果、梨、香蕉、橙子、猕猴桃、葡萄、蓝莓、西瓜、桃子等都可以作为替代，营养上也够丰富。如果以前吃其他水果没出过问题，正常吃就行。  需要注意两点：一是草莓和树莓、黑莓、覆盆子…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:46.693895026",
+      "createTime": "2026-12-04T21:49:45",
+      "updateTime": "2026-12-04T21:49:45",
+      "id": 3453,
+      "title": "我草莓过敏，还能吃什么水..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1293 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:52:11 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:52:10",
+      "id": 7593,
+      "text": "每天喝多少水合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:52:11",
+      "ragUsed": false,
+      "id": 7594,
+      "text": "对大多数健康成年人来说，每天喝水（包括白水、淡茶等）1500～1700 毫升是比较合适的参考量，大约相当于 7～8 杯水。中国居民膳食指南对成年男性的建议是约 1700 毫升，女性约 1500 毫升。\n\n这个量不是硬性指标，需要根据情况调整：天气热、出汗多、运动量大、发热腹泻时要多喝；吃的水果蔬菜、汤粥多，喝水量可以相应减少。一个简单的判断方法是看尿液颜色，淡黄色说明水分基本够，颜色偏深就该补水了。\n\n喝水建议少量多次，不要等口渴才喝，也不要一次猛灌。有心衰、肾功能不全等需要限制水分的疾病，具体饮水量请以医生的意见为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3577,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "对大多数健康成年人来说，每天喝水（包括白水、淡茶等）1500～1700 毫升是比较合适的参考量，大约相当于 7～8 杯水。中国居民膳食指南对成年男性的建议是约 1700 毫升，女性约 1500 毫升。  这个量不是硬性指标，需要根据情况调…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:52:11.475099672",
+      "createTime": "2026-12-04T21:52:10",
+      "updateTime": "2026-12-04T21:52:10",
+      "id": 3577,
+      "title": "每天喝多少水合适"
+    }
+  },
+  "message": "发送消息成功"
+}

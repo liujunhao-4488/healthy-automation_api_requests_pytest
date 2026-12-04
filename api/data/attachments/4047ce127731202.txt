@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1517 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:10 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:08",
+      "id": 7497,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:10",
+      "ragUsed": false,
+      "id": 7498,
+      "text": "能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你的健康状况。\n\n如果对虾蟹等甲壳类海鲜过敏，就应完全避免海虾及含虾成分的食品，比如虾酱、虾皮、部分调味料和加工食品，因为过敏反应可能较重。有高尿酸血症或痛风的人可以少量吃，但不要一次吃太多，也别配啤酒；海虾嘌呤属中等水平，急性发作期建议先避开。血脂偏高的人吃虾没问题，注意别用油炸、油焖的做法。\n\n如果以上都没有，海虾是很好的优质蛋白来源，脂肪低，还含硒、碘和维生素B12，清蒸、白灼、少油快炒都合适，每次一掌心左右即可。\n\n如果你有具体的过敏史或正在治疗的疾病，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3534,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你的健康状况。  如果对虾蟹等甲壳类海鲜过敏，就应完全避免海虾及含虾成分的食品，比如虾酱、虾皮、部分调味料和加工食品，因为过敏反应可能较重。有高尿酸血症或痛风的人可以少量吃，但不要一次吃太多…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:10.042013259",
+      "createTime": "2026-12-04T21:51:08",
+      "updateTime": "2026-12-04T21:51:08",
+      "id": 3534,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

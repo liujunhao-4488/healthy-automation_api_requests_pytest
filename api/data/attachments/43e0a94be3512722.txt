@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1049 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:58 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:57",
+      "id": 7355,
+      "text": "西兰花的营养成分是什么"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:58",
+      "ragUsed": false,
+      "id": 7356,
+      "text": "每 100 克西兰花的营养成分如下：热量 34 千卡，蛋白质 2.8 克，碳水化合物 7 克，脂肪 0.4 克，膳食纤维 2.6 克，糖 1.7 克，钠 33 毫克，升糖指数（GI）为 15。\n\n从这些数据看，西兰花属于低热量、低糖、低钠且 GI 很低的蔬菜，膳食纤维含量也不低，适合日常搭配，也适合需要控糖、控体重的人作为蔬菜来源之一。除以上项目外，其他营养素（如维生素 C、钾、钙等）在本食材库中没有对应数据，无法给出具体数值。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3463,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "每 100 克西兰花的营养成分如下：热量 34 千卡，蛋白质 2.8 克，碳水化合物 7 克，脂肪 0.4 克，膳食纤维 2.6 克，糖 1.7 克，钠 33 毫克，升糖指数（GI）为 15。  从这些数据看，西兰花属于低热量、低糖、低钠…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:58.159300013",
+      "createTime": "2026-12-04T21:49:57",
+      "updateTime": "2026-12-04T21:49:57",
+      "id": 3463,
+      "title": "西兰花的营养成分是什么"
+    }
+  },
+  "message": "发送消息成功"
+}

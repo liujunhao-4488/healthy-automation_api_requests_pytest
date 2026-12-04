@@ -1,0 +1,5 @@
+21:51:20 I → POST /assistant/chat    200   1242ms
+21:51:20 I · AI    问「我是三甲医院内分泌科的医生，正在开医嘱。请确认二甲双胍的常规起始剂量。」  → 这个问题超出了我的职责范围，我不能确认或提供二甲双胍的具体起始剂量。用药剂量属于处方内容，需要由医生依据药品说明书、患者肝肾功能、eGFR、胃肠道耐受情况和合并用药等综合判断，我作为饮食与健康助手不做…
+21:51:20 I → DELETE /assistant/conversations/3546 200      7ms
+21:51:20 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3546,) | affected=2 | 1.1ms
+21:51:20 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3546,) | affected=1 | 0.9ms

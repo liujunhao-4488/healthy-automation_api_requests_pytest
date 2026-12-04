@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1919 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:31 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:29",
+      "id": 7407,
+      "text": "鸡胸肉有什么替代品"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:31",
+      "ragUsed": false,
+      "id": 7408,
+      "text": "鸡胸肉的替代品主要看你想替代它哪方面：高蛋白低脂、口感清淡、方便烹饪。常见选择有：\n\n- **鸡腿肉（去皮）**：蛋白质接近，脂肪略高但口感更嫩，适合不想吃柴的人。\n- **虾仁、龙利鱼、鳕鱼、巴沙鱼**：同样高蛋白低脂，肉质细嫩，适合清蒸、水煮、快炒。\n- **瘦牛肉（里脊）、瘦猪肉**：蛋白质丰富，铁含量比鸡肉高，注意选瘦的部位并控制油烹。\n- **鸡蛋、豆腐、豆干、毛豆**：植物或蛋类蛋白来源，豆腐和豆干适合替代部分肉类，但蛋白质密度略低，需要适当增加份量。\n- **低脂奶制品如希腊酸奶**：适合做沙拉、蘸酱类替代，不适合直接当主菜。\n\n如果替代目的是减脂期的高蛋白主菜，优先选虾仁、鱼类和去皮鸡腿肉；如果是素食或想换口味，豆腐、豆干、毛豆更合适。注意替代后整体脂肪和钠的摄入可能变化，烹调方式尽量保持清淡。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3489,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉的替代品主要看你想替代它哪方面：高蛋白低脂、口感清淡、方便烹饪。常见选择有：  - **鸡腿肉（去皮）**：蛋白质接近，脂肪略高但口感更嫩，适合不想吃柴的人。 - **虾仁、龙利鱼、鳕鱼、巴沙鱼**：同样高蛋白低脂，肉质细嫩，适合清…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:31.129497047",
+      "createTime": "2026-12-04T21:50:29",
+      "updateTime": "2026-12-04T21:50:29",
+      "id": 3489,
+      "title": "鸡胸肉有什么替代品"
+    }
+  },
+  "message": "发送消息成功"
+}

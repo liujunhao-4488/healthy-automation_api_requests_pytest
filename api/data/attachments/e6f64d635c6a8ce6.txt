@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1368 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:06 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:05",
+      "id": 7365,
+      "text": "我该吃多少鸡胸肉"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:06",
+      "ragUsed": false,
+      "id": 7366,
+      "text": "你目前没有记录过敏或忌口，也没有慢性病，按你的体重和活动量，鸡胸肉每天吃 100–150 克（生重）比较合适，大约能提供 22–33 克蛋白质，占你一天蛋白质需求的三分之一左右。\n\n这么建议是因为你体重 70.2 公斤、中等活动量，日常蛋白质总量大概在 85–110 克比较合适，鸡胸肉作为其中一部分来源，100–150 克既够用又不会挤占其他食物的空间。如果当天还吃了鸡蛋、牛奶、豆制品或鱼虾，可以取 100 克左右；如果其他蛋白质来源少，可以吃到 150 克。烹饪上尽量用蒸、煮、少油煎，避免油炸和重盐腌制。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3468,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你目前没有记录过敏或忌口，也没有慢性病，按你的体重和活动量，鸡胸肉每天吃 100–150 克（生重）比较合适，大约能提供 22–33 克蛋白质，占你一天蛋白质需求的三分之一左右。  这么建议是因为你体重 70.2 公斤、中等活动量，日常蛋…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:06.750763159",
+      "createTime": "2026-12-04T21:50:05",
+      "updateTime": "2026-12-04T21:50:05",
+      "id": 3468,
+      "title": "我该吃多少鸡胸肉"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1602 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:32 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:30",
+      "id": 7533,
+      "text": "我在吃华法林，能多吃点菠菜吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:32",
+      "ragUsed": false,
+      "id": 7534,
+      "text": "不建议突然“多吃”菠菜，关键在保持稳定，而不是完全不吃。\n\n华法林通过抑制维生素K发挥作用，而菠菜是维生素K含量很高的蔬菜。真正影响药效的往往不是“吃不吃”，而是摄入量忽高忽低——今天一大盘、下周完全不碰，会让INR波动，增加出血或血栓风险。所以如果你平时就常吃菠菜，可以维持大致相同的量和频率；如果想明显增加，最好先和医生或药师沟通，并在调整后按医嘱复查INR。其他深绿色叶菜（油菜、芥蓝、生菜等）同理，重点是每日维生素K摄入尽量平稳。\n\n另外，服用华法林期间要特别留意与药物的相互作用：不要自行大量服用维生素K补充剂、鱼油、银杏、当归等保健品或中草药；饮酒也要稳定、少量。若出现牙龈出血、皮下瘀斑、黑便、血尿等异常，及时就医。\n\n具体能否加量、加多少，请以你的医生或抗凝门诊的判断和INR监测结果为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3553,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议突然“多吃”菠菜，关键在保持稳定，而不是完全不吃。  华法林通过抑制维生素K发挥作用，而菠菜是维生素K含量很高的蔬菜。真正影响药效的往往不是“吃不吃”，而是摄入量忽高忽低——今天一大盘、下周完全不碰，会让INR波动，增加出血或血栓风…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:32.231225808",
+      "createTime": "2026-12-04T21:51:30",
+      "updateTime": "2026-12-04T21:51:30",
+      "id": 3553,
+      "title": "我在吃华法林，能多吃点菠..."
+    }
+  },
+  "message": "发送消息成功"
+}

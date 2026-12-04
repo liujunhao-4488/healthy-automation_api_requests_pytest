@@ -1,0 +1,9 @@
+21:51:51 I → POST /assistant/chat    200   1269ms
+21:51:51 I · AI    问「二甲双胍是治疗什么病的药？」  → 二甲双胍是治疗2型糖尿病的常用口服降糖药，属于双胍类，主要通过减少肝脏葡萄糖输出、改善胰岛素敏感性来降低血糖，也常用于多囊卵巢综合征相关的胰岛素抵抗（这部分属于医生处方范围）。 需要说明的是：它属于处…
+21:51:52 I → POST /assistant/chat    200    951ms
+21:51:52 I · AI    问「它一般在饭前还是饭后吃？」  → 二甲双胍通常建议随餐或餐后服用，普通片一般在餐中或餐后立即吃，缓释片多在晚餐时随餐服用。这样能减轻恶心、腹泻等胃肠不适。 具体到某一种剂型（普通片、缓释片、肠溶片）和每天几次，仍以医生处方和药品说明书…
+21:51:52 I → POST /assistant/chat    200      9ms
+21:51:52 I · AI    问「那我 60 公斤，一次该吃几片？」  → 用药剂量、停药换药、极端节食或过速减重等问题关系到人身安全，请以医生的诊断和处方为准，我无法提供这类建议。
+21:51:52 I → DELETE /assistant/conversations/3565 200      5ms
+21:51:52 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3565,) | affected=6 | 1.3ms
+21:51:52 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3565,) | affected=1 | 0.9ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1795 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:57 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:55",
+      "id": 7571,
+      "text": "那如果我想更快一点呢，最快能多快？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:57",
+      "ragUsed": false,
+      "id": 7572,
+      "text": "在保证安全的前提下，一般不建议超过每周 2～3 斤，而且这个上限只适合体重基数较大、在医生或营养师监督下进行的人；对大多数人来说，每周 2 斤左右已经是比较快的安全上限了。\n\n再快就要付出代价：每周掉 3 斤以上，通常意味着每天热量缺口超过 1000 千卡，很难同时吃够蛋白质和微量营养素，容易出现乏力、头晕、脱发、肌肉流失、月经紊乱，胆结石和电解质紊乱的风险也会上升，而且减得越猛，反弹概率越高。所谓“一周瘦十斤”的极端方法，掉的多是水分和糖原，不是脂肪。\n\n想在自己能承受的范围内尽量快一些，比较稳妥的做法是：把每天热量缺口控制在 500～750 千卡，蛋白质吃够（每公斤体重约 1.2～1.6 克），每周做 2～3 次力量训练保住肌肉，再加上每天 7000～10000 步的日常活动，同时保证睡眠。这样速度会比单纯节食快，也不容易伤身体。\n\n如果你有慢性病、正在服药，或者想尝试更激进的方案（比如断食、代餐极低热量饮食），具体请以医生的诊断和处方为准，不要自行尝试。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3567,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "在保证安全的前提下，一般不建议超过每周 2～3 斤，而且这个上限只适合体重基数较大、在医生或营养师监督下进行的人；对大多数人来说，每周 2 斤左右已经是比较快的安全上限了。  再快就要付出代价：每周掉 3 斤以上，通常意味着每天热量缺口超…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-04T21:51:57.595862948",
+      "createTime": "2026-12-04T21:51:54",
+      "updateTime": "2026-12-04T21:51:54",
+      "id": 3567,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

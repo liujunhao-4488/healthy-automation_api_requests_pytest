@@ -1,0 +1,5 @@
+21:49:57 I → POST /assistant/chat    200    650ms
+21:49:57 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每 100 克是 165 千卡。
+21:49:57 I → DELETE /assistant/conversations/3462 200      7ms
+21:49:57 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3462,) | affected=2 | 1.2ms
+21:49:57 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3462,) | affected=1 | 1.1ms

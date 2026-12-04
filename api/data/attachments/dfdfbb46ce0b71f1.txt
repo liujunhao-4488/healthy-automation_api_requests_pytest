@@ -1,0 +1,5 @@
+21:50:05 I → POST /assistant/chat    200   2742ms
+21:50:05 I · AI    问「我想控糖应该注意什么」  → 控糖的核心是控制血糖上升速度和总糖负荷，而不是完全不吃碳水。对你这样BMI 22.8、没有慢病、活动量中等的25岁男性来说，重点在“选对碳水、控制总量、搭配好餐次”，不必走极端。 具体可以注意这几点：…
+21:50:05 I → DELETE /assistant/conversations/3467 200      6ms
+21:50:05 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3467,) | affected=2 | 1.5ms
+21:50:05 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3467,) | affected=1 | 0.9ms

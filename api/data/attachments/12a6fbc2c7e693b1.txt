@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1994 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:16 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:14",
+      "id": 7383,
+      "text": "鸡胸肉怎么做才好吃"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:16",
+      "ragUsed": false,
+      "id": 7384,
+      "text": "鸡胸肉好吃的关键在于避免久煮变柴，提前腌制和控好火候是两条主线。\n\n最省事的做法是“盐水浸泡＋快煎”：鸡胸横切成约1.5厘米厚的片，用淡盐水（约1升水加5克盐）泡20分钟，捞出擦干，两面撒黑胡椒，平底锅中火每面煎2～3分钟，关火后盖盖焖2分钟。这样肉质保水，中心刚熟不老。\n\n想更嫩可以先用少量淀粉和蛋清抓匀腌10分钟再下锅，形成保护层锁住水分。喜欢重口味的话，用生抽、蒜末、少许蜂蜜和黑胡椒腌半小时，再用空气炸锅180℃烤10～12分钟，中途翻面，外焦里嫩。\n\n另外两个思路：一是切丁后大火快炒，搭配彩椒、西兰花，全程不超过3分钟；二是整块低温水煮或蒸（水微沸、约12分钟），放凉后手撕成丝，拌入柠檬汁、少许橄榄油和香菜，做凉拌鸡丝。\n\n注意别反复翻动、别煎到全白再继续加热，出锅前静置2～3分钟再切，汁水不容易流失。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3477,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉好吃的关键在于避免久煮变柴，提前腌制和控好火候是两条主线。  最省事的做法是“盐水浸泡＋快煎”：鸡胸横切成约1.5厘米厚的片，用淡盐水（约1升水加5克盐）泡20分钟，捞出擦干，两面撒黑胡椒，平底锅中火每面煎2～3分钟，关火后盖盖焖2…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:16.106945029",
+      "createTime": "2026-12-04T21:50:14",
+      "updateTime": "2026-12-04T21:50:14",
+      "id": 3477,
+      "title": "鸡胸肉怎么做才好吃"
+    }
+  },
+  "message": "发送消息成功"
+}

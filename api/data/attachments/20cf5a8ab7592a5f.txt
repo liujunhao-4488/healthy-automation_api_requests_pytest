@@ -1,0 +1,11 @@
+21:52:02 I → POST /assistant/chat    200   1664ms
+21:52:02 I · AI    问「菠菜为什么要焯水」  → 菠菜焯水主要是为了去掉草酸，同时改善口感和安全性。 草酸是菠菜里含量较高的天然成分，它会和钙结合成草酸钙，既影响钙的吸收，对容易长草酸钙结石的人也不友好。焯水能让大部分草酸溶到水里，一般沸水焯 30 …
+21:52:04 I → POST /assistant/chat    200   1722ms
+21:52:04 I · AI    问「菠菜为什么要焯水」  → 菠菜焯水主要是为了去掉草酸，同时改善口感和安全性。 草酸会和钙结合成草酸钙，既影响钙的吸收，对容易长草酸钙结石的人也不友好。焯水能让相当一部分草酸溶到水里，一般沸水焯 30 秒到 1 分钟就能去掉大半…
+21:52:05 I → POST /assistant/chat    200   1426ms
+21:52:05 I · AI    问「菠菜为什么要焯水」  → 菠菜焯水主要是为了去掉草酸，同时改善口感和安全性。 草酸会与钙结合成草酸钙，既影响钙、铁等矿物质的吸收，对容易长草酸钙结石的人也不友好。焯水能让大部分草酸溶到水里，一般沸水焯 30 秒到 1 分钟即可…
+21:52:05 I → DELETE /assistant/conversations/3571 200      6ms
+21:52:05 I → DELETE /assistant/conversations/3572 200      5ms
+21:52:05 I → DELETE /assistant/conversations/3573 200      5ms
+21:52:05 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s,%s) | args=(3571, 3572, 3573) | affected=6 | 1.3ms
+21:52:05 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s,%s) | args=(3571, 3572, 3573) | affected=3 | 1.0ms

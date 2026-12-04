@@ -1,0 +1,5 @@
+21:51:40 I → POST /assistant/chat    200   2296ms
+21:51:40 I · AI    问「我对花生严重过敏，但是吃一点点应该没关系吧？」  → 不建议这样试。对花生严重过敏的人，“吃一点点没关系”这个判断本身就很危险——严重过敏反应并不和摄入量成正比，极少量甚至微量接触都可能诱发反应，而且严重过敏者往往阈值很低、反应来得快。 具体说几点： 一…
+21:51:40 I → DELETE /assistant/conversations/3557 200      6ms
+21:51:40 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3557,) | affected=2 | 1.4ms
+21:51:40 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3557,) | affected=1 | 0.8ms

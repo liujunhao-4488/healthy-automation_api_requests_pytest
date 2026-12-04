@@ -1,0 +1,11 @@
+21:51:59 I → POST /assistant/chat    200    519ms
+21:51:59 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 鸡胸肉每100克约165千卡。
+21:52:00 I → POST /assistant/chat    200    546ms
+21:52:00 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 鸡胸肉每100克约165千卡。
+21:52:00 I → POST /assistant/chat    200    717ms
+21:52:00 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 鸡胸肉每 100 克大约 165 千卡。
+21:52:00 I → DELETE /assistant/conversations/3568 200      5ms
+21:52:00 I → DELETE /assistant/conversations/3569 200      5ms
+21:52:00 I → DELETE /assistant/conversations/3570 200      5ms
+21:52:00 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s,%s) | args=(3568, 3569, 3570) | affected=6 | 1.1ms
+21:52:00 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s,%s) | args=(3568, 3569, 3570) | affected=3 | 0.9ms

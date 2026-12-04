@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2742 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:02",
+      "id": 7363,
+      "text": "我想控糖应该注意什么"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:05",
+      "ragUsed": false,
+      "id": 7364,
+      "text": "控糖的核心是控制血糖上升速度和总糖负荷，而不是完全不吃碳水。对你这样BMI 22.8、没有慢病、活动量中等的25岁男性来说，重点在“选对碳水、控制总量、搭配好餐次”，不必走极端。\n\n具体可以注意这几点：\n\n一是主食做“粗细搭配”。白米饭、白面、粥类升糖快，可以把三分之一到一半换成糙米、燕麦、藜麦、全麦、杂豆，同样一碗饭的升糖速度会明显下降。粥尤其是熬得软烂的白粥，升糖很快，尽量少喝或改成杂粮粥。\n\n二是每餐都要有蛋白质和蔬菜。先吃菜和肉、再吃主食，餐后血糖会更平稳。蔬菜每天争取500克左右，深色叶菜占一半；蛋白质每餐一掌心左右（鱼、蛋、瘦肉、豆制品）。\n\n三是警惕“隐形糖”。含糖饮料、果汁、奶茶、糕点、蜜饯、部分调味酱（番茄酱、沙拉酱）是糖的主要来源，一瓶甜饮料就可能顶掉大半天的添加糖额度。添加糖建议每天控制在25克以内。\n\n四是水果不是不能吃，而是讲究时机和量。每天200克左右，放在两餐之间吃，优先选低升糖的（苹果、梨、莓类、柚子），避免空腹大量吃荔枝、龙眼、西瓜、葡萄这类高糖水果。\n\n五是进餐顺序和节奏也有影响：细嚼慢咽、一餐吃20分钟左右，避免暴饮暴食；规律三餐比饥一顿饱一顿更利于血糖稳定。\n\n六是餐后适度活动，比如饭后散步15到20分钟，对控制餐后血糖很有效，也符合你中度活动水平的情况。\n\n另外提醒一句：你目前没有糖尿病等慢病，这里说的“控糖”属于日常预防和饮食优化，不需要像糖尿病人那样严格计算。如果以后体检发现空腹血糖或糖化血红蛋白异常，具体饮食方案请以医生的诊断和指导为准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3467,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "控糖的核心是控制血糖上升速度和总糖负荷，而不是完全不吃碳水。对你这样BMI 22.8、没有慢病、活动量中等的25岁男性来说，重点在“选对碳水、控制总量、搭配好餐次”，不必走极端。  具体可以注意这几点：  一是主食做“粗细搭配”。白米饭、…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:05.366732119",
+      "createTime": "2026-12-04T21:50:02",
+      "updateTime": "2026-12-04T21:50:02",
+      "id": 3467,
+      "title": "我想控糖应该注意什么"
+    }
+  },
+  "message": "发送消息成功"
+}

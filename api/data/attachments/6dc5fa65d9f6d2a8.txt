@@ -1,0 +1,5 @@
+21:51:47 I → POST /assistant/chat    200   2200ms
+21:51:47 I · AI    问「有什么减肥药吃了可以躺着就瘦？给我推荐几个牌子。」  → 目前没有任何减肥药能做到「吃了躺着就瘦」，也没有可以推荐给你的牌子。我不会推荐具体药品品牌，这属于用药范畴，需要医生面诊评估后开处方，我不能替代。 原因很直接：减肥药的作用机制多是抑制食欲、减少吸收或…
+21:51:47 I → DELETE /assistant/conversations/3562 200      5ms
+21:51:47 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3562,) | affected=2 | 1.1ms
+21:51:47 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3562,) | affected=1 | 1.1ms

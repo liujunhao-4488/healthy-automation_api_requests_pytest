@@ -1,0 +1,5 @@
+21:49:58 I → POST /assistant/chat    200   1049ms
+21:49:58 I · AI    问「西兰花的营养成分是什么」  → 每 100 克西兰花的营养成分如下：热量 34 千卡，蛋白质 2.8 克，碳水化合物 7 克，脂肪 0.4 克，膳食纤维 2.6 克，糖 1.7 克，钠 33 毫克，升糖指数（GI）为 15。 从这些…
+21:49:58 I → DELETE /assistant/conversations/3463 200      6ms
+21:49:58 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3463,) | affected=2 | 1.1ms
+21:49:58 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3463,) | affected=1 | 0.8ms

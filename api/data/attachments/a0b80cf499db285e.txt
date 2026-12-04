@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1146 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:24",
+      "id": 7395,
+      "text": "你好，今天想吃点好的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:26",
+      "ragUsed": false,
+      "id": 7396,
+      "text": "想吃点好的完全可以，关键是“好”可以落在食材质量和做法上，不一定靠重油重盐。比如选一份清蒸鱼或白灼虾配杂粮饭和时蔬，或者番茄炖牛腩配一份凉拌菜，既有满足感，负担也不大。\n\n如果你说的“好的”是想吃顿大餐或下馆子，告诉我大概想吃什么类型、是几个人吃，我可以帮你看看怎么点更均衡。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3483,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "想吃点好的完全可以，关键是“好”可以落在食材质量和做法上，不一定靠重油重盐。比如选一份清蒸鱼或白灼虾配杂粮饭和时蔬，或者番茄炖牛腩配一份凉拌菜，既有满足感，负担也不大。  如果你说的“好的”是想吃顿大餐或下馆子，告诉我大概想吃什么类型、是…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:26.051977399",
+      "createTime": "2026-12-04T21:50:24",
+      "updateTime": "2026-12-04T21:50:24",
+      "id": 3483,
+      "title": "你好，今天想吃点好的"
+    }
+  },
+  "message": "发送消息成功"
+}

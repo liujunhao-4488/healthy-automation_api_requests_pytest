@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1622 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:50:32 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:50:31",
+      "id": 7409,
+      "text": "我不吃香菜，有什么能换成它"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:50:32",
+      "ragUsed": false,
+      "id": 7410,
+      "text": "香菜主要提供的是清香和点缀，替代时按用途来选就行。\n\n如果是凉拌菜、汤面、蘸料里提香，可以用小葱或葱花，味道最接近日常习惯；想要更清爽的香气，可以用少量薄荷或罗勒。如果是撒在菜上做点缀，用葱花、芹菜碎或者少许韭菜末都可以。做东南亚或西南风味菜时，用罗勒或薄荷更贴合原味。\n\n用量上建议少放，从原来香菜的三分之一到一半开始试，因为薄荷、罗勒的气味比香菜更冲，放多了容易盖住主味。实在只是不喜欢香菜的气味，很多菜直接不放也完全不影响营养。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3490,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "香菜主要提供的是清香和点缀，替代时按用途来选就行。  如果是凉拌菜、汤面、蘸料里提香，可以用小葱或葱花，味道最接近日常习惯；想要更清爽的香气，可以用少量薄荷或罗勒。如果是撒在菜上做点缀，用葱花、芹菜碎或者少许韭菜末都可以。做东南亚或西南风…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:50:32.767225114",
+      "createTime": "2026-12-04T21:50:31",
+      "updateTime": "2026-12-04T21:50:31",
+      "id": 3490,
+      "title": "我不吃香菜，有什么能换成..."
+    }
+  },
+  "message": "发送消息成功"
+}

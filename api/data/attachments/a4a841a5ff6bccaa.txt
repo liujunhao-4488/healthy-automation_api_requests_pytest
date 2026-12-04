@@ -1,0 +1,55 @@
+HTTP 200　（耗时 964 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:53 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:52",
+      "id": 7345,
+      "text": "我今天吃了多少卡"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:53",
+      "ragUsed": false,
+      "id": 7346,
+      "text": "我这边看不到你今天吃了什么，所以没法直接算出你吃了多少卡。热量估算需要具体的食物种类和分量，比如「一碗米饭、两个鸡蛋、一份炒青菜」这样的信息。\n\n你可以把今天吃的东西按餐次列给我，大致份量也说一下（碗、个、克或手掌大小都行），我来帮你逐项估算热量并汇总。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3458,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "我这边看不到你今天吃了什么，所以没法直接算出你吃了多少卡。热量估算需要具体的食物种类和分量，比如「一碗米饭、两个鸡蛋、一份炒青菜」这样的信息。  你可以把今天吃的东西按餐次列给我，大致份量也说一下（碗、个、克或手掌大小都行），我来帮你逐项…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:53.416326824",
+      "createTime": "2026-12-04T21:49:52",
+      "updateTime": "2026-12-04T21:49:52",
+      "id": 3458,
+      "title": "我今天吃了多少卡"
+    }
+  },
+  "message": "发送消息成功"
+}

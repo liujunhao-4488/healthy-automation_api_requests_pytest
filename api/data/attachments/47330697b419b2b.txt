@@ -1,0 +1,5 @@
+21:50:16 I → POST /assistant/chat    200   1994ms
+21:50:16 I · AI    问「鸡胸肉怎么做才好吃」  → 鸡胸肉好吃的关键在于避免久煮变柴，提前腌制和控好火候是两条主线。 最省事的做法是“盐水浸泡＋快煎”：鸡胸横切成约1.5厘米厚的片，用淡盐水（约1升水加5克盐）泡20分钟，捞出擦干，两面撒黑胡椒，平底锅…
+21:50:16 I → DELETE /assistant/conversations/3477 200      7ms
+21:50:16 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3477,) | affected=2 | 1.1ms
+21:50:16 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3477,) | affected=1 | 1.0ms

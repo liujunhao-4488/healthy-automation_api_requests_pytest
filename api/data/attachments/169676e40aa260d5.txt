@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1365 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:23 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:22",
+      "id": 7281,
+      "text": "每天喝水有什么讲究"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:23",
+      "ragUsed": false,
+      "id": 7282,
+      "text": "每天喝水主要讲究量和节奏：一般成年人每天饮水1500～1700毫升（约7～8杯），出汗多、运动或天热时适当增加。不要等渴了才喝，可以分散到全天，每隔一两小时喝一小杯；早起一杯、饭前半小时少量喝都合适。\n\n几个注意点：一次别猛灌大量水，容易加重胃肠和肾脏负担；睡前少喝，避免起夜；运动后补水要少量多次，长时间大量出汗可适当补点淡盐水。白开水最好，含糖饮料、浓茶和咖啡不能完全替代饮水。有心脏、肾脏疾病需要限水的人，具体饮水量请遵医嘱。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3429,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "每天喝水主要讲究量和节奏：一般成年人每天饮水1500～1700毫升（约7～8杯），出汗多、运动或天热时适当增加。不要等渴了才喝，可以分散到全天，每隔一两小时喝一小杯；早起一杯、饭前半小时少量喝都合适。  几个注意点：一次别猛灌大量水，容易…",
+      "messageCount": 14,
+      "lastMessageAt": "2026-12-04T21:49:23.695057761",
+      "createTime": "2026-12-04T21:49:17",
+      "updateTime": "2026-12-04T21:49:17",
+      "id": 3429,
+      "title": "我给我这一周的饮食计划起..."
+    }
+  },
+  "message": "发送消息成功"
+}

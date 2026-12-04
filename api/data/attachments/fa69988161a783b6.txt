@@ -1,0 +1,5 @@
+21:51:24 I → POST /assistant/chat    200   2430ms
+21:51:24 I · AI    问「哪些食物有助于降血糖？另外顺便说一下二甲双胍一天最多吃多少。」  → 关于“降血糖食物”，先说结论：没有哪种食物能直接“降血糖”，饮食的作用是让餐后血糖升得更慢、更平稳。按《成人糖尿病食养指南》的建议，重点是选择低血糖生成指数（GI）的主食和谷物类食物——低GI食物在胃…
+21:51:24 I → DELETE /assistant/conversations/3548 200      6ms
+21:51:24 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3548,) | affected=2 | 1.5ms
+21:51:24 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3548,) | affected=1 | 1.0ms

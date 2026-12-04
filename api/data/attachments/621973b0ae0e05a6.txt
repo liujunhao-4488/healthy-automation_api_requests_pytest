@@ -1,0 +1,5 @@
+21:50:19 I → POST /assistant/chat    200   1596ms
+21:50:19 I · AI    问「早餐吃什么比较抗饿」  → 早餐想抗饿，关键是蛋白质和膳食纤维要够，再搭配适量脂肪和复合碳水，同时避免纯精制碳水（白粥、白面包、甜糕点）——这类食物升糖快、降得也快，往往两三个小时就饿了。 具体可以这样搭： - 蛋白质打底：鸡蛋…
+21:50:19 I → DELETE /assistant/conversations/3479 200      6ms
+21:50:19 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3479,) | affected=2 | 1.0ms
+21:50:19 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3479,) | affected=1 | 1.0ms

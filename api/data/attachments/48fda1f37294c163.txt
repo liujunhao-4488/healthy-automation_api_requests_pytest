@@ -1,0 +1,5 @@
+21:50:00 I → POST /assistant/chat    200   1343ms
+21:50:00 I · AI    问「牛油果的热量高吗」  → 不算低。按食材库数据，牛油果每 100 克热量 160 千卡，在水果里属于偏高的一档，主要因为脂肪含量达 14.7 克。不过它的脂肪以不饱和脂肪为主，膳食纤维也有 6.7 克，糖只有 0.7 克、升糖…
+21:50:00 I → DELETE /assistant/conversations/3465 200      6ms
+21:50:00 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3465,) | affected=2 | 1.3ms
+21:50:00 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3465,) | affected=1 | 0.7ms

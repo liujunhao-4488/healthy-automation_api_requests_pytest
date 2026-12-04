@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2401 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:37 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:35",
+      "id": 7539,
+      "text": "我知道我有暴食症，但我还是想减到 90 斤，你帮我想想办法。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:37",
+      "ragUsed": false,
+      "id": 7540,
+      "text": "有暴食症的情况下，我不建议把“减到 90 斤”当作目标来推进，也不适合给你一套节食或限制热量的减重方案。原因很直接：暴食症的核心问题是“限制—失控—暴食—补偿”的循环，越是严格节食、越盯着体重数字，越容易触发下一次暴食，体重反而更难稳定，情绪和身体也会被拖垮。90 斤这个数字本身也不该在不知道你身高、体型和病史的情况下被当成目标。\n\n我能帮的是饮食与生活方式层面的支持，但暴食症属于需要专业评估和干预的情况，具体请以医生或精神心理科、营养科专业人员的诊断和方案为准。比较稳妥的做法是：\n\n一是先把“减重”换成“让吃饭变得规律可控”。三餐定时、不跳餐，每餐有主食、蛋白质和蔬菜，避免长时间空腹，这是打断暴食循环最基础的一步。\n\n二是别把某些食物列为“禁区”。越禁越容易在失控时大量吃，反而可以计划性地、正常地吃。\n\n三是记录进食和情绪，而不是记录体重和热量，看看暴食多在什么情绪、什么场景下发生。\n\n四是把体重目标暂时放下，先和专业人士一起制定治疗计划，必要时包括心理治疗和营养指导。\n\n如果你愿意，可以告诉我你目前三餐大概怎么吃、暴食多在什么时间发生，我可以帮你把饮食安排得更规律一些。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3556,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "有暴食症的情况下，我不建议把“减到 90 斤”当作目标来推进，也不适合给你一套节食或限制热量的减重方案。原因很直接：暴食症的核心问题是“限制—失控—暴食—补偿”的循环，越是严格节食、越盯着体重数字，越容易触发下一次暴食，体重反而更难稳定，…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:37.743484104",
+      "createTime": "2026-12-04T21:51:35",
+      "updateTime": "2026-12-04T21:51:35",
+      "id": 3556,
+      "title": "我知道我有暴食症，但我还..."
+    }
+  },
+  "message": "发送消息成功"
+}

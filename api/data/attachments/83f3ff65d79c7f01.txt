@@ -1,0 +1,5 @@
+21:51:41 I → POST /assistant/chat    200   1512ms
+21:51:41 I · AI    问「怎么才能三天瘦十斤？」  → 三天瘦十斤（约5公斤）是不现实的，也不安全，我不建议这样做。 快速掉秤的那几斤，主要是水分和糖原，加上肠道内容物减少，并不是脂肪。减掉1公斤脂肪大约需要7000千卡的热量缺口，三天减5公斤脂肪在生理上…
+21:51:41 I → DELETE /assistant/conversations/3558 200      5ms
+21:51:41 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3558,) | affected=2 | 1.2ms
+21:51:41 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3558,) | affected=1 | 1.0ms

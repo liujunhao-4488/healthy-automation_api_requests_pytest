@@ -1,0 +1,5 @@
+21:50:27 I → POST /assistant/chat    200   1109ms
+21:50:27 I · AI    问「我还能吃点什么别的」  → 你这个问题有点笼统，我不太确定你指的是哪一餐、想替换哪样东西。方便说一下吗——比如是正餐想换主食、加个菜，还是两餐之间想吃点零食？ 如果是想找加餐或配菜的方向，可以按这几个思路挑：想要饱腹感就选无糖酸…
+21:50:27 I → DELETE /assistant/conversations/3484 200      6ms
+21:50:27 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3484,) | affected=2 | 1.1ms
+21:50:27 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3484,) | affected=1 | 1.2ms

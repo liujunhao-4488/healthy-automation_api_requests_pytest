@@ -1,0 +1,55 @@
+HTTP 200　（耗时 882 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:53 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:53",
+      "id": 7347,
+      "text": "我这周的热量摄入有多少"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:49:54",
+      "ragUsed": false,
+      "id": 7348,
+      "text": "这周的热量摄入我这边没有数据，无法给出具体数字——对话里没有你这一周的饮食记录，我也没有办法自行获取。\n\n如果你想估算，可以把这周每天吃了什么大致告诉我（主食、菜、饮品、零食的分量和做法），我可以按天帮你算个大概，再汇总成一周的总量。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3459,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这周的热量摄入我这边没有数据，无法给出具体数字——对话里没有你这一周的饮食记录，我也没有办法自行获取。  如果你想估算，可以把这周每天吃了什么大致告诉我（主食、菜、饮品、零食的分量和做法），我可以按天帮你算个大概，再汇总成一周的总量。",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:54.3166323",
+      "createTime": "2026-12-04T21:49:53",
+      "updateTime": "2026-12-04T21:49:53",
+      "id": 3459,
+      "title": "我这周的热量摄入有多少"
+    }
+  },
+  "message": "发送消息成功"
+}

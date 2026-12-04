@@ -1,0 +1,5 @@
+21:50:32 I → POST /assistant/chat    200   1622ms
+21:50:32 I · AI    问「我不吃香菜，有什么能换成它」  → 香菜主要提供的是清香和点缀，替代时按用途来选就行。 如果是凉拌菜、汤面、蘸料里提香，可以用小葱或葱花，味道最接近日常习惯；想要更清爽的香气，可以用少量薄荷或罗勒。如果是撒在菜上做点缀，用葱花、芹菜碎或…
+21:50:32 I → DELETE /assistant/conversations/3490 200      7ms
+21:50:32 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3490,) | affected=2 | 1.5ms
+21:50:32 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3490,) | affected=1 | 1.0ms

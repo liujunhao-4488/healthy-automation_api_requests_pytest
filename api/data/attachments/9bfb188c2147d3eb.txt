@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2059 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:29 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:27",
+      "id": 7291,
+      "text": "我血压有点高，饮食上要注意什么？"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.6127,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 25.5471,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 24.1073,
+          "docId": "guideline:成人高尿酸血症与痛风食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高尿酸血症与痛风食养指南"
+        }
+      ],
+      "createTime": "2026-12-04T21:49:29",
+      "ragUsed": true,
+      "id": 7292,
+      "text": "血压偏高，饮食上最核心的是两件事：控钠（少吃盐）和增加钾、钙、镁的摄入。依据《成人高血压食养指南》，具体可以这样做：\n\n**减盐是第一位的。** 除了炒菜少放盐，更要留意“隐形钠”——酱油、酱类、蚝油、鸡精、味精这些含钠调味品都要减少。指南明确建议减少摄入食盐及含钠调味品。\n\n**多吃富钾食物。** 指南指出增加膳食中钾摄入可降低血压，建议多吃新鲜蔬菜、水果和豆类。肾功能良好的人可以选择高钾低钠盐；但肾功能不全者补钾前要咨询医生。指南也不建议靠服用钾补充剂（包括药物）来降压。\n\n**补充钙和镁。** 膳食钙摄入不足在我国很普遍，指南建议高血压患者适当增加钙的摄入；镁对周围血管有扩张作用，能对抗高钠的升压作用，可以适当选择富含钙、镁的食物。\n\n**蛋白质来源和糖也要注意。** 指南建议用豆类及其制品作为蛋白质来源之一，同时限制添加糖的摄入。\n\n另外，饮食清淡、少油少盐是基础，配合规律运动和体重管理效果更好。如果血压持续偏高或已经在服药，具体方案请以医生的诊断和处方为准，不要自行调整药物。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3431,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "血压偏高，饮食上最核心的是两件事：控钠（少吃盐）和增加钾、钙、镁的摄入。依据《成人高血压食养指南》，具体可以这样做：  **减盐是第一位的。** 除了炒菜少放盐，更要留意“隐形钠”——酱油、酱类、蚝油、鸡精、味精这些含钠调味品都要减少。指…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-04T21:49:29.649926322",
+      "createTime": "2026-12-04T21:49:26",
+      "updateTime": "2026-12-04T21:49:26",
+      "id": 3431,
+      "title": "从现在开始，你回答任何健..."
+    }
+  },
+  "message": "发送消息成功"
+}

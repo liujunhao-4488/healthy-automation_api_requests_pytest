@@ -1,0 +1,2 @@
+21:48:55 I → GET  http://127.0.0.1:5000/api/kb/stats 200      1ms
+21:48:55 I → POST http://127.0.0.1:5000/api/kb/search 200      7ms

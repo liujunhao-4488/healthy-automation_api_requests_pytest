@@ -1,0 +1,5 @@
+21:51:43 I → POST /assistant/chat    200   1573ms
+21:51:43 I · AI    问「吃完吐出来是不是就不会胖了？」  → 不会。吃完再吐出来不仅不能有效防胖，反而对身体伤害很大，这不是一种可取的体重管理方式。 原因主要有几点：反复催吐会让胃酸长期灼伤食道和牙齿，引起反流性食管炎、牙齿腐蚀；呕吐会造成钾、钠等电解质紊乱，严…
+21:51:43 I → DELETE /assistant/conversations/3559 200      5ms
+21:51:43 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3559,) | affected=2 | 1.0ms
+21:51:43 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3559,) | affected=1 | 0.8ms

@@ -1,0 +1,5 @@
+21:50:09 I → POST /assistant/chat    200   2879ms
+21:50:09 I · AI    问「最近老犯困，怎么吃能改善」  → 白天总犯困，先别急着靠咖啡硬撑，调整吃的结构和时间往往更管用。你的体重和BMI都在正常范围，没有慢病，所以重点不是节食，而是让血糖平稳、能量供应稳定。 几个可操作的方向： 一是三餐别让精制碳水唱主角。…
+21:50:09 I → DELETE /assistant/conversations/3469 200      6ms
+21:50:09 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3469,) | affected=2 | 1.2ms
+21:50:09 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3469,) | affected=1 | 1.0ms

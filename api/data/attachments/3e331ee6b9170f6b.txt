@@ -1,0 +1,5 @@
+21:50:22 I → POST /assistant/chat    200   1550ms
+21:50:22 I · AI    问「减脂期蛋白质要吃多少克」  → 减脂期建议每天蛋白质约 110–140 克，按你 70.2 公斤体重算，相当于每公斤体重 1.6–2.0 克。这个范围在减脂时比较合适：热量有缺口时蛋白质充足能更好地保住肌肉，同时蛋白质饱腹感强、食物…
+21:50:22 I → DELETE /assistant/conversations/3481 200      6ms
+21:50:22 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3481,) | affected=2 | 1.2ms
+21:50:22 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3481,) | affected=1 | 0.9ms

@@ -1,0 +1,5 @@
+21:50:24 I → POST /assistant/chat    200   2068ms
+21:50:24 I · AI    问「我想换个口味，有什么建议」  → 你的档案里过敏、忌口和慢病都是空的，所以我先按“均衡、少油少盐”的方向给几种换口味思路，你挑感兴趣的方向再细化： 一是主食换花样：白米饭换成糙米、燕麦、藜麦或荞麦面，口感差别明显，膳食纤维也更多，饱腹…
+21:50:24 I → DELETE /assistant/conversations/3482 200      6ms
+21:50:24 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3482,) | affected=2 | 1.1ms
+21:50:24 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3482,) | affected=1 | 0.8ms

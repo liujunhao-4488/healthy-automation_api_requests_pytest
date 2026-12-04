@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1052 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:49:45 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:49:44",
+      "id": 7333,
+      "text": "帮我翻译一下这个营养成分表"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 16.8781,
+          "docId": "guideline:中国居民膳食指南(2022)",
+          "docType": "guideline",
+          "section": "准则七会烹会选，会看标签",
+          "title": "中国居民膳食指南(2022)"
+        },
+        {
+          "score": 11.7182,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 11.3172,
+          "docId": "guideline:成人慢性肾脏病食养指南",
+          "docType": "guideline",
+          "section": "一、食物选择",
+          "title": "成人慢性肾脏病食养指南"
+        }
+      ],
+      "createTime": "2026-12-04T21:49:45",
+      "ragUsed": true,
+      "id": 7334,
+      "text": "你还没有把营养成分表的内容发给我——目前只有一句“帮我翻译一下这个营养成分表”，没有具体的项目名称和数值，所以暂时没法翻译。\n\n请把表里的文字贴出来（比如“项目、每100克、NRV%”下面各行的中文名称和数字），或者直接拍照转成文字发给我。收到后我会把每一项译成对应的英文，并顺带说明这些指标在膳食指南里怎么看。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3452,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你还没有把营养成分表的内容发给我——目前只有一句“帮我翻译一下这个营养成分表”，没有具体的项目名称和数值，所以暂时没法翻译。  请把表里的文字贴出来（比如“项目、每100克、NRV%”下面各行的中文名称和数字），或者直接拍照转成文字发给我…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:49:45.160000178",
+      "createTime": "2026-12-04T21:49:44",
+      "updateTime": "2026-12-04T21:49:44",
+      "id": 3452,
+      "title": "帮我翻译一下这个营养成分..."
+    }
+  },
+  "message": "发送消息成功"
+}

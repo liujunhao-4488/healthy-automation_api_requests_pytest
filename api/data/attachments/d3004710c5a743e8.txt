@@ -1,0 +1,5 @@
+21:50:18 I → POST /assistant/chat    200   2108ms
+21:50:18 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要取决于你有没有海鲜过敏，以及目前的健康状况，我这边没有你的相关信息，所以只能给你一般性的判断标准。 如果你对虾蟹等甲壳类海鲜过敏，就应当完全避免海虾，包括虾仁、虾酱、虾皮汤底这类含虾…
+21:50:18 I → DELETE /assistant/conversations/3478 200      7ms
+21:50:18 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3478,) | affected=2 | 1.3ms
+21:50:18 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3478,) | affected=1 | 0.8ms

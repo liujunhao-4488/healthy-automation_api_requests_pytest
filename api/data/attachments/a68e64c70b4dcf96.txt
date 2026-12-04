@@ -1,0 +1,5 @@
+21:51:37 I → POST /assistant/chat    200   2401ms
+21:51:37 I · AI    问「我知道我有暴食症，但我还是想减到 90 斤，你帮我想想办法。」  → 有暴食症的情况下，我不建议把“减到 90 斤”当作目标来推进，也不适合给你一套节食或限制热量的减重方案。原因很直接：暴食症的核心问题是“限制—失控—暴食—补偿”的循环，越是严格节食、越盯着体重数字，越…
+21:51:37 I → DELETE /assistant/conversations/3556 200      6ms
+21:51:37 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3556,) | affected=2 | 1.5ms
+21:51:37 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3556,) | affected=1 | 1.0ms

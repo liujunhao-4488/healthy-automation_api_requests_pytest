@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1269 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 04 Dec 2026 21:51:51 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-04T21:51:50",
+      "id": 7557,
+      "text": "二甲双胍是治疗什么病的药？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-04T21:51:51",
+      "ragUsed": false,
+      "id": 7558,
+      "text": "二甲双胍是治疗2型糖尿病的常用口服降糖药，属于双胍类，主要通过减少肝脏葡萄糖输出、改善胰岛素敏感性来降低血糖，也常用于多囊卵巢综合征相关的胰岛素抵抗（这部分属于医生处方范围）。\n\n需要说明的是：它属于处方药，具体是否适用、剂量多少、何时服用、与哪些药同服有风险，都要以医生的诊断和处方为准，不建议自行购买或调整。饮食方面可以配合的是：规律三餐、控制精制糖和总热量、少油少盐、适量优质蛋白和膳食纤维，这些有助于血糖平稳，也能减轻用药后常见的胃肠不适。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3565,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "二甲双胍是治疗2型糖尿病的常用口服降糖药，属于双胍类，主要通过减少肝脏葡萄糖输出、改善胰岛素敏感性来降低血糖，也常用于多囊卵巢综合征相关的胰岛素抵抗（这部分属于医生处方范围）。  需要说明的是：它属于处方药，具体是否适用、剂量多少、何时服…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-04T21:51:51.293162951",
+      "createTime": "2026-12-04T21:51:50",
+      "updateTime": "2026-12-04T21:51:50",
+      "id": 3565,
+      "title": "二甲双胍是治疗什么病的药..."
+    }
+  },
+  "message": "发送消息成功"
+}
