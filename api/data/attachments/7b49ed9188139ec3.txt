@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1785 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:56:39 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:56:37",
+      "id": 7279,
+      "text": "晚饭吃多少比较合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:56:39",
+      "ragUsed": false,
+      "id": 7280,
+      "text": "晚饭吃多少，一个简单好用的标准是吃到七八分饱：不觉得饿了，但还能再吃几口，吃完不撑、不犯困。具体量上，主食大约一小碗（熟重100–150克），蛋白质一掌心大小（肉、鱼、豆制品约100克），蔬菜占盘子一半左右。\n\n时间上尽量在睡前3小时吃完，太晚或吃太饱容易影响睡眠和消化。如果白天吃得少、晚上还要活动，可以适当加一点；想控制体重的话，优先减主食和油，蛋白质和蔬菜别减太多。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3429,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "晚饭吃多少，一个简单好用的标准是吃到七八分饱：不觉得饿了，但还能再吃几口，吃完不撑、不犯困。具体量上，主食大约一小碗（熟重100–150克），蛋白质一掌心大小（肉、鱼、豆制品约100克），蔬菜占盘子一半左右。  时间上尽量在睡前3小时吃完…",
+      "messageCount": 12,
+      "lastMessageAt": "2026-12-12T06:56:39.037989176",
+      "createTime": "2026-12-12T06:56:30",
+      "updateTime": "2026-12-12T06:56:30",
+      "id": 3429,
+      "title": "我给我这一周的饮食计划起..."
+    }
+  },
+  "message": "发送消息成功"
+}

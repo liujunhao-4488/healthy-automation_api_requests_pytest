@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1909 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:13 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:11",
+      "id": 7345,
+      "text": "我今天吃了多少卡"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:13",
+      "ragUsed": false,
+      "id": 7346,
+      "text": "你今天吃了多少卡，我这边没有你今天的饮食记录，所以没法直接算出一个数字。热量的估算需要知道具体吃了什么、各吃了多少（最好有份量或克数），以及做法（蒸煮、油炸、加糖等对热量影响很大）。\n\n你可以把今天吃的东西按餐次列给我，比如早餐、午餐、晚餐和零食饮料分别吃了什么、大概多少量，我来帮你逐项估算总热量，并指出哪些部分贡献最大。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3458,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你今天吃了多少卡，我这边没有你今天的饮食记录，所以没法直接算出一个数字。热量的估算需要知道具体吃了什么、各吃了多少（最好有份量或克数），以及做法（蒸煮、油炸、加糖等对热量影响很大）。  你可以把今天吃的东西按餐次列给我，比如早餐、午餐、晚…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:13.359123023",
+      "createTime": "2026-12-12T06:57:11",
+      "updateTime": "2026-12-12T06:57:11",
+      "id": 3458,
+      "title": "我今天吃了多少卡"
+    }
+  },
+  "message": "发送消息成功"
+}

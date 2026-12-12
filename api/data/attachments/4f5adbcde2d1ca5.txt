@@ -1,0 +1,5 @@
+06:56:51 I → POST /assistant/chat    200   1559ms
+06:56:51 I · AI    问「鸡胸肉有什么替代品」  → 鸡胸肉的替代品主要看你想替代它的哪一点：高蛋白低脂、口感清淡易调味，还是价格和烹饪便利性。 如果追求相近的高蛋白低脂，可以选：鸡腿肉去皮、火鸡胸、瘦猪里脊、牛里脊、虾、龙利鱼/鳕鱼等白肉鱼、鸡蛋、豆腐…
+06:56:51 I → DELETE /assistant/conversations/3443 200      6ms
+06:56:51 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3443,) | affected=2 | 0.9ms
+06:56:51 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3443,) | affected=1 | 0.7ms

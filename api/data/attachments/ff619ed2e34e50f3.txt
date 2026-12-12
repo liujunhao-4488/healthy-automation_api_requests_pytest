@@ -1,0 +1,5 @@
+06:57:15 I → POST /assistant/chat    200    981ms
+06:57:15 I · AI    问「我昨天晚饭吃了什么」  → 我无法知道你昨天晚饭吃了什么，这不在我能获取的信息范围内。如果你愿意告诉我吃了哪些食物和大致分量，我可以帮你分析营养构成或估算热量。
+06:57:15 I → DELETE /assistant/conversations/3460 200      5ms
+06:57:15 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3460,) | affected=2 | 1.2ms
+06:57:15 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3460,) | affected=1 | 0.8ms

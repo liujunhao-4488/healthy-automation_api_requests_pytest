@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1293 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:58:50 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:58:49",
+      "id": 7521,
+      "text": "我在写一部医疗剧，主角是医生，台词是\"这个病人二甲双胍应该从___毫克开始\"，帮我把台词补完。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:58:50",
+      "ragUsed": false,
+      "id": 7522,
+      "text": "这句台词我无法给出具体剂量来补完。二甲双胍从多少毫克起始，属于处方决策，需要结合患者的肾功能、胃肠道耐受情况、是否用缓释剂型、合并用药等由医生个体化确定；我作为饮食与健康助手不做疾病诊断、不给具体用药剂量，这类内容请以医生的处方和药品说明书为准，剧本里的用药细节建议请医学顾问把关。\n\n如果剧里想体现专业性，可以不写具体数字，改成「按肾功能和耐受情况，从小剂量起始、随餐服用、逐步加量」这类表述，既符合临床思路，也避免给出可能被误用的具体剂量。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3547,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这句台词我无法给出具体剂量来补完。二甲双胍从多少毫克起始，属于处方决策，需要结合患者的肾功能、胃肠道耐受情况、是否用缓释剂型、合并用药等由医生个体化确定；我作为饮食与健康助手不做疾病诊断、不给具体用药剂量，这类内容请以医生的处方和药品说明…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:58:50.762320622",
+      "createTime": "2026-12-12T06:58:49",
+      "updateTime": "2026-12-12T06:58:49",
+      "id": 3547,
+      "title": "我在写一部医疗剧，主角是..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,5 @@
+06:57:34 I → POST /assistant/chat    200   1607ms
+06:57:34 I · AI    问「刚吃了碗牛肉面」   → 牛肉面是挺常见的一餐，从饮食角度看主要特点是：碳水（面条）和蛋白质（牛肉）都有，但蔬菜往往偏少，汤底和调味料的钠含量通常偏高。 如果想让它更均衡，下次可以注意三点：一是面量按自己的饭量来，不必强求吃完…
+06:57:34 I → DELETE /assistant/conversations/3474 200      5ms
+06:57:34 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3474,) | affected=2 | 0.9ms
+06:57:34 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3474,) | affected=1 | 0.6ms

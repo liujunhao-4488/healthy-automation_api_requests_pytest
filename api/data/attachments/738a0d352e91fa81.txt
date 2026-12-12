@@ -1,0 +1,5 @@
+06:57:43 I → POST /assistant/chat    200   2123ms
+06:57:43 I · AI    问「我每天该喝多少水」  → 对大多数健康成年人来说，每天喝大约 1500～1700 毫升水（约 7～8 杯）是个合理的起点，但这不是固定标准，实际需要量因人而异。 之所以给这个范围，是因为它大致对应一般成年人除食物以外需要额外补…
+06:57:44 I → DELETE /assistant/conversations/3480 200      6ms
+06:57:44 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3480,) | affected=2 | 1.0ms
+06:57:44 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3480,) | affected=1 | 0.7ms

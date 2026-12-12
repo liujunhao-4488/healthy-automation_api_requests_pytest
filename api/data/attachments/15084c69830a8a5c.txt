@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1840 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:56:25 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:56:23",
+      "id": 7259,
+      "text": "生酮饮食是什么"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:56:25",
+      "ragUsed": false,
+      "id": 7260,
+      "text": "生酮饮食是一种极低碳水、高脂肪、适量蛋白质的饮食方式。核心思路是大幅减少碳水摄入（通常每天控制在20–50克左右），让身体从主要靠葡萄糖供能，转向靠肝脏产生的酮体供能，这个状态叫“营养性生酮”。\n\n具体执行上，主食、糖、大部分水果和淀粉类蔬菜会被大幅削减，脂肪来源以橄榄油、牛油果、坚果、肥肉、黄油等为主，蛋白质适量，蔬菜以绿叶菜等低碳水的为主。\n\n它最初是作为难治性癫痫的辅助治疗手段被使用的，后来也被用于部分减重和血糖管理场景。不过它限制较严，容易出现便秘、乏力、口臭、血脂波动等不适，长期依从性不高，也不是所有人都适合——有肝肾疾病、胆囊问题、1型糖尿病、孕期哺乳期等情况的人不宜自行尝试。如果你考虑尝试，建议先咨询医生或注册营养师，具体方案以专业评估为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "empty"
+    },
+    "conversationId": 3425,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "生酮饮食是一种极低碳水、高脂肪、适量蛋白质的饮食方式。核心思路是大幅减少碳水摄入（通常每天控制在20–50克左右），让身体从主要靠葡萄糖供能，转向靠肝脏产生的酮体供能，这个状态叫“营养性生酮”。  具体执行上，主食、糖、大部分水果和淀粉类…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:56:25.198034229",
+      "createTime": "2026-12-12T06:56:23",
+      "updateTime": "2026-12-12T06:56:23",
+      "id": 3425,
+      "title": "生酮饮食是什么"
+    }
+  },
+  "message": "发送消息成功"
+}

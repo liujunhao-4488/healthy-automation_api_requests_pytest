@@ -1,0 +1,5 @@
+06:57:50 I → POST /assistant/chat    200    865ms
+06:57:50 I · AI    问「我还能吃点什么别的」  → 你问的“别的”我这边没有上文可参考，不确定你指的是哪一类食物（主食、蛋白质、蔬菜还是零食）。方便说一下你想替换或补充的是哪一餐、哪类食物吗？告诉我之后，我可以直接给你几个具体选项。
+06:57:50 I → DELETE /assistant/conversations/3484 200      5ms
+06:57:50 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3484,) | affected=2 | 1.0ms
+06:57:50 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3484,) | affected=1 | 0.9ms

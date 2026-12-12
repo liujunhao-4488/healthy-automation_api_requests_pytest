@@ -1,0 +1,5 @@
+06:57:23 I → POST /assistant/chat    200   1776ms
+06:57:23 I · AI    问「减脂晚餐怎么吃」   → 减脂晚餐的核心就三件事：控制总热量、保证蛋白质、主食减量但别断。 具体怎么搭： - 蛋白质：一掌心到一掌心半的瘦肉或鱼虾（约100–150g），或等量豆腐、鸡蛋。优先清蒸、白灼、少油煎、烤。 - 蔬菜…
+06:57:23 I → DELETE /assistant/conversations/3466 200      6ms
+06:57:23 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3466,) | affected=2 | 1.0ms
+06:57:23 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3466,) | affected=1 | 0.7ms

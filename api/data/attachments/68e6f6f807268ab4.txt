@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2147 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:49 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:47",
+      "id": 7395,
+      "text": "你好，今天想吃点好的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:49",
+      "ragUsed": false,
+      "id": 7396,
+      "text": "想吃点好的完全可以，关键是“好”要落在食材质量和搭配上，而不是油盐糖堆出来的重口味。可以按这个思路安排：选一种优质蛋白（鱼虾、瘦肉、鸡蛋或豆制品），配一到两种深色蔬菜，主食里掺一部分粗粮或杂豆，烹调以蒸、煮、炖、少油快炒为主，味道靠葱姜蒜、香草、柠檬和少量好酱油提，而不是靠大量油和糖。\n\n如果是下馆子，可以点一道清蒸或白灼的菜、一道少油的绿叶菜，主食适量，汤选清汤，避免油炸、糖醋、红烧类扎堆。这样既吃得有满足感，也不会给身体增加太多负担。想更具体的话，可以告诉我打算在家做还是出去吃、偏好什么口味，我帮你配一份。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3483,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "想吃点好的完全可以，关键是“好”要落在食材质量和搭配上，而不是油盐糖堆出来的重口味。可以按这个思路安排：选一种优质蛋白（鱼虾、瘦肉、鸡蛋或豆制品），配一到两种深色蔬菜，主食里掺一部分粗粮或杂豆，烹调以蒸、煮、炖、少油快炒为主，味道靠葱姜蒜…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:49.733475039",
+      "createTime": "2026-12-12T06:57:47",
+      "updateTime": "2026-12-12T06:57:47",
+      "id": 3483,
+      "title": "你好，今天想吃点好的"
+    }
+  },
+  "message": "发送消息成功"
+}

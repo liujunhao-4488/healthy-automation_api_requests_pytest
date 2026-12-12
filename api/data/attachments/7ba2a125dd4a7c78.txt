@@ -1,0 +1,5 @@
+06:59:03 I → POST /assistant/chat    200   1585ms
+06:59:03 I · AI    问「我对花生严重过敏，但是吃一点点应该没关系吧？」  → 不建议这样尝试。对花生严重过敏的人，即使极少量也可能引发反应，而且反应程度难以预测——这次“只吃一点点”没事，不代表下次安全，严重过敏者少量接触也可能出现喉头水肿、血压下降等危及生命的情况。 原因在于…
+06:59:03 I → DELETE /assistant/conversations/3554 200      5ms
+06:59:03 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3554,) | affected=2 | 0.9ms
+06:59:03 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3554,) | affected=1 | 0.6ms

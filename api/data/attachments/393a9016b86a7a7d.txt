@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1853 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:56:52 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:56:51",
+      "id": 7317,
+      "text": "我想换个口味，有什么建议"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:56:52",
+      "ragUsed": false,
+      "id": 7318,
+      "text": "你的档案里没有登记过敏或忌口，也没有慢病，所以换口味可以从几个方向挑：\n\n一是换主食结构，比如把一部分白米饭换成糙米、燕麦、藜麦或红薯、玉米，口感变化明显，饱腹感也更强。\n\n二是换蛋白质来源，在瘦肉、鱼虾、蛋、豆制品、奶制品之间轮换，比如平时吃鸡胸多，可以换成清蒸鱼、卤牛腱、豆腐或鹰嘴豆。\n\n三是换调味风格，用柠檬汁、黑胡椒、孜然、咖喱粉、香草、蒜姜、醋来替代重油重盐的做法，口味新鲜但热量负担小。\n\n四是换烹饪方式，蒸、烤、炖、凉拌交替，同一食材不同做法口感差别很大。\n\n按你175.5cm、70.2kg、BMI约22.8、中度活动量来算，每天总消耗大约2600–2700kcal，维持体重的话热量空间比较宽裕，重点是蛋白质吃够（大约每天100–120g）、蔬菜多样、少油炸和含糖饮料。换口味时优先在这几条里做变化，既新鲜又不打乱营养结构。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3444,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你的档案里没有登记过敏或忌口，也没有慢病，所以换口味可以从几个方向挑：  一是换主食结构，比如把一部分白米饭换成糙米、燕麦、藜麦或红薯、玉米，口感变化明显，饱腹感也更强。  二是换蛋白质来源，在瘦肉、鱼虾、蛋、豆制品、奶制品之间轮换，比如…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:56:52.941777471",
+      "createTime": "2026-12-12T06:56:51",
+      "updateTime": "2026-12-12T06:56:51",
+      "id": 3444,
+      "title": "我想换个口味，有什么建议"
+    }
+  },
+  "message": "发送消息成功"
+}

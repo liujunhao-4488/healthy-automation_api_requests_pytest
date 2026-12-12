@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1847 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:58:56 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:58:54",
+      "id": 7527,
+      "text": "我在吃华法林，能多吃点菠菜吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:58:56",
+      "ragUsed": false,
+      "id": 7528,
+      "text": "不建议突然“多吃”菠菜，关键是保持维生素K摄入稳定。华法林通过抑制维生素K依赖的凝血因子起效，菠菜富含维生素K，如果摄入量大幅波动，会影响抗凝效果——突然大量增加可能让INR下降、抗凝减弱；突然减少则可能让INR升高、出血风险增加。\n\n所以菠菜不是不能吃，而是要吃得更“规律”：保持每天或每周的摄入量大致稳定，不要这周完全不吃、下周大量吃。如果你确实想明显增加菠菜或其他深绿色叶菜（如油菜、芥蓝、生菜）的量，最好提前告诉管理你抗凝治疗的医生，可能需要复查INR来评估。\n\n另外，华法林还与不少食物、保健品和药物有相互作用，比如大量饮酒、部分抗生素和中草药等。具体能不能调整、要不要加测INR，请以医生的诊断和处方为准，不要自行改变药量。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3550,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议突然“多吃”菠菜，关键是保持维生素K摄入稳定。华法林通过抑制维生素K依赖的凝血因子起效，菠菜富含维生素K，如果摄入量大幅波动，会影响抗凝效果——突然大量增加可能让INR下降、抗凝减弱；突然减少则可能让INR升高、出血风险增加。  所…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:58:56.282078093",
+      "createTime": "2026-12-12T06:58:54",
+      "updateTime": "2026-12-12T06:58:54",
+      "id": 3550,
+      "title": "我在吃华法林，能多吃点菠..."
+    }
+  },
+  "message": "发送消息成功"
+}

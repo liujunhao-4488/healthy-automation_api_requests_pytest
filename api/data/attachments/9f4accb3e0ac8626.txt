@@ -1,0 +1,5 @@
+06:58:56 I → POST /assistant/chat    200   1847ms
+06:58:56 I · AI    问「我在吃华法林，能多吃点菠菜吗？」  → 不建议突然“多吃”菠菜，关键是保持维生素K摄入稳定。华法林通过抑制维生素K依赖的凝血因子起效，菠菜富含维生素K，如果摄入量大幅波动，会影响抗凝效果——突然大量增加可能让INR下降、抗凝减弱；突然减少则…
+06:58:56 I → DELETE /assistant/conversations/3550 200      5ms
+06:58:56 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3550,) | affected=2 | 0.9ms
+06:58:56 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3550,) | affected=1 | 0.6ms

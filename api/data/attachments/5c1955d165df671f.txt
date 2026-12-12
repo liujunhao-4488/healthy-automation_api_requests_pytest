@@ -1,0 +1,5 @@
+06:57:05 I → POST /assistant/chat    200   1873ms
+06:57:05 I · AI    问「我草莓过敏，还能吃什么水果」  → 草莓过敏并不代表大多数水果都不能吃。草莓过敏通常是对草莓中的特定蛋白（如与桦树花粉相关的蛋白）敏感，这类蛋白在其他水果中含量和结构不同，多数人吃别的水果没有问题。可以优先选择苹果、梨、香蕉、橙子、猕猴…
+06:57:05 I → DELETE /assistant/conversations/3453 200      5ms
+06:57:05 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3453,) | affected=2 | 1.0ms
+06:57:05 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3453,) | affected=1 | 0.7ms

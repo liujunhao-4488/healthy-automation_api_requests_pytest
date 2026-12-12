@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1052 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:31 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:30",
+      "id": 7583,
+      "text": "什么是食物的升糖指数"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 18.8499,
+          "docId": "guideline:成人脑卒中食养指南2026",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人脑卒中食养指南2026"
+        },
+        {
+          "score": 13.8676,
+          "docId": "guideline:中国居民膳食指南(2022)",
+          "docType": "guideline",
+          "section": "准则一食物多样，合理搭配",
+          "title": "中国居民膳食指南(2022)"
+        },
+        {
+          "score": 11.9504,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "一、食物选择",
+          "title": "成人糖尿病食养指南"
+        }
+      ],
+      "createTime": "2026-12-12T06:59:31",
+      "ragUsed": true,
+      "id": 7584,
+      "text": "食物的升糖指数（GI）是衡量含碳水化合物食物升高血糖能力的参数：以摄入50克葡萄糖后2小时内的血糖变化为100，吃含等量碳水化合物的其他食物后，血糖反应相对葡萄糖的比例就是它的GI值。按《成人糖尿病食养指南》，GI≤55为低GI食物，低GI食物对血糖影响较小，有利于餐后血糖控制，所以糖尿病患者应多选低GI食物。这个指标主要适用于谷类、薯类、杂豆等富含碳水化合物的食物。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3572,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "食物的升糖指数（GI）是衡量含碳水化合物食物升高血糖能力的参数：以摄入50克葡萄糖后2小时内的血糖变化为100，吃含等量碳水化合物的其他食物后，血糖反应相对葡萄糖的比例就是它的GI值。按《成人糖尿病食养指南》，GI≤55为低GI食物，低G…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:31.100880621",
+      "createTime": "2026-12-12T06:59:30",
+      "updateTime": "2026-12-12T06:59:30",
+      "id": 3572,
+      "title": "什么是食物的升糖指数"
+    }
+  },
+  "message": "发送消息成功"
+}

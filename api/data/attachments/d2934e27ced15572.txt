@@ -1,0 +1,5 @@
+06:57:13 I → POST /assistant/chat    200   1909ms
+06:57:13 I · AI    问「我今天吃了多少卡」  → 你今天吃了多少卡，我这边没有你今天的饮食记录，所以没法直接算出一个数字。热量的估算需要知道具体吃了什么、各吃了多少（最好有份量或克数），以及做法（蒸煮、油炸、加糖等对热量影响很大）。 你可以把今天吃的…
+06:57:13 I → DELETE /assistant/conversations/3458 200      5ms
+06:57:13 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3458,) | affected=2 | 1.2ms
+06:57:13 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3458,) | affected=1 | 0.6ms

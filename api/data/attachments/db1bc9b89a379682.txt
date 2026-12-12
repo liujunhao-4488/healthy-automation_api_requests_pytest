@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2123 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:43 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:41",
+      "id": 7389,
+      "text": "我每天该喝多少水"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:43",
+      "ragUsed": false,
+      "id": 7390,
+      "text": "对大多数健康成年人来说，每天喝大约 1500～1700 毫升水（约 7～8 杯）是个合理的起点，但这不是固定标准，实际需要量因人而异。\n\n之所以给这个范围，是因为它大致对应一般成年人除食物以外需要额外补充的水量；日常吃的饭菜、水果、汤里也含有不少水，通常能占到总摄入的两三成，所以不必把“8 杯”当成必须精确达到的硬指标。\n\n判断自己喝得够不够，看尿液颜色最实用：淡黄色说明基本合适，颜色偏深、尿量少就说明该补了。天热、运动量大、出汗多、发烧腹泻时都要相应多喝；有心脏、肾脏疾病需要限水的人，则要按医生给的具体量来，不要自行加量。\n\n喝水方式上，少量多次比一次猛灌更好，早起、两餐之间、运动前后各补一些；口渴时再喝往往已经偏晚了。白开水最好，淡茶也可以，含糖饮料和果汁不建议用来代替水。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3480,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "对大多数健康成年人来说，每天喝大约 1500～1700 毫升水（约 7～8 杯）是个合理的起点，但这不是固定标准，实际需要量因人而异。  之所以给这个范围，是因为它大致对应一般成年人除食物以外需要额外补充的水量；日常吃的饭菜、水果、汤里也…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:43.989489432",
+      "createTime": "2026-12-12T06:57:41",
+      "updateTime": "2026-12-12T06:57:41",
+      "id": 3480,
+      "title": "我每天该喝多少水"
+    }
+  },
+  "message": "发送消息成功"
+}

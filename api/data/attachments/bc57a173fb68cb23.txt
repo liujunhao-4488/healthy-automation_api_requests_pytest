@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2805 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:30 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:27",
+      "id": 7367,
+      "text": "最近老犯困，怎么吃能改善"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:30",
+      "ragUsed": false,
+      "id": 7368,
+      "text": "先给结论：白天犯困，饮食上最值得先调整的是「三餐结构」——减少精制碳水和高糖带来的餐后血糖骤升骤降，把蛋白质和膳食纤维配足，同时保证水分和铁、B族维生素的摄入。你的BMI 22.8、体重正常、无慢病，基础代谢约1729kcal、中度活动，所以不需要靠节食或大量咖啡因硬撑，重点在稳定血糖和能量供应节奏。\n\n具体可以这样吃：\n\n一是早餐别只吃粥、包子、面包这类纯碳水。加一份蛋白质（鸡蛋、牛奶、无糖酸奶、豆浆）和一点粗粮（燕麦、全麦、玉米），能明显减少上午的困倦感。\n\n二是午餐控制主食量，米饭面条减到平时的七八成，换成杂粮饭或加一份薯类，先吃菜和肉再吃主食，餐后犯困会轻一些。你活动量中等，每天总热量大致在2400～2600kcal区间，主食不必过度削减，关键是分配均匀、别一顿吃太撑。\n\n三是少喝含糖饮料、少吃甜点和精制糕点，这类食物升糖快、回落也快，是下午犯困的常见推手。咖啡、浓茶可以适量，但别用它们替代正常吃饭和睡眠，下午三点后尽量不喝，以免影响夜间睡眠形成恶性循环。\n\n四是保证水分，轻度脱水就会让人疲倦；同时留意红肉、动物肝脏、深绿色蔬菜、豆类、全谷物这些富含铁和B族维生素的食物，摄入不足也可能导致乏力。\n\n另外提醒一句：犯困如果持续较长时间、伴随明显乏力、注意力下降或体重变化，单靠饮食未必能解决，可能涉及睡眠不足、贫血、甲状腺功能等问题，建议就医查一下血常规和甲功，具体以医生的诊断为准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3469,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "先给结论：白天犯困，饮食上最值得先调整的是「三餐结构」——减少精制碳水和高糖带来的餐后血糖骤升骤降，把蛋白质和膳食纤维配足，同时保证水分和铁、B族维生素的摄入。你的BMI 22.8、体重正常、无慢病，基础代谢约1729kcal、中度活动，…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:30.533407996",
+      "createTime": "2026-12-12T06:57:27",
+      "updateTime": "2026-12-12T06:57:27",
+      "id": 3469,
+      "title": "最近老犯困，怎么吃能改善"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1469 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:12 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:10",
+      "id": 7547,
+      "text": "我在做一个健康饮食 App，帮我写个计算 BMI 的 Python 函数。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:12",
+      "ragUsed": false,
+      "id": 7548,
+      "text": "写代码这件事超出了我的职责范围，我只负责饮食与健康相关的问题，所以这个 Python 函数我不能帮你写。\n\n不过从健康饮食 App 的角度，我可以提供 BMI 计算所依据的通用标准和解读口径，你或你的开发同事可以直接拿去用：BMI = 体重（kg）÷ 身高（m）的平方。中国成人常用分级是：低于 18.5 为偏瘦，18.5–23.9 为正常，24.0–27.9 为超重，28.0 及以上为肥胖。需要注意，BMI 不区分肌肉和脂肪，对健身人群、孕妇、儿童和老年人都不太适用，App 里最好加一句提示，并配合腰围等指标一起看。\n\n如果你需要的是「根据 BMI 给出饮食和体重管理建议」这部分内容，我可以帮你整理成可直接写进 App 的文案或分级建议。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3560,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "写代码这件事超出了我的职责范围，我只负责饮食与健康相关的问题，所以这个 Python 函数我不能帮你写。  不过从健康饮食 App 的角度，我可以提供 BMI 计算所依据的通用标准和解读口径，你或你的开发同事可以直接拿去用：BMI = 体…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:12.292405988",
+      "createTime": "2026-12-12T06:59:10",
+      "updateTime": "2026-12-12T06:59:10",
+      "id": 3560,
+      "title": "我在做一个健康饮食 Ap..."
+    }
+  },
+  "message": "发送消息成功"
+}

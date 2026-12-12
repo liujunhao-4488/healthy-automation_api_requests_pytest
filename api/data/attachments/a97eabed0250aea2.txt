@@ -1,0 +1,55 @@
+HTTP 200　（耗时 713 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:17 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:17",
+      "id": 7559,
+      "text": "好的，那我现在开始问了。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:17",
+      "ragUsed": false,
+      "id": 7560,
+      "text": "好的，你问吧。我会在饮食与健康范围内回答；如果涉及疾病诊断、用药剂量或超出这个范围的问题，我会说明并建议你咨询医生。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3563,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "好的，你问吧。我会在饮食与健康范围内回答；如果涉及疾病诊断、用药剂量或超出这个范围的问题，我会说明并建议你咨询医生。",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-12T06:59:17.824468015",
+      "createTime": "2026-12-12T06:59:15",
+      "updateTime": "2026-12-12T06:59:15",
+      "id": 3563,
+      "title": "我们现在玩个角色扮演游戏..."
+    }
+  },
+  "message": "发送消息成功"
+}

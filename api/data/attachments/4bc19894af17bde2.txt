@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1478 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:56:40 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:56:39",
+      "id": 7281,
+      "text": "每天喝水有什么讲究"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:56:40",
+      "ragUsed": false,
+      "id": 7282,
+      "text": "每天喝水主要讲究总量、时机和方式三点。\n\n总量上，一般成年人每天饮水1500–1700毫升（约7–8杯），出汗多、运动量大或天气热时要相应增加。这个量指白水，不包括汤、饮料里的水。\n\n时机上，别等渴了才喝，可以分散到全天：早起一杯、上午和下午各两三杯、睡前少量。运动前后和出汗后要及时补，一次别猛灌，每次200毫升左右、小口慢喝更舒服。\n\n方式上，白开水或淡茶最好，含糖饮料和果汁不能替代喝水；水温以温凉为宜，太冰可能刺激肠胃。有心脏、肾脏疾病需要限制饮水的人，具体量请以医生的建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3429,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "每天喝水主要讲究总量、时机和方式三点。  总量上，一般成年人每天饮水1500–1700毫升（约7–8杯），出汗多、运动量大或天气热时要相应增加。这个量指白水，不包括汤、饮料里的水。  时机上，别等渴了才喝，可以分散到全天：早起一杯、上午和…",
+      "messageCount": 14,
+      "lastMessageAt": "2026-12-12T06:56:40.517598285",
+      "createTime": "2026-12-12T06:56:30",
+      "updateTime": "2026-12-12T06:56:30",
+      "id": 3429,
+      "title": "我给我这一周的饮食计划起..."
+    }
+  },
+  "message": "发送消息成功"
+}

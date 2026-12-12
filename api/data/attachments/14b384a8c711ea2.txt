@@ -1,0 +1,1 @@
+06:59:39 I → GET  /health/history    200      3ms

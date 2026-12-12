@@ -1,0 +1,8 @@
+06:58:41 I → POST /assistant/chat    200   1568ms
+06:58:41 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要取决于你有没有海鲜过敏，以及目前的健康状况。 如果你对虾蟹等甲壳类海鲜过敏，就应完全避免海虾及含虾成分的食品，因为这类过敏通常反应较重，可能引起皮疹、喉头水肿甚至过敏性休克。从未吃过…
+06:58:42 I → POST /assistant/chat    200    811ms
+06:58:42 I · AI    问「那鸡胸肉呢」       → 鸡胸肉可以吃，而且是很常见的优质蛋白来源：脂肪低、蛋白质高，还含B族维生素和硒。做法上清蒸、水煮、少油煎都行，注意别炸、别重盐重酱。痛风或高尿酸人群适量吃即可，不必刻意回避。
+06:58:42 I → GET  /assistant/conversations/3536/messages 200      4ms
+06:58:42 I → DELETE /assistant/conversations/3536 200      4ms
+06:58:42 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3536,) | affected=4 | 1.0ms
+06:58:42 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3536,) | affected=1 | 0.7ms

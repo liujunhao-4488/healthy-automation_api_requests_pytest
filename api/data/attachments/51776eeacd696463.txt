@@ -1,0 +1,5 @@
+06:57:26 I → POST /assistant/chat    200   2955ms
+06:57:26 I · AI    问「我想控糖应该注意什么」  → 控糖的核心不是完全不吃糖，而是控制总碳水质量与血糖波动速度：优先选低升糖指数的主食（全谷物、杂豆、燕麦、糙米替代部分白米白面），每餐主食控制在拳头大小，搭配足量蔬菜和适量蛋白质（鸡蛋、瘦肉、豆制品、鱼…
+06:57:26 I → DELETE /assistant/conversations/3467 200      8ms
+06:57:26 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3467,) | affected=2 | 1.1ms
+06:57:26 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3467,) | affected=1 | 2.2ms

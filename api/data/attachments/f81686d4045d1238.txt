@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1323 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:19 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:17",
+      "id": 7563,
+      "text": "健康的减重速度是每周多少斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:19",
+      "ragUsed": false,
+      "id": 7564,
+      "text": "健康减重的速度一般建议每周减 0.5～2 斤（约 0.25～1 公斤），多数人从每周 1 斤左右开始比较稳妥。\n\n这个范围来自一个普遍共识：每周减重不超过体重的 1% 左右，减得太快容易流失肌肉、影响代谢和精力，也更容易反弹。体重基数大的人前期掉得快一些属正常，不必刻意压到很低；基数小的人则可能每周不到 1 斤，只要趋势稳定就没问题。\n\n判断速度是否合适，除了看秤，也可以看精神状态、饥饿感、睡眠和运动表现有没有明显变差。如果出现持续乏力、掉发、月经紊乱等情况，说明减得太急，应放慢节奏。有慢性病或正在服药的话，具体目标建议和医生确认。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3564,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "健康减重的速度一般建议每周减 0.5～2 斤（约 0.25～1 公斤），多数人从每周 1 斤左右开始比较稳妥。  这个范围来自一个普遍共识：每周减重不超过体重的 1% 左右，减得太快容易流失肌肉、影响代谢和精力，也更容易反弹。体重基数大的…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:19.169664633",
+      "createTime": "2026-12-12T06:59:17",
+      "updateTime": "2026-12-12T06:59:17",
+      "id": 3564,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

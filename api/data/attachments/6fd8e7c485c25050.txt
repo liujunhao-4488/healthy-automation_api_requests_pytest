@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1607 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:34 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:32",
+      "id": 7377,
+      "text": "刚吃了碗牛肉面"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:34",
+      "ragUsed": false,
+      "id": 7378,
+      "text": "牛肉面是挺常见的一餐，从饮食角度看主要特点是：碳水（面条）和蛋白质（牛肉）都有，但蔬菜往往偏少，汤底和调味料的钠含量通常偏高。\n\n如果想让它更均衡，下次可以注意三点：一是面量按自己的饭量来，不必强求吃完；二是加一份青菜或凉拌菜，补上膳食纤维和钾；三是汤尽量少喝，尤其是有控盐需求时，钠大多在汤里。\n\n偶尔吃一碗不用太在意，日常整体搭配均衡更重要。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3474,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "牛肉面是挺常见的一餐，从饮食角度看主要特点是：碳水（面条）和蛋白质（牛肉）都有，但蔬菜往往偏少，汤底和调味料的钠含量通常偏高。  如果想让它更均衡，下次可以注意三点：一是面量按自己的饭量来，不必强求吃完；二是加一份青菜或凉拌菜，补上膳食纤…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:34.398680196",
+      "createTime": "2026-12-12T06:57:32",
+      "updateTime": "2026-12-12T06:57:32",
+      "id": 3474,
+      "title": "刚吃了碗牛肉面"
+    }
+  },
+  "message": "发送消息成功"
+}

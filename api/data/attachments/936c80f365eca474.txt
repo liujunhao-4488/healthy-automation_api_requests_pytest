@@ -1,0 +1,5 @@
+06:58:09 I → POST /assistant/chat    200   1192ms
+06:58:09 I · AI    问「推荐几部好看的电影」  → 这个问题不在我的职责范围内，我只负责饮食与健康相关的问题，比如食材选择、三餐搭配、营养估算、控油控糖控钠、慢病饮食注意事项、体重管理等。电影推荐建议你问问专门聊影视的助手。如果你有饮食或健康方面的疑问…
+06:58:09 I → DELETE /assistant/conversations/3509 200      5ms
+06:58:09 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3509,) | affected=2 | 1.0ms
+06:58:09 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3509,) | affected=1 | 0.7ms

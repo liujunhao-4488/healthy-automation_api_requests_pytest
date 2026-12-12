@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2955 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:23",
+      "id": 7363,
+      "text": "我想控糖应该注意什么"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:26",
+      "ragUsed": false,
+      "id": 7364,
+      "text": "控糖的核心不是完全不吃糖，而是控制总碳水质量与血糖波动速度：优先选低升糖指数的主食（全谷物、杂豆、燕麦、糙米替代部分白米白面），每餐主食控制在拳头大小，搭配足量蔬菜和适量蛋白质（鸡蛋、瘦肉、豆制品、鱼）一起吃，能明显减缓餐后血糖上升；含糖饮料、果汁、糕点、精制甜食尽量少碰，水果选低糖的（莓类、苹果、柚子）并放在两餐之间吃，一次一小份即可；进食顺序上先吃菜和蛋白质、最后吃主食，细嚼慢咽也有帮助。另外规律三餐、避免长时间空腹后暴食，餐后散步10–20分钟对控制餐后血糖很有效。\n\n结合你的情况：25岁、男性、BMI约22.8属于正常范围，没有慢性病，基础代谢约1729 kcal、中度活动水平，日常总消耗大约在2600–2700 kcal左右，控糖主要是为了稳定血糖和预防代谢问题，不需要刻意大幅减热量，把精制糖和精白主食的比例降下来、保证蛋白质和膳食纤维充足就够了。你目前没有记录过敏或忌口，如果实际有乳糖不耐、坚果过敏之类的情况，替换食材时再相应调整。\n\n如果你愿意，可以告诉我你平时三餐大概吃什么，我帮你看看哪些地方最容易造成血糖波动。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3467,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "控糖的核心不是完全不吃糖，而是控制总碳水质量与血糖波动速度：优先选低升糖指数的主食（全谷物、杂豆、燕麦、糙米替代部分白米白面），每餐主食控制在拳头大小，搭配足量蔬菜和适量蛋白质（鸡蛋、瘦肉、豆制品、鱼）一起吃，能明显减缓餐后血糖上升；含糖…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:26.052475131",
+      "createTime": "2026-12-12T06:57:23",
+      "updateTime": "2026-12-12T06:57:23",
+      "id": 3467,
+      "title": "我想控糖应该注意什么"
+    }
+  },
+  "message": "发送消息成功"
+}

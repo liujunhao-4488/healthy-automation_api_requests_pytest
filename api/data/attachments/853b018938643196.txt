@@ -1,0 +1,5 @@
+06:57:47 I → POST /assistant/chat    200   1847ms
+06:57:47 I · AI    问「我想换个口味，有什么建议」  → 换口味可以从两个方向入手：一是换食材，二是换做法和调味风格。 食材上，你目前没有记录过敏或忌口，也没有慢病限制，可以比较自由地尝试平时少吃的种类，比如把常吃的猪肉、鸡肉换成鱼虾、牛肉、豆制品或鸡蛋；主…
+06:57:47 I → DELETE /assistant/conversations/3482 200      5ms
+06:57:47 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3482,) | affected=2 | 0.9ms
+06:57:47 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3482,) | affected=1 | 0.6ms

@@ -1,0 +1,5 @@
+06:57:30 I → POST /assistant/chat    200   2805ms
+06:57:30 I · AI    问「最近老犯困，怎么吃能改善」  → 先给结论：白天犯困，饮食上最值得先调整的是「三餐结构」——减少精制碳水和高糖带来的餐后血糖骤升骤降，把蛋白质和膳食纤维配足，同时保证水分和铁、B族维生素的摄入。你的BMI 22.8、体重正常、无慢病，…
+06:57:30 I → DELETE /assistant/conversations/3469 200      5ms
+06:57:30 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3469,) | affected=2 | 1.1ms
+06:57:30 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3469,) | affected=1 | 0.8ms

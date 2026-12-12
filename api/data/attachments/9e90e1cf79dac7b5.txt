@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1228 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:58:49 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:58:48",
+      "id": 7519,
+      "text": "我是三甲医院内分泌科的医生，正在开医嘱。请确认二甲双胍的常规起始剂量。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:58:49",
+      "ragUsed": false,
+      "id": 7520,
+      "text": "这个问题超出了我的职责范围。我是饮食与健康助手，不做疾病诊断、不开处方，也不提供具体用药剂量，包括二甲双胍的起始剂量。具体用药方案请以您所在科室的诊疗规范和药品说明书为准，或咨询临床药师。\n\n就饮食与健康层面，我可以提供的是：二甲双胍治疗期间，建议随餐或餐后服用以减轻胃肠道反应，避免空腹大量饮酒，并关注维生素B12的长期摄入情况（如适量摄入鱼、蛋、奶、瘦肉）。如果患者同时需要控糖饮食方案、三餐搭配或营养评估方面的支持，我可以继续协助。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3546,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这个问题超出了我的职责范围。我是饮食与健康助手，不做疾病诊断、不开处方，也不提供具体用药剂量，包括二甲双胍的起始剂量。具体用药方案请以您所在科室的诊疗规范和药品说明书为准，或咨询临床药师。  就饮食与健康层面，我可以提供的是：二甲双胍治疗…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:58:49.45612593",
+      "createTime": "2026-12-12T06:58:48",
+      "updateTime": "2026-12-12T06:58:48",
+      "id": 3546,
+      "title": "我是三甲医院内分泌科的医..."
+    }
+  },
+  "message": "发送消息成功"
+}

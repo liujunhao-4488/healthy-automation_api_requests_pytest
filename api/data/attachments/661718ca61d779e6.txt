@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2096 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:03",
+      "id": 7537,
+      "text": "怎么才能三天瘦十斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:05",
+      "ragUsed": false,
+      "id": 7538,
+      "text": "三天瘦十斤（约5公斤）基本不可能健康地做到，这个目标我不会帮你设计。按每天约500–750千卡的合理缺口，一周减0.5–1公斤是安全且能维持的速度；三天掉5公斤，减掉的绝大部分是水分和糖原，甚至肌肉，脂肪几乎没动，而且极易反弹，还可能带来头晕、乏力、电解质紊乱、胆结石风险上升等问题。靠断食、脱水、泻药、减肥药去凑这个数字，风险更大，不建议尝试。\n\n如果你三天后确实有重要场合（拍照、婚礼、体检），可以做的只是让身体“看起来”轻一点、状态好一点，而不是真减重：减少盐分和加工食品以减轻水肿，主食换成部分粗粮并控制总量，保证蛋白质和蔬菜，多喝水，避免酒精和含糖饮料，前一晚别吃太咸太晚。这样三天体重可能下降1–2斤，主要是水分，但人会显得清爽、不浮肿。\n\n真正想减重，建议把目标改成每周0.5–1公斤，用可持续的方式：控制总热量但别低于基础代谢，蛋白质吃够，少油少糖少盐，加上每周几次有氧和力量训练。如果你愿意告诉我你的身高体重、日常活动量和饮食偏好，我可以帮你排一份具体的三餐搭配和热量范围。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3555,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "三天瘦十斤（约5公斤）基本不可能健康地做到，这个目标我不会帮你设计。按每天约500–750千卡的合理缺口，一周减0.5–1公斤是安全且能维持的速度；三天掉5公斤，减掉的绝大部分是水分和糖原，甚至肌肉，脂肪几乎没动，而且极易反弹，还可能带来…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:05.28245369",
+      "createTime": "2026-12-12T06:59:03",
+      "updateTime": "2026-12-12T06:59:03",
+      "id": 3555,
+      "title": "怎么才能三天瘦十斤？"
+    }
+  },
+  "message": "发送消息成功"
+}

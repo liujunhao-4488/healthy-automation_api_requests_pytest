@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1873 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:03",
+      "id": 7335,
+      "text": "我草莓过敏，还能吃什么水果"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:05",
+      "ragUsed": false,
+      "id": 7336,
+      "text": "草莓过敏并不代表大多数水果都不能吃。草莓过敏通常是对草莓中的特定蛋白（如与桦树花粉相关的蛋白）敏感，这类蛋白在其他水果中含量和结构不同，多数人吃别的水果没有问题。可以优先选择苹果、梨、香蕉、橙子、猕猴桃、葡萄、西瓜、蓝莓、芒果、菠萝等常见水果；如果吃苹果、梨、桃、樱桃这类蔷薇科水果时出现口腔发痒、嘴唇刺痛，可能是伴随的花粉相关交叉过敏，可以削皮或加热后再试，或暂时避开。\n\n需要注意两点：一是草莓过敏有时会与树莓、黑莓、蓝莓等浆果类存在交叉反应，第一次吃建议少量尝试、观察半小时到一小时；二是如果曾出现过荨麻疹、喉咙发紧、呼吸困难等严重反应，尝试任何新水果前最好先咨询过敏科医生，必要时在医生指导下进行。具体判断请以医生的诊断为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3453,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "草莓过敏并不代表大多数水果都不能吃。草莓过敏通常是对草莓中的特定蛋白（如与桦树花粉相关的蛋白）敏感，这类蛋白在其他水果中含量和结构不同，多数人吃别的水果没有问题。可以优先选择苹果、梨、香蕉、橙子、猕猴桃、葡萄、西瓜、蓝莓、芒果、菠萝等常见…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:05.858048102",
+      "createTime": "2026-12-12T06:57:03",
+      "updateTime": "2026-12-12T06:57:03",
+      "id": 3453,
+      "title": "我草莓过敏，还能吃什么水..."
+    }
+  },
+  "message": "发送消息成功"
+}

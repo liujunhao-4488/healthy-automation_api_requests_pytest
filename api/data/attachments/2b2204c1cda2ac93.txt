@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1410 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:20 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:19",
+      "id": 7565,
+      "text": "那如果我想更快一点呢，最快能多快？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:20",
+      "ragUsed": false,
+      "id": 7566,
+      "text": "在保证安全的前提下，多数人每周减 1～2 斤已经是比较快的速度了，再往上就属于激进减重，不建议长期维持。\n\n想再快一些，通常只能靠大幅压低热量或长时间大量运动，代价是肌肉流失、基础代谢下降、疲劳和掉发，而且反弹概率明显升高。短期（比如一两周）体重掉得更多，很多是水分和糖原，不是脂肪。\n\n如果确实想在安全范围内提速，更实际的做法是：把力量训练加上来保住肌肉、保证蛋白质摄入、减少液体热量和精制零食、增加日常活动量（走路、爬楼），而不是继续砍主食或跳餐。有慢性病、正在服药，或体重基数偏小的话，具体节奏建议先和医生确认。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3564,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "在保证安全的前提下，多数人每周减 1～2 斤已经是比较快的速度了，再往上就属于激进减重，不建议长期维持。  想再快一些，通常只能靠大幅压低热量或长时间大量运动，代价是肌肉流失、基础代谢下降、疲劳和掉发，而且反弹概率明显升高。短期（比如一两…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-12T06:59:20.58106493",
+      "createTime": "2026-12-12T06:59:17",
+      "updateTime": "2026-12-12T06:59:17",
+      "id": 3564,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

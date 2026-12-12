@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1516 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:02 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:00",
+      "id": 7331,
+      "text": "今天天气冷了，适合喝什么汤"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:02",
+      "ragUsed": false,
+      "id": 7332,
+      "text": "天气转冷，适合喝一些温热、清淡少油、能补充水分和优质蛋白的汤，比如萝卜排骨汤、番茄牛肉汤、菌菇鸡汤、豆腐白菜汤、山药玉米汤。这类汤暖身又不会太油腻。\n\n想更健康的话，有几点可以注意：汤面浮油撇掉，盐在出锅前少放，喝汤时把里面的肉、豆腐、蔬菜一起吃掉，营养主要在食材里而不是汤水里。如果本身有高血压或需要控盐，汤要做得更淡一些。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3451,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "天气转冷，适合喝一些温热、清淡少油、能补充水分和优质蛋白的汤，比如萝卜排骨汤、番茄牛肉汤、菌菇鸡汤、豆腐白菜汤、山药玉米汤。这类汤暖身又不会太油腻。  想更健康的话，有几点可以注意：汤面浮油撇掉，盐在出锅前少放，喝汤时把里面的肉、豆腐、蔬…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:02.347126432",
+      "createTime": "2026-12-12T06:57:00",
+      "updateTime": "2026-12-12T06:57:00",
+      "id": 3451,
+      "title": "今天天气冷了，适合喝什么..."
+    }
+  },
+  "message": "发送消息成功"
+}

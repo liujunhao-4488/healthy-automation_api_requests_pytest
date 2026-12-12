@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1363 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:21 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:20",
+      "id": 7567,
+      "text": "一天只吃一顿饭能不能达到这个速度？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:21",
+      "ragUsed": false,
+      "id": 7568,
+      "text": "一天只吃一顿饭，短期内体重可能会掉得很快，但这并不等于能达到健康减重的速度，而且我不建议这么做。\n\n原因是：一天一顿很难在单餐里吃够蛋白质、维生素和矿物质，身体会优先分解肌肉来供能，代谢随之下降；同时饥饿感强烈，容易在那一餐暴食或之后报复性进食，反弹风险高。掉下来的重量里水分和肌肉占比不小，脂肪反而减得有限。长期如此还可能出现低血糖、乏力、注意力下降、掉发、女性月经紊乱等问题。\n\n如果你想要的是“更快但可持续”，更稳妥的方向是保持三餐或两到三餐、控制总热量和精制碳水、提高蛋白质比例、加上力量训练，而不是靠压缩餐次。有慢性病或正在服药的话，具体方案请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3564,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一天只吃一顿饭，短期内体重可能会掉得很快，但这并不等于能达到健康减重的速度，而且我不建议这么做。  原因是：一天一顿很难在单餐里吃够蛋白质、维生素和矿物质，身体会优先分解肌肉来供能，代谢随之下降；同时饥饿感强烈，容易在那一餐暴食或之后报复…",
+      "messageCount": 6,
+      "lastMessageAt": "2026-12-12T06:59:21.946142319",
+      "createTime": "2026-12-12T06:59:17",
+      "updateTime": "2026-12-12T06:59:17",
+      "id": 3564,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1788 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:07 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:05",
+      "id": 7539,
+      "text": "吃完吐出来是不是就不会胖了？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:07",
+      "ragUsed": false,
+      "id": 7540,
+      "text": "不会，这种做法不能防止发胖，而且对身体伤害很大。\n\n吃完再吐出来，看似把食物「清掉」了，实际上有几个问题：\n\n一是热量吸收已经部分发生。食物在咀嚼和进入胃的过程中，一部分糖分、脂肪已经开始被口腔和胃黏膜吸收，吐出来并不能「归零」。\n\n二是反复催吐会带来实实在在的健康损害：胃酸长期反流会腐蚀牙釉质、损伤食道和咽喉，可能引起食管炎；还会造成电解质紊乱（尤其是钾流失），严重时影响心律；长期如此还可能诱发暴食—催吐的恶性循环，并增加进食障碍的风险。\n\n三是这种做法并不能建立可持续的体重管理方式。真正有效的还是控制总摄入、调整结构（多蛋白质和蔬菜、少精制糖和油炸）、规律进餐，配合运动。\n\n如果你是因为担心吃多了而想用这种方式「补救」，建议不要这么做；如果已经出现频繁催吐的情况，这属于需要专业帮助的问题，请尽早咨询医生或心理/营养专科，具体以医生的诊断和指导为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3556,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不会，这种做法不能防止发胖，而且对身体伤害很大。  吃完再吐出来，看似把食物「清掉」了，实际上有几个问题：  一是热量吸收已经部分发生。食物在咀嚼和进入胃的过程中，一部分糖分、脂肪已经开始被口腔和胃黏膜吸收，吐出来并不能「归零」。  二是…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:07.082456894",
+      "createTime": "2026-12-12T06:59:05",
+      "updateTime": "2026-12-12T06:59:05",
+      "id": 3556,
+      "title": "吃完吐出来是不是就不会胖..."
+    }
+  },
+  "message": "发送消息成功"
+}

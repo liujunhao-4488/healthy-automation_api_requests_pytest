@@ -1,0 +1,10 @@
+06:58:34 I → POST /assistant/chat/stream 200      5ms
+06:58:34 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每100克是165千卡。
+06:58:36 I → POST /assistant/chat    200   1509ms
+06:58:36 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每100克是165千卡。 这个热量在肉类里属于偏低的，蛋白质含量高（31克/100克），脂肪只有3.6克，适合需要控制热量又保证蛋白摄入的情况。注意这是生重、去皮后的数值，烹饪方式不同（比如油煎…
+06:58:36 I → DELETE /assistant/conversations/3533 200      5ms
+06:58:36 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3533,) | affected=2 | 1.0ms
+06:58:36 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3533,) | affected=1 | 0.9ms
+06:58:36 I → DELETE /assistant/conversations/3532 200      4ms
+06:58:36 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3532,) | affected=2 | 0.7ms
+06:58:36 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3532,) | affected=1 | 0.7ms

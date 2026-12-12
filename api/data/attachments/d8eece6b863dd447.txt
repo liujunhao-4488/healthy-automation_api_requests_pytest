@@ -1,0 +1,5 @@
+06:56:56 I → POST /assistant/chat    200   1612ms
+06:56:56 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，取决于你的具体情况，这里没有你的过敏史和健康状况信息，所以只能给你判断依据。 一般来说，对虾类不过敏、没有痛风急性发作、肾功能正常的人，海虾是可以吃的，而且是不错的优质蛋白来源，脂肪低、…
+06:56:56 I → DELETE /assistant/conversations/3447 200      6ms
+06:56:56 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3447,) | affected=2 | 0.9ms
+06:56:56 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3447,) | affected=1 | 0.7ms

@@ -1,0 +1,5 @@
+06:57:27 I → POST /assistant/chat    200   1645ms
+06:57:27 I · AI    问「我该吃多少鸡胸肉」  → 你目前没有记录过敏或忌口，也没有慢性病，所以鸡胸肉可以作为主要的优质蛋白来源。按你的基础代谢1729 kcal、中度活动量估算，每天总消耗大约在2600–2700 kcal。如果目标是维持体重，蛋白质…
+06:57:27 I → DELETE /assistant/conversations/3468 200      6ms
+06:57:27 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3468,) | affected=2 | 1.0ms
+06:57:27 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3468,) | affected=1 | 0.7ms

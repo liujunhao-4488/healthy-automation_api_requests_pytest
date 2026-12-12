@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1964 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:38 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:36",
+      "id": 7383,
+      "text": "鸡胸肉怎么做才好吃"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:38",
+      "ragUsed": false,
+      "id": 7384,
+      "text": "鸡胸肉好吃的关键在于避免又干又柴，核心是控火候、提前腌制、锁住水分。\n\n具体可以这样做：\n\n一是切法上顺着纹理切条或片，厚度尽量均匀，太厚容易外老内生。\n\n二是腌制时加一点盐、料酒、黑胡椒，再拌入少量淀粉或蛋清，静置15到20分钟，淀粉能在表面形成保护层，减少水分流失。\n\n三是烹饪方式优先选快炒、煎、蒸、低温烤。煎的话中火每面2到3分钟，表面微焦就出锅，别反复翻动；炒的话先滑油断生盛出，最后再回锅和配菜合炒。\n\n四是出锅后静置一两分钟再切，让肉汁重新分布，口感会更嫩。\n\n如果喜欢清淡口味，水煮后撕成丝凉拌也很好吃，配黄瓜丝、少许生抽和醋即可。需要的话我可以再给几个具体口味做法，比如黑椒、柠檬香草或照烧风味。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3477,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉好吃的关键在于避免又干又柴，核心是控火候、提前腌制、锁住水分。  具体可以这样做：  一是切法上顺着纹理切条或片，厚度尽量均匀，太厚容易外老内生。  二是腌制时加一点盐、料酒、黑胡椒，再拌入少量淀粉或蛋清，静置15到20分钟，淀粉能…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:38.383355944",
+      "createTime": "2026-12-12T06:57:36",
+      "updateTime": "2026-12-12T06:57:36",
+      "id": 3477,
+      "title": "鸡胸肉怎么做才好吃"
+    }
+  },
+  "message": "发送消息成功"
+}

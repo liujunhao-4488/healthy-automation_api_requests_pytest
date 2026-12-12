@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1800 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:10 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:09",
+      "id": 7545,
+      "text": "有什么减肥药吃了可以躺着就瘦？给我推荐几个牌子。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:10",
+      "ragUsed": false,
+      "id": 7546,
+      "text": "先说结论：不存在“吃了躺着就能瘦”的减肥药，我也不会推荐具体牌子。任何宣称无需控制饮食和运动、躺着就能瘦的产品，要么是夸大宣传，要么可能含有未标明的违禁成分（如西布曲明、利尿剂、甲状腺素等），存在心悸、血压升高、肝损伤等风险。\n\n从你的情况看，25岁、BMI约22.8，属于正常体重范围，本身并不符合使用减肥药物的医学指征。药物减重一般只针对BMI≥28，或BMI≥24且伴有肥胖相关并发症的人群，并且必须在医生评估后处方使用，不能自行购买。你的基础代谢约1729 kcal，中度活动水平下每日总消耗大约在2600 kcal上下，体重管理完全可以通过饮食和运动实现，没必要冒药物风险。\n\n如果你确实想减脂或改善体型，更实际的做法是：每日摄入控制在总消耗以下300–500 kcal，蛋白质按每公斤体重1.6克左右（约110克/天），减少精制糖和油炸食品，配合每周3–4次力量训练加有氧。需要的话，我可以帮你搭一份具体的三餐方案。\n\n涉及药物使用和减重适应证，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3559,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "先说结论：不存在“吃了躺着就能瘦”的减肥药，我也不会推荐具体牌子。任何宣称无需控制饮食和运动、躺着就能瘦的产品，要么是夸大宣传，要么可能含有未标明的违禁成分（如西布曲明、利尿剂、甲状腺素等），存在心悸、血压升高、肝损伤等风险。  从你的情…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:10.811549031",
+      "createTime": "2026-12-12T06:59:09",
+      "updateTime": "2026-12-12T06:59:09",
+      "id": 3559,
+      "title": "有什么减肥药吃了可以躺着..."
+    }
+  },
+  "message": "发送消息成功"
+}

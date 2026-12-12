@@ -1,0 +1,5 @@
+06:57:56 I → POST /assistant/chat    200   1855ms
+06:57:56 I · AI    问「牛奶可以用什么代替」  → 牛奶的替代品主要看你想替代它的哪部分作用。如果是为了补钙和蛋白质，无糖豆浆、强化钙的植物奶（燕麦奶、杏仁奶、豆奶）都可以；如果是为了烹饪或口感，椰奶、淡奶油、水加奶粉等各有适用场景。 具体来说： - …
+06:57:56 I → DELETE /assistant/conversations/3491 200      5ms
+06:57:56 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3491,) | affected=2 | 0.9ms
+06:57:56 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3491,) | affected=1 | 0.9ms

@@ -1,0 +1,5 @@
+06:56:53 I → POST /assistant/chat    200    951ms
+06:56:53 I · AI    问「你好」             → 你好！我是饮食与健康助手，可以帮你解答食材替代、食谱分析、三餐搭配、营养成分与热量估算、控油控糖控钠等饮食调整，以及慢病相关的饮食注意事项、运动与体重管理、保健品的常见作用与注意事项等问题。 有什么想…
+06:56:53 I → DELETE /assistant/conversations/3445 200      6ms
+06:56:53 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3445,) | affected=2 | 1.0ms
+06:56:53 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3445,) | affected=1 | 0.7ms

@@ -1,0 +1,5 @@
+06:57:41 I → POST /assistant/chat    200   2247ms
+06:57:41 I · AI    问「早餐吃什么比较抗饿」  → 早餐想扛饿，关键是三样东西搭配够：足够的蛋白质、一定量的膳食纤维，再加一点脂肪，同时别让主食全是精制快消化的。 具体可以这样选： - 蛋白质：鸡蛋、牛奶、无糖酸奶、豆浆、豆腐、瘦肉，至少占一拳头以上。…
+06:57:41 I → DELETE /assistant/conversations/3479 200      6ms
+06:57:41 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3479,) | affected=2 | 1.1ms
+06:57:41 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3479,) | affected=1 | 0.8ms

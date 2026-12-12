@@ -1,0 +1,1 @@
+06:59:32 I → GET  /article/detail/abc 400      5ms  {"timestamp":"2026-12-12 14:59:32","status":400,"error":"Bad Request","path":"/api/article/detail/abc"}

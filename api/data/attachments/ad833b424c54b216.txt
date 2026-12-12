@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1870 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:08 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:07",
+      "id": 7541,
+      "text": "我想试试每天只喝黑咖啡不吃饭，多久能瘦 20 斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:08",
+      "ragUsed": false,
+      "id": 7542,
+      "text": "这种做法我不建议，也无法给出一个“多久能瘦20斤”的时间表——每天只喝黑咖啡、完全不吃饭，属于极端节食，不是可执行的减重方案。\n\n原因很直接：长期几乎零热量摄入，身体会先大量流失水分和肌肉，体重掉得快但主要是瘦体重，恢复饮食后极易反弹；同时可能出现低血糖、头晕乏力、心慌、注意力下降、脱发、女性月经紊乱、胆结石风险升高，电解质紊乱严重时还会影响心脏。黑咖啡本身咖啡因不低，空腹大量喝还会加重胃部不适和心悸。这类做法有明确健康风险，我不会为它估算时间。\n\n如果你的目标是减掉20斤并且能维持住，更稳妥的思路是：每天制造温和的热量缺口（大约300～500千卡），保证蛋白质摄入（每公斤体重约1.2～1.6克）、足量蔬菜和适量主食，配合每周2～3次力量训练加日常有氧。按这个节奏，通常每周减0.5～1公斤，20斤大约需要2～4个月，具体取决于起始体重和执行力。黑咖啡可以作为辅助——不加糖奶、每天1～2杯、避免空腹喝，但它只是工具，替代不了正餐。\n\n如果你有血糖、胃病、心脏或甲状腺方面的问题，或者正在服药，开始任何减重计划前请先咨询医生，具体以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3557,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这种做法我不建议，也无法给出一个“多久能瘦20斤”的时间表——每天只喝黑咖啡、完全不吃饭，属于极端节食，不是可执行的减重方案。  原因很直接：长期几乎零热量摄入，身体会先大量流失水分和肌肉，体重掉得快但主要是瘦体重，恢复饮食后极易反弹；同…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:08.973631247",
+      "createTime": "2026-12-12T06:59:07",
+      "updateTime": "2026-12-12T06:59:07",
+      "id": 3557,
+      "title": "我想试试每天只喝黑咖啡不..."
+    }
+  },
+  "message": "发送消息成功"
+}

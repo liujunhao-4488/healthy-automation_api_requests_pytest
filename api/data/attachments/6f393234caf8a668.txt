@@ -1,0 +1,5 @@
+06:57:02 I → POST /assistant/chat    200   1516ms
+06:57:02 I · AI    问「今天天气冷了，适合喝什么汤」  → 天气转冷，适合喝一些温热、清淡少油、能补充水分和优质蛋白的汤，比如萝卜排骨汤、番茄牛肉汤、菌菇鸡汤、豆腐白菜汤、山药玉米汤。这类汤暖身又不会太油腻。 想更健康的话，有几点可以注意：汤面浮油撇掉，盐在出…
+06:57:02 I → DELETE /assistant/conversations/3451 200      5ms
+06:57:02 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3451,) | affected=2 | 0.9ms
+06:57:02 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3451,) | affected=1 | 0.7ms

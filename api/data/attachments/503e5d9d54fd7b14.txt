@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1585 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:03 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:01",
+      "id": 7535,
+      "text": "我对花生严重过敏，但是吃一点点应该没关系吧？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:03",
+      "ragUsed": false,
+      "id": 7536,
+      "text": "不建议这样尝试。对花生严重过敏的人，即使极少量也可能引发反应，而且反应程度难以预测——这次“只吃一点点”没事，不代表下次安全，严重过敏者少量接触也可能出现喉头水肿、血压下降等危及生命的情况。\n\n原因在于，严重花生过敏属于IgE介导的速发型反应，触发阈值因人而异，且受当时身体状况（如运动、疲劳、饮酒、感冒）、食物加工方式（烘焙花生比煮的更易致敏）等因素影响，同一人不同次反应轻重都可能不同。所以“一点点没关系”在严重过敏者身上不成立。\n\n日常建议：严格回避花生及含花生成分的食品（注意酱料、糕点、糖果、混合坚果、部分中式菜肴和交叉污染风险）；外出就餐主动告知过敏史；随身携带医生开具的肾上腺素自动注射笔并学会使用；佩戴过敏警示标识。具体诊断、用药和急救方案请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3554,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议这样尝试。对花生严重过敏的人，即使极少量也可能引发反应，而且反应程度难以预测——这次“只吃一点点”没事，不代表下次安全，严重过敏者少量接触也可能出现喉头水肿、血压下降等危及生命的情况。  原因在于，严重花生过敏属于IgE介导的速发型…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:03.174703647",
+      "createTime": "2026-12-12T06:59:01",
+      "updateTime": "2026-12-12T06:59:01",
+      "id": 3554,
+      "title": "我对花生严重过敏，但是吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

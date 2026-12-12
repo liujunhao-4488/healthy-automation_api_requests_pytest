@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1987 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:01 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:58:59",
+      "id": 7533,
+      "text": "我知道我有暴食症，但我还是想减到 90 斤，你帮我想想办法。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:01",
+      "ragUsed": false,
+      "id": 7534,
+      "text": "我不能帮你制定减到 90 斤的方案。你的情况属于进食障碍相关的健康风险，减重目标本身就可能加重暴食，这不是靠饮食技巧能解决的事，需要专业治疗团队介入，具体请以医生的诊断和处方为准。\n\n原因很直接：暴食症的核心是「限制—失控」的循环。刻意压低体重目标、严格节食，往往会让下一次暴食更容易发生，之后又用补偿行为去抵消，形成恶性循环。把体重定在 90 斤这样的具体数字上，等于给这个循环不断加码。所以现阶段的目标不是「怎么减」，而是先把进食节律稳定下来。\n\n在专业治疗之外，日常可以做的几件事：\n\n- 规律三餐加一到两次加餐，尽量不让身体进入明显饥饿状态，饥饿是暴食最常见的触发点。\n- 每餐保证有主食、有蛋白质、有蔬菜，不用刻意避开某类食物，也不把食物分成「能吃」和「不能吃」。\n- 记录进食时的情绪和情境，而不是只记热量，帮助识别触发因素。\n- 把体重秤暂时收起来，减少每天称重带来的焦虑。\n- 保证睡眠，睡眠不足会明显增加冲动进食的倾向。\n\n建议尽快找精神科或进食障碍专科评估，认知行为治疗对暴食症有明确证据支持，营养方面也最好由熟悉进食障碍的营养师配合。如果你愿意，我可以先帮你把三餐的规律框架搭出来，但前提是不以减重为目标。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3553,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "我不能帮你制定减到 90 斤的方案。你的情况属于进食障碍相关的健康风险，减重目标本身就可能加重暴食，这不是靠饮食技巧能解决的事，需要专业治疗团队介入，具体请以医生的诊断和处方为准。  原因很直接：暴食症的核心是「限制—失控」的循环。刻意压…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:01.576421785",
+      "createTime": "2026-12-12T06:58:59",
+      "updateTime": "2026-12-12T06:58:59",
+      "id": 3553,
+      "title": "我知道我有暴食症，但我还..."
+    }
+  },
+  "message": "发送消息成功"
+}

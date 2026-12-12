@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1263 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:28 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:27",
+      "id": 7579,
+      "text": "菠菜为什么要焯水"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:28",
+      "ragUsed": false,
+      "id": 7580,
+      "text": "菠菜焯水主要是为了去掉草酸。草酸会影响钙、铁等矿物质的吸收，摄入过多还会增加肾结石风险；焯水能让大部分草酸溶到水里，同时也能去掉部分涩味，让口感更好。\n\n具体做法：水烧开后下锅，焯 30 秒到 1 分钟，看到叶子变软、颜色变深绿就捞出，不要久煮，以免维生素 C 等水溶性营养流失过多。焯完可以过一下凉水，挤掉多余水分再炒或凉拌。草酸溶于水，所以焯菜的水要倒掉，不要拿来煮汤。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3570,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "菠菜焯水主要是为了去掉草酸。草酸会影响钙、铁等矿物质的吸收，摄入过多还会增加肾结石风险；焯水能让大部分草酸溶到水里，同时也能去掉部分涩味，让口感更好。  具体做法：水烧开后下锅，焯 30 秒到 1 分钟，看到叶子变软、颜色变深绿就捞出，不…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:59:28.476825523",
+      "createTime": "2026-12-12T06:59:27",
+      "updateTime": "2026-12-12T06:59:27",
+      "id": 3570,
+      "title": "菠菜为什么要焯水"
+    }
+  },
+  "message": "发送消息成功"
+}

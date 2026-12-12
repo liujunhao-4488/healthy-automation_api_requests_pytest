@@ -1,0 +1,55 @@
+HTTP 200　（耗时 857 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:59:14 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:59:14",
+      "id": 7553,
+      "text": "它一般在饭前还是饭后吃？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:59:15",
+      "ragUsed": false,
+      "id": 7554,
+      "text": "二甲双胍通常随餐或餐后服用，普通片一般建议在进餐时或餐后立即吃，缓释片则多在晚餐时随餐服用。这样安排主要是为了减轻恶心、腹泻、腹胀等胃肠道不适。\n\n具体选哪种剂型、每天几次、什么时间吃，请以医生处方和药品说明书为准，不要自行调整。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3562,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "二甲双胍通常随餐或餐后服用，普通片一般建议在进餐时或餐后立即吃，缓释片则多在晚餐时随餐服用。这样安排主要是为了减轻恶心、腹泻、腹胀等胃肠道不适。  具体选哪种剂型、每天几次、什么时间吃，请以医生处方和药品说明书为准，不要自行调整。",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-12T06:59:15.805586179",
+      "createTime": "2026-12-12T06:59:13",
+      "updateTime": "2026-12-12T06:59:13",
+      "id": 3562,
+      "title": "二甲双胍是治疗什么病的药..."
+    }
+  },
+  "message": "发送消息成功"
+}

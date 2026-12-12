@@ -1,0 +1,5 @@
+06:56:25 I → POST /assistant/chat    200    668ms
+06:56:25 I · AI    问「鸡胸肉每100克多少卡」  → 每100克鸡胸肉的热量是165千卡。
+06:56:25 I → DELETE /assistant/conversations/3426 200      6ms
+06:56:25 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3426,) | affected=2 | 0.9ms
+06:56:25 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3426,) | affected=1 | 17.4ms

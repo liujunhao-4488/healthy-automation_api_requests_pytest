@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1645 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:57:27 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:57:26",
+      "id": 7365,
+      "text": "我该吃多少鸡胸肉"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:57:27",
+      "ragUsed": false,
+      "id": 7366,
+      "text": "你目前没有记录过敏或忌口，也没有慢性病，所以鸡胸肉可以作为主要的优质蛋白来源。按你的基础代谢1729 kcal、中度活动量估算，每天总消耗大约在2600–2700 kcal。如果目标是维持体重，蛋白质每天约110–140 g比较合适，鸡胸肉可以承担其中一半左右，也就是每天生重150–200 g，大约相当于一到两块手掌大小的鸡胸肉；如果目标是减脂，可以提高到每天200–250 g生重，同时相应减少主食和油脂的份量。\n\n鸡胸肉脂肪低、蛋白质密度高，很适合你这种BMI正常、想控制体脂或保持肌肉量的情况。烹饪上建议水煮、蒸、烤或少油煎，避免油炸和重口味酱料；分到两餐吃比一顿吃完更利于吸收和饱腹感。另外注意别只靠鸡胸肉，搭配鸡蛋、鱼虾、豆制品和奶类，蛋白质来源更全面。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3468,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你目前没有记录过敏或忌口，也没有慢性病，所以鸡胸肉可以作为主要的优质蛋白来源。按你的基础代谢1729 kcal、中度活动量估算，每天总消耗大约在2600–2700 kcal。如果目标是维持体重，蛋白质每天约110–140 g比较合适，鸡胸…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:57:27.71421994",
+      "createTime": "2026-12-12T06:57:26",
+      "updateTime": "2026-12-12T06:57:26",
+      "id": 3468,
+      "title": "我该吃多少鸡胸肉"
+    }
+  },
+  "message": "发送消息成功"
+}

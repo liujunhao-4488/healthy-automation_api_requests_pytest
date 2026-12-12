@@ -1,0 +1,1 @@
+06:59:39 I → GET  /ingredient/category/%E8%94%AC%E8%8F%9C 200      4ms

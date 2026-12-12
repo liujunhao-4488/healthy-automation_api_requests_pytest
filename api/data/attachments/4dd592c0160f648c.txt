@@ -1,0 +1,5 @@
+06:58:30 I → POST /assistant/chat/stream 200     10ms
+06:58:31 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每100克热量是165千卡，蛋白质31克、脂肪3.6克、碳水化合物为0。
+06:58:31 I → DELETE /assistant/conversations/3524 200      7ms
+06:58:31 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3524,) | affected=2 | 1.0ms
+06:58:31 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3524,) | affected=1 | 0.8ms

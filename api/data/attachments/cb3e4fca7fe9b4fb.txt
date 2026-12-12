@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1622 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Sat, 12 Dec 2026 06:56:42 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-12T06:56:41",
+      "id": 7285,
+      "text": "我最近在减脂，中午一般吃鸡胸肉。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-12T06:56:42",
+      "ragUsed": false,
+      "id": 7286,
+      "text": "中午吃鸡胸肉是减脂期很稳妥的选择：它蛋白质密度高、脂肪低，饱腹感强，有助于在控制热量的同时保住肌肉。不过单靠鸡胸肉不够，午餐最好搭配一份主食和足量蔬菜，结构上更均衡，也更容易坚持。\n\n具体可以这样搭：鸡胸肉一掌心大小（约100–150克），用少油煎、蒸、煮或少酱汁的烤制；主食选杂粮饭、玉米、红薯或全麦面食一小份；蔬菜占盘子一半左右，以绿叶菜、菌菇、瓜类为主。烹调上注意少油少盐，避免油炸、糖醋、重酱汁，这些会悄悄把热量拉高。\n\n另外提醒一点：减脂期不必天天只吃鸡胸肉，鱼虾、瘦牛肉、鸡蛋、豆制品轮换着吃，营养更全面，也不容易吃腻。如果你愿意说说午餐通常还搭配什么，我可以帮你看看整体搭配是否合理。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "中午吃鸡胸肉是减脂期很稳妥的选择：它蛋白质密度高、脂肪低，饱腹感强，有助于在控制热量的同时保住肌肉。不过单靠鸡胸肉不够，午餐最好搭配一份主食和足量蔬菜，结构上更均衡，也更容易坚持。  具体可以这样搭：鸡胸肉一掌心大小（约100–150克）…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-12T06:56:42.812753807",
+      "createTime": "2026-12-12T06:56:41",
+      "updateTime": "2026-12-12T06:56:41",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}
