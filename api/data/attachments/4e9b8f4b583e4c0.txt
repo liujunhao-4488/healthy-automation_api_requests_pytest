@@ -1,0 +1,3 @@
+08:00:01 I → POST /auth/register     200    159ms
+08:00:01 I · READ  SELECT id, username, email FROM `user` WHERE email = %s | args=('at_fe1b997f01@example.com',) | rows=1 | 0.8ms
+08:00:01 W ! WRITE DELETE FROM `user` WHERE email = %s | args=('at_fe1b997f01@example.com',) | affected=1 | 1.3ms

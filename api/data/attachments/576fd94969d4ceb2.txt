@@ -1,0 +1,50 @@
+HTTP 200　（耗时 10 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 08:00:00 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": [
+    {
+      "summary": "草莓过敏并不等于要避开所有水果，大多数水果你都可以正常吃。草莓属于蔷薇科，与苹果、梨、桃、李子、杏、樱桃、覆盆子、黑莓同科，部分对草莓过敏的人会对这些水果也出现交叉反应，但多数人并不会。  比较稳妥的选择是：香蕉、橙子、橘子、猕猴桃、葡萄…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:59:48",
+      "createTime": "2026-12-17T07:59:22",
+      "updateTime": "2026-12-17T07:59:22",
+      "id": 3438,
+      "title": "我草莓过敏，还能吃什么水..."
+    },
+    {
+      "summary": "能不能吃海虾，主要看两点：有没有过敏，以及有没有需要限嘌呤、限钠的情况。只要没有海虾过敏，一般人群适量吃是没问题的，海虾属于高蛋白、低脂肪的食材，每100克虾肉大约90～100千卡，蛋白质约18～20克。  需要留意的几种情况：  一是过…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:59:13",
+      "createTime": "2026-12-17T07:58:38",
+      "updateTime": "2026-12-17T07:58:38",
+      "id": 3431,
+      "title": "我能吃海虾吗"
+    },
+    {
+      "summary": "不客气。之后有食材替换、三餐搭配、营养成分估算或控油控糖控钠方面的疑问，随时问我。",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:58:37",
+      "createTime": "2026-12-17T07:58:24",
+      "updateTime": "2026-12-17T07:58:24",
+      "id": 3429,
+      "title": "谢谢"
+    }
+  ],
+  "message": "获取会话列表成功"
+}

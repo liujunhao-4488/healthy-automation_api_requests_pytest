@@ -1,0 +1,2 @@
+08:00:07 I → GET  /ingredient/list   200     15ms
+08:00:07 I → GET  /ingredient/detail/1 200      7ms

@@ -1,0 +1,5 @@
+07:59:57 I → POST /assistant/chat    200   3154ms
+07:59:57 I · AI    问「草莓热量高吗」     → 不高。草莓每 100 克只有 32 千卡，在水果里属于热量很低的一类，比苹果、香蕉、葡萄都低不少。 它的热量主要来自碳水化合物（7.7 克/100 克），其中糖 4.9 克，脂肪只有 0.3 克，蛋白…
+07:59:57 I → DELETE /assistant/conversations/3442 200      7ms
+07:59:57 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3442,) | affected=2 | 1.2ms
+07:59:57 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3442,) | affected=1 | 0.8ms

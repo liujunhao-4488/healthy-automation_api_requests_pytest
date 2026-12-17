@@ -1,0 +1,39 @@
+HTTP 200　（耗时 9 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 08:00:00 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": [
+    {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:59:22",
+      "id": 7285,
+      "text": "我草莓过敏，还能吃什么水果"
+    },
+    {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:59:47",
+      "id": 7291,
+      "text": "草莓过敏并不等于要避开所有水果，大多数水果你都可以正常吃。草莓属于蔷薇科，与苹果、梨、桃、李子、杏、樱桃、覆盆子、黑莓同科，部分对草莓过敏的人会对这些水果也出现交叉反应，但多数人并不会。\n\n比较稳妥的选择是：香蕉、橙子、橘子、猕猴桃、葡萄、西瓜、哈密瓜、菠萝、芒果、火龙果、荔枝、石榴、蓝莓、椰子等，这些与草莓亲缘关系较远，通常更安全。苹果、梨、桃、李子、樱桃这类可以先少量试，吃完观察口腔有没有发痒、嘴唇肿或起疹子；如果没有反应，就可以正常吃。\n\n还有一点值得注意：有些人是对草莓表面的花粉或农药残留敏感，而不是对草莓本身过敏，这种情况吃洗净的草莓可能没事，但既然已经确认过敏，还是以避开为宜。另外，草莓过敏有时与桦树花粉过敏相关，如果你在春天有花粉过敏症状，吃苹果、桃、樱桃时也要多留意。\n\n如果之前出现过嘴唇肿、喉咙发紧、呼吸困难这类较重的反应，建议随身携带医生开的应急药物，并在尝试新水果前咨询过敏科医生，必要时做过敏原检测确认范围。具体以医生的诊断为准。"
+    }
+  ],
+  "message": "获取消息成功"
+}

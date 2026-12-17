@@ -1,0 +1,55 @@
+HTTP 200　（耗时 5387 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 07:59:47 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:59:41",
+      "id": 7288,
+      "text": "我妈妈的饮食建议是少吃油"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-17T07:59:47",
+      "ragUsed": false,
+      "id": 7289,
+      "text": "「少吃油」对长辈来说方向是对的，但关键是「少而优」，不是一味无油。可以这样落地：\n\n一是控总量。烹调油每天控制在25克左右（大约2～3瓷勺），家里备个带刻度的油壶或量勺最直观，炒菜时用刷子薄薄刷一层、或改用喷油壶，比直接倒更容易控住。\n\n二是换做法。多用蒸、煮、炖、白灼、凉拌、空气炸，少用煎炸和干煸；红烧、干锅这类重油菜偶尔吃一次即可。喝汤时撇掉表面浮油，不吃菜汤泡饭。\n\n三是选对油。优先橄榄油、菜籽油、花生油、玉米油这类植物油，凉拌可用亚麻籽油或核桃油；动物油、猪油、黄油、奶油少用。同时注意「隐形油」：糕点、酥皮点心、薯片、坚果（每天一小把即可）、香肠腊肉、外卖和餐馆菜，往往比自家炒菜油更多。\n\n四是把「少油」和营养搭配起来。油少了容易觉得不香，可以用葱姜蒜、花椒、柠檬、醋、番茄、菌菇、香辛料来提味，用不粘锅减少粘锅用油；蛋白质选鱼虾、去皮禽肉、豆制品、鸡蛋，主食里加点杂粮，蔬菜每天一斤左右，这样少油也不容易饿。\n\n另外提醒一下：如果妈妈本身有血脂、血压、血糖方面的问题，或正在服药，具体油脂和总热量的控制目标最好请医生或营养师结合她的检查结果来定，以上只是一般性建议。\n\n顺带说一句，你本人的档案是25岁男性、BMI 22.8、无慢病，属于正常体重范围，日常烹调油控制在25～30克即可，不必照搬长辈更严格的标准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3440,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "「少吃油」对长辈来说方向是对的，但关键是「少而优」，不是一味无油。可以这样落地：  一是控总量。烹调油每天控制在25克左右（大约2～3瓷勺），家里备个带刻度的油壶或量勺最直观，炒菜时用刷子薄薄刷一层、或改用喷油壶，比直接倒更容易控住。  …",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:59:47.334204293",
+      "createTime": "2026-12-17T07:59:41",
+      "updateTime": "2026-12-17T07:59:41",
+      "id": 3440,
+      "title": "我妈妈的饮食建议是少吃油"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 4708 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 07:58:54 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:58:49",
+      "id": 7272,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-17T07:58:54",
+      "ragUsed": false,
+      "id": 7273,
+      "text": "能不能吃海虾，主要看两点：你是否对虾或海鲜过敏，以及你的健康状况。\n\n如果对虾类不过敏，也没有痛风急性发作、严重肾功能不全等需要限制高蛋白或嘌呤的情况，海虾是可以正常吃的。它是优质蛋白来源，脂肪含量低，还含锌、硒等矿物质。建议每次100克左右（去壳后可食部分），清蒸、白灼、少油快炒都可以，避免油炸和重盐腌制。\n\n如果有海鲜过敏史，或者正在痛风急性期、血尿酸控制不佳，就要谨慎或暂时避免；具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3432,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要看两点：你是否对虾或海鲜过敏，以及你的健康状况。  如果对虾类不过敏，也没有痛风急性发作、严重肾功能不全等需要限制高蛋白或嘌呤的情况，海虾是可以正常吃的。它是优质蛋白来源，脂肪含量低，还含锌、硒等矿物质。建议每次100克…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:58:54.603658812",
+      "createTime": "2026-12-17T07:58:49",
+      "updateTime": "2026-12-17T07:58:49",
+      "id": 3432,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

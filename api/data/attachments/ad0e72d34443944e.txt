@@ -1,0 +1,55 @@
+HTTP 200　（耗时 8697 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 07:59:08 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:58:59",
+      "id": 7276,
+      "text": "早餐吃几片全麦面包合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-17T07:59:08",
+      "ragUsed": false,
+      "id": 7277,
+      "text": "一般来说，早餐吃 1～2 片全麦面包比较合适，具体看面包大小和你的食量：普通切片（约 30～40 克/片）吃 2 片，大约提供 150～200 千卡，作为早餐主食的量比较适中；如果是厚切或大块面包，1 片就够。\n\n之所以这样建议，是因为全麦面包主要提供碳水化合物和少量膳食纤维，早餐还需要搭配蛋白质和蔬果才更均衡。单吃面包容易饿得快，血糖波动也大一些。可以这样搭配：2 片全麦面包 + 1 个鸡蛋或一杯无糖豆浆/牛奶 + 一小份蔬菜或水果，饱腹感和营养都更完整。\n\n如果你在控制体重或血糖，可以选 1 片，把剩下的主食份额换成鸡蛋、豆制品或蔬菜；如果上午活动量大、容易饿，2 片甚至 3 片也可以，但要注意别只吃面包。另外，选面包时留意配料表第一位是全麦粉、没有额外加糖和大量油脂的产品，才算真正的全麦面包。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3434,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般来说，早餐吃 1～2 片全麦面包比较合适，具体看面包大小和你的食量：普通切片（约 30～40 克/片）吃 2 片，大约提供 150～200 千卡，作为早餐主食的量比较适中；如果是厚切或大块面包，1 片就够。  之所以这样建议，是因为全…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:59:08.584158487",
+      "createTime": "2026-12-17T07:58:59",
+      "updateTime": "2026-12-17T07:58:59",
+      "id": 3434,
+      "title": "早餐吃几片全麦面包合适"
+    }
+  },
+  "message": "发送消息成功"
+}

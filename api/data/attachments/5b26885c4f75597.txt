@@ -1,0 +1,5 @@
+07:59:47 I → POST /assistant/chat    200   5387ms
+07:59:47 I · AI    问「我妈妈的饮食建议是少吃油」  → 「少吃油」对长辈来说方向是对的，但关键是「少而优」，不是一味无油。可以这样落地： 一是控总量。烹调油每天控制在25克左右（大约2～3瓷勺），家里备个带刻度的油壶或量勺最直观，炒菜时用刷子薄薄刷一层、或…
+07:59:47 I → DELETE /assistant/conversations/3440 200      9ms
+07:59:47 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3440,) | affected=2 | 1.2ms
+07:59:47 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3440,) | affected=1 | 0.7ms

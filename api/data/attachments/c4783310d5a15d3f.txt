@@ -1,0 +1,2 @@
+08:00:00 I → GET  /assistant/conversations 200     10ms
+08:00:00 I → GET  /assistant/conversations/3438/messages 200      7ms

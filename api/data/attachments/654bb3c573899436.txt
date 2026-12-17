@@ -1,0 +1,5 @@
+07:59:08 I → POST /assistant/chat    200   8697ms
+07:59:08 I · AI    问「早餐吃几片全麦面包合适」  → 一般来说，早餐吃 1～2 片全麦面包比较合适，具体看面包大小和你的食量：普通切片（约 30～40 克/片）吃 2 片，大约提供 150～200 千卡，作为早餐主食的量比较适中；如果是厚切或大块面包，1…
+07:59:08 I → DELETE /assistant/conversations/3434 200      8ms
+07:59:08 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3434,) | affected=2 | 1.1ms
+07:59:08 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3434,) | affected=1 | 0.9ms

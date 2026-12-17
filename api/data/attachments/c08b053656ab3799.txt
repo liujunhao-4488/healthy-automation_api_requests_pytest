@@ -1,0 +1,2 @@
+07:58:13 I → GET  /user/profile      200      8ms
+07:58:13 I → GET  /user/admin/list   200     15ms

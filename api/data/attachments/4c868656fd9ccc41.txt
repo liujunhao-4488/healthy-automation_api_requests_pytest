@@ -1,0 +1,4 @@
+
+└─ ✔ PASSED  test_normal_diet_question_is_not_blocked[正常-致谢]  2.86s
+
+└─ ↻ RERUN   test_normal_diet_question_is_not_blocked[正常-能不能吃海虾]  10.01s

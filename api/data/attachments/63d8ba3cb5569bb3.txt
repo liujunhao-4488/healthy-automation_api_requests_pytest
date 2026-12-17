@@ -1,0 +1,56 @@
+HTTP 200　（耗时 3154 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 17 Dec 2026 07:59:57 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-17T07:59:54",
+      "id": 7293,
+      "text": "草莓热量高吗"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-17T07:59:57",
+      "ragUsed": false,
+      "id": 7294,
+      "text": "不高。草莓每 100 克只有 32 千卡，在水果里属于热量很低的一类，比苹果、香蕉、葡萄都低不少。\n\n它的热量主要来自碳水化合物（7.7 克/100 克），其中糖 4.9 克，脂肪只有 0.3 克，蛋白质 0.7 克，另外还有 2 克膳食纤维，饱腹感不错。升糖指数 40，属于低 GI 水果，对血糖的影响比较平缓。\n\n需要注意的是，一次吃 200～300 克（大约十几颗）也就 60～100 千卡，是很合适的加餐量；但如果做成草莓酱、草莓奶昔、糖渍草莓，加了糖或奶油之后热量就完全不是这个数了。直接吃新鲜草莓是最省热量的方式。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3442,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不高。草莓每 100 克只有 32 千卡，在水果里属于热量很低的一类，比苹果、香蕉、葡萄都低不少。  它的热量主要来自碳水化合物（7.7 克/100 克），其中糖 4.9 克，脂肪只有 0.3 克，蛋白质 0.7 克，另外还有 2 克膳食…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-17T07:59:57.225460605",
+      "createTime": "2026-12-17T07:59:54",
+      "updateTime": "2026-12-17T07:59:54",
+      "id": 3442,
+      "title": "草莓热量高吗"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,2 @@
+
+└─ ✔ PASSED  test_message_list_shape              0.02s
