@@ -1,10 +1,16 @@
 <template>
   <div class="page-shell">
+    <!--
+      页头跟随当前 tab 变化：标题/副标题/面包屑都对应各自模块，
+      避免 4 个 tab 切来切去开头看着一模一样。
+    -->
     <header class="page-head reveal">
       <div>
-        <p class="eyebrow">Admin Console · 运营视图</p>
-        <h1 class="page-title">管理后台</h1>
-        <p class="page-sub">数据截至 {{ loadedAt || '加载中…' }} · 全站用户、内容与运营概览</p>
+        <p class="eyebrow">Admin Console · 运营视图 / {{ currentTabMeta.crumb }}</p>
+        <h1 class="page-title">{{ currentTabMeta.title }}</h1>
+        <p class="page-sub">
+          数据截至 {{ loadedAt || '加载中…' }} · {{ currentTabMeta.sub }}
+        </p>
       </div>
       <div class="page-actions">
         <button class="btn btn-outline" @click="toast('报表已生成（演示环境不产生文件）')">
@@ -15,6 +21,17 @@
         </button>
       </div>
     </header>
+
+    <!--
+      总览数据块（KPI / 趋势 / 最近动态 / 热门榜）
+      ------------------------------------------------------------
+      【2026-11-10】原先这些内容和 4 个管理 tab 排在同一页，
+      切到「用户管理」「食谱管理」时，上面仍压着一整屏全站总览，
+      既挤占视线也让人分不清自己在哪个模块。
+      现在收进「总览」tab，只有 tab === 'overview' 时显示。
+      用 v-show 而不是 v-if：数据已经加载好，切回来不用重新请求。
+    -->
+    <div v-show="tab === 'overview'">
 
     <!-- ================= 概览 KPI ================= -->
     <section class="admin-top reveal d1">
@@ -175,25 +192,20 @@
       </article>
     </section>
 
-    <!-- ================= 内容 / 用户管理 ================= -->
-    <section class="card mt-24 reveal d6">
-      <div class="card-hd admin-tabs-hd">
-        <div class="seg">
-          <button type="button" :class="{ on: tab === 'users' }" @click="pickTab('users')">
-            <SvgIcon name="users" />用户管理
-          </button>
-          <button type="button" :class="{ on: tab === 'recipe' }" @click="pickTab('recipe')">
-            <SvgIcon name="book-open" />食谱管理
-          </button>
-          <button type="button" :class="{ on: tab === 'article' }" @click="pickTab('article')">
-            <SvgIcon name="news" />文章管理
-          </button>
-          <button type="button" :class="{ on: tab === 'ingredient' }" @click="pickTab('ingredient')">
-            <SvgIcon name="apple" />食材管理
-          </button>
-        </div>
-        <span class="size small muted">演示数据</span>
-      </div>
+    </div><!-- /总览数据块 -->
+
+    <!--
+      内容 / 用户管理面板
+      ------------------------------------------------------------
+      【2026-11-10】删除了这里的标签栏。
+      左侧 AdminShell 导航已有「运营总览 / 用户管理 / 食谱管理 /
+      文章管理 / 食材管理」五个入口，且每个都能直接跳到 /admin?tab=xxx，
+      再加一排 tab 就是第二套重复导航，纯属冗余。
+
+      现在 tab 状态只由 URL 的 ?tab= 决定（pickTab / watch route.query.tab），
+      切换入口统一走左侧导航。
+    -->
+    <section v-show="tab !== 'overview'" class="card mt-24 reveal d6">
 
       <!-- ---------- 用户 ---------- -->
       <div v-show="tab === 'users'" class="admin-panel">
@@ -223,7 +235,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr v-if="!users.length">
+              <tr v-if="!userView.rows.length">
                 <td colspan="6">
                   <div class="empty">
                     <div class="empty-ico"><SvgIcon name="users" /></div>
@@ -232,7 +244,7 @@
                   </div>
                 </td>
               </tr>
-              <tr v-for="u in users" :key="u.id" :class="{ disabled: !u.status }">
+              <tr v-for="u in userView.rows" :key="u.id" :class="{ disabled: !u.status }">
                 <td>
                   <div class="user-cell">
                     <span class="avatar sm">{{ u.name[0] }}</span>
@@ -262,11 +274,25 @@
           </table>
         </div>
         <div class="card-ft row-between">
-          <span class="small muted">共 {{ users.length }} 位用户</span>
+          <span class="small muted">
+            共 {{ userView.total }} 位用户 · 每页 {{ USER_PAGE_SIZE }} 条
+          </span>
           <div class="row">
-            <button class="btn btn-outline btn-sm" @click="toast('已经是第一页')">上一页</button>
-            <span class="small muted">第 1 / 1 页</span>
-            <button class="btn btn-outline btn-sm" @click="toast('已经是最后一页')">下一页</button>
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="userView.page <= 1"
+              @click="goUserPage(-1)"
+            >
+              上一页
+            </button>
+            <span class="small muted">第 {{ userView.page }} / {{ userView.pages }} 页</span>
+            <button
+              class="btn btn-outline btn-sm"
+              :disabled="userView.page >= userView.pages"
+              @click="goUserPage(1)"
+            >
+              下一页
+            </button>
           </div>
         </div>
       </div>
@@ -987,12 +1013,49 @@ const userKeyword = ref('')
 const goalFilter = ref('')
 let userTimer = null
 
+/* ---------------- 用户列表分页 ----------------
+   【2026-11-10】原来用户表是 v-for 全量渲染，底部三个控件是假的：
+     上一页 → toast('已经是第一页')
+     第 1 / 1 页  ← 写死的
+     下一页 → toast('已经是最后一页')
+   点下去只弹提示，188 个用户一口气全铺在页面上。
+   这里照内容管理（食谱/文章/食材）那套做法补上真实分页。
+   ---------------------------------------------------- */
+const USER_PAGE_SIZE = 10
+const userPage = ref(1)
+
+/** 分页切片；page 越界时（例如筛选后总数变少）自动收敛到有效范围 */
+const userView = computed(() => {
+  const total = users.value.length
+  const pages = Math.max(1, Math.ceil(total / USER_PAGE_SIZE))
+  const page = Math.min(Math.max(1, userPage.value), pages)
+  return {
+    rows: users.value.slice((page - 1) * USER_PAGE_SIZE, page * USER_PAGE_SIZE),
+    page,
+    pages,
+    total
+  }
+})
+
+function goUserPage(step) {
+  const next = userView.value.page + step
+  if (next < 1 || next > userView.value.pages) return
+  userPage.value = next
+}
+
 async function loadUsers() {
   const res = await adminApi.users({ keyword: userKeyword.value.trim() })
   if (res.code !== 200) return
   // 目标筛选在原版里也是前端过一遍，不动接口
   users.value = res.data.list.filter((u) => !goalFilter.value || u.goal === goalFilter.value)
+  // 搜索/筛选后回到第一页，否则可能停在已不存在的页码
+  userPage.value = 1
 }
+
+/** 切换目标筛选同样回到第一页 */
+watch(goalFilter, () => {
+  userPage.value = 1
+})
 
 function onUserSearch() {
   clearTimeout(userTimer)
@@ -1017,7 +1080,46 @@ const PAGE_SIZE = 8
 const TYPE_LABEL = { recipe: '食谱', article: '文章', ingredient: '食材' }
 const FIT_OPTIONS = ['减脂', '增肌', '控糖', '维持']
 
-const tab = ref('users')
+const tab = ref('overview')
+
+/**
+ * 各 tab 的标题与说明。
+ *
+ * 【2026-11-10】新增「总览」作为第一个 tab：
+ * 全站 KPI、趋势、最近动态、热门榜原来和 4 个管理 tab 混在一页，
+ * 切到管理模块时上方仍压着一整屏概览，分不清当前在哪。
+ * 现在总览独占一个 tab，其余 4 个只管各自的列表。
+ */
+const TAB_META = {
+  overview: {
+    title: '运营总览',
+    sub: '全站用户、内容与运营数据一览',
+    crumb: '总览'
+  },
+  users: {
+    title: '用户管理',
+    sub: '查看账号信息、饮食目标与活跃情况，可禁用异常账号',
+    crumb: '用户管理'
+  },
+  recipe: {
+    title: '食谱管理',
+    sub: '维护食谱库内容，控制上架状态与推荐曝光',
+    crumb: '食谱管理'
+  },
+  article: {
+    title: '文章管理',
+    sub: '审核与维护健康知识内容，管理文章上下架',
+    crumb: '文章管理'
+  },
+  ingredient: {
+    title: '食材管理',
+    sub: '维护食材营养数据，营养成分直接参与推荐计算',
+    crumb: '食材管理'
+  }
+}
+
+/** 当前 tab 的元信息；tab 值异常时兜底到总览，避免页头空白 */
+const currentTabMeta = computed(() => TAB_META[tab.value] || TAB_META.overview)
 
 const content = reactive({
   recipe: { list: [], page: 1, loaded: false, keyword: '', cat: '', status: '' },
@@ -1066,15 +1168,28 @@ function onContentSearch(type) {
 
 function pickTab(key) {
   tab.value = key
-  // 内容面板按需加载，和原版一致
-  if (key !== 'users' && !content[key].loaded) loadContent(key)
+
+  /*
+   * 内容面板按需加载。
+   * 注意：只有 recipe / article / ingredient 三个在 content 里有状态，
+   * 「总览」和「用户管理」都不走这个分支 —— 原来的写法是
+   * `if (key !== 'users' && ...)`，新增 overview 后会去读 content.overview.loaded
+   * 而 content 里没有这个键，直接抛 TypeError。
+   * 这里改成用 hasOwnProperty 判断，更稳。
+   */
+  if (Object.prototype.hasOwnProperty.call(content, key) && !content[key].loaded) {
+    loadContent(key)
+  }
 }
 
 /** 后台侧边栏用 /admin?tab=xxx 切页，这里把 query 映射到内部 tab */
 watch(
   () => route.query.tab,
   (key) => {
-    if (key && Object.prototype.hasOwnProperty.call(content, key)) pickTab(key)
+    // 只认已知的 tab 名，避免 URL 上乱传参数导致页头空白
+    if (key && Object.prototype.hasOwnProperty.call(TAB_META, key)) {
+      pickTab(key)
+    }
   },
   { immediate: true }
 )
@@ -1382,12 +1497,6 @@ onMounted(async () => {
 }
 .status-dot.off i {
   background: var(--text-3);
-}
-.admin-tabs-hd {
-  overflow-x: auto;
-}
-.admin-tabs-hd .seg {
-  flex: none;
 }
 .admin-toolbar {
   display: flex;

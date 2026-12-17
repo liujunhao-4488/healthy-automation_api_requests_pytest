@@ -56,7 +56,8 @@
 
 | 路径 | 内容 | 什么时候用 |
 |---|---|---|
-| `docs/Java读代码-知识点手册.md` | ⭐ **主学习材料**，已有 00/01/02 三条 | 每次学新点都追加到这里 |
+| `docs/后端能力-测开备战补充计划.md` | ⭐ **本轮新主文件**：优势/缺口矩阵（G1–G9，逐条对代码验证）、28 天排期（D1 = 11-09）、后台项 1️⃣–4️⃣、投递节点、面试追问骨架 | 排进度、决定「读/做/跳过」时看 |
+| `docs/Java读代码-知识点手册.md` | ⭐ **主学习材料**，已有 00/00B/01/02/03/**04/05/06** 六条 | 每次学新点都追加到这里 |
 | `docs/Java-读懂项目代码-路线图.md` | 语法最小子集、五层职责、三条链路、17 天日程、跳过清单 | 排进度时看 |
 | `docs/测开实习-四周备战计划.md` | 四周排期、八股清单、投递节奏 | 周计划 |
 | `docs/简历-修改建议与新版文案.md` | 简历逐处批注 + 可粘贴文案 | 改简历 |
@@ -69,32 +70,42 @@
 
 **路线**：30–40h，跳过 JavaWeb 和苍穹外卖，用自己的后端当教材。
 
-**手册已完成三条：**
+**手册已完成六条：**
 
 | # | 知识点 | 状态 |
 |---|---|---|
 | 00 | 三层架构（Controller/Service/Mapper 职责 + 调用方向 + Entity vs DTO + 改需求动哪几个文件） | ✅ 已讲 |
+| 00B | 教材切换 `student-core-system` 全景（构造器注入、无 DB、更清晰的 BusinessException） | ✅ 已讲 |
 | 01 | `@Autowired` 谁赋的值（IoC 容器、Bean、DI、接口找实现） | ✅ 已讲，自测题答案 B |
 | 02 | Mapper 为什么几乎空的（`BaseMapper` 泛型、`QueryWrapper`、`@Select` 何时用） | ✅ 已讲 |
+| 03 | URL 怎么对到方法（类前缀 + 方法路径、`@RestController` vs `@Controller`） | ✅ 已讲 2026-11-09 |
+| 04 | JSON → DTO → `@Valid` 校验 → 全局兜底 → `{code,message,data}`；healthy 的 `catch(Exception)` 反例 | ✅ 已讲 2026-11-09 |
+| 05 | JWT 鉴权链：Filter 只贴身份、401 在 EntryPoint、403 在 AccessDeniedHandler、`Principal` 来源 | ✅ 已讲 2026-11-09 |
+| 06 | `@Transactional` 加在 Impl、回滚只认 RuntimeException、测开的三条测法、`Principal` NPE → 500 陷阱 | ✅ 已讲 2026-11-09 |
 
 **已确认的关键事实：**
 - 19 个 Mapper 里 **11 个完全空**（7–9 行），只有 4 个 ≥27 行值得读
 - `UserServiceImpl.java` 199 行，查用户靠 `userMapper.selectOne(new QueryWrapper<User>().eq("email", x))`
-- `@Transactional` 只在 4 个 ServiceImpl 里，`DietRecordServiceImpl` 有 5 处（读事务的最佳样本）
+- `@Transactional` 在 4 个 ServiceImpl 共 16 处（`DietRecordServiceImpl` 5 处、`HealthArticleServiceImpl` 4 处、`RecipeServiceImpl` 3 处、`AssistantChatServiceImpl` 3 处 + 1 处注释说明**故意不加**）
+- health 的 `GlobalExceptionHandler` 只有 **1 个** handler（只接 `MethodArgumentNotValidException`）；其余 400 是 `AuthController` 手写 `catch`，401/403 是 `SecurityConfig` 手写 JSON 字符串
+- `pom.xml` 直连 `com.alibaba:fastjson 2.0.32`，但代码里没用到（可移除 / 升级的安全项）
+- 接口自动化实覆盖 **15 / 78**，ADM（权限）与文件域基本空白
 
 **下一步（新对话从这里接）**：
-> 打开 `service/impl/UserServiceImpl.java` 第 **75–90 行**（`login` 方法），回答问题：**密码是怎么比对的？**（这题带出加密、异常处理、以及为什么要区分"用户不存在"和"密码错误"）
+> 按 `docs/后端能力-测开备战补充计划.md` 的 D1 走：**先读手册 04，再对 `ScoreController` / `GlobalExceptionHandler` 逐行确认**。
+> 起点诊断第 2 题（「JSON 怎么变成 UserRegisterDTO」）已在手册 04 里作答，**不必再问**。
 
 ---
 
 ## 五、还没回答的问题（新对话可以继续问）
 
-1. **实习期间每天能投入几小时？**（1.5h / 3h / 5h）—— 直接决定 Java 计划压到 4 周还是拉成 8 周
-2. **苍穹外卖的资源有没有？**（视频 + 代码）
+1. **实习期间每天能投入几小时？**（1.5h / 3h / 5h）—— 2026-11-09 的补充计划按 **1.5–2h / 天**排的 28 天；如果确认 ≥3h，把 D5–D11 的后台项提前、D13 至少别延后
+2. **苍穹外卖的资源有没有？**（视频 + 代码）—— 2026-11-09 已给建议：**跳过**，并在 D4 写 3 行理由存档；除非届时抓到的 JD 明确要求手写后端
 3. 简历三处待核对：
    - 日期写 `2025.12–2026.05`，但现在是 2026.11
    - 项目条数：简历写"越狱/意图/安全 81 条"，docs 里是 27+10+21+23+13
    - 教育经历 `2022.09–2027.06` 是 5 年制吗
+4. **新（2026-11-09）**：`student-core-system` 里 `ScoreUpdateRequestDTO`、`Student`、`Course` 是包级私有类，`ApiResponse.ok()` 跨包引用——**先跑一次 `mvn compile` 确认能不能编译过**；报 `is not public` 就改 `public class`
 
 ---
 

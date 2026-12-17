@@ -8,9 +8,11 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import javax.validation.Valid;
@@ -66,6 +68,22 @@ public class AuthController {
             response.put("message", e.getMessage());
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
         }
+    }
+
+    /**
+     * 注册前置检查：这个邮箱是否已经被注册过。
+     * <p>
+     * 走 GET + 查询参数，因为它是「读」操作且没有敏感信息（邮箱会出现在日志/浏览器历史里，
+     * 但这里本来就是给用户填邮箱时实时提示用的，可接受）。
+     * 真实路径 = 类上的 /auth + 方法上的 /check-email → /auth/check-email
+     */
+    @GetMapping("/check-email")
+    public ResponseEntity<?> checkEmail(@RequestParam String email) {
+        Map<String, Object> response = new HashMap<>();
+        response.put("code", 200);
+        response.put("message", "查询成功");
+        response.put("data", userService.emailExists(email));
+        return ResponseEntity.ok(response);
     }
 
     private Map<String, Object> buildUserPayload(User user, String token) {

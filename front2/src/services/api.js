@@ -82,15 +82,33 @@ const fail = (code, message) => ({ code, message, data: null })
 /* ---------------- 账号与认证 FR-AUTH ---------------- */
 
 /**
- * 后端登录返回的 avatar 是 base64 头像（实测几十 KB 起），
- * 而整个会话要写进 localStorage（配额 5MB），塞进去迟早撑爆。
- * 第二版的头像位用的都是姓名首字，所以超长的直接丢掉；
- * 将来后端改成返回短 URL 时会自动保留。
+ * 登录/注册返回的 avatar 是 base64 data URI，整个会话要写进
+ * localStorage（配额约 5MB），太大的头像会挤爆配额、导致登录态丢失。
+ *
+ * 【2026-11-09 修复】
+ * 原先阈值是 8192 字符（8KB），理由是「头像位用姓名首字，丢掉无所谓」。
+ * 后来支持了真实头像上传（AccountView 里用 canvas 压到 256×256，
+ * 约 20~30KB），这个阈值就开始误伤：
+ *   个人中心读 GET /user/profile（不经过本函数）→ 能显示头像
+ *   顶栏读 store.session.avatar（经过本函数）→ 被删掉，只能显示首字
+ * 表现出来就是「个人中心有图，右上角还是首字」。
+ *
+ * 现在放宽到 256KB：足以容纳压缩后的头像，
+ * 又能拦住异常大的图（比如有人绕过前端直接传了原图 base64）。
+ * 超阈值时置空而不是删字段，并打警告，便于发现数据异常。
  */
+const AVATAR_MAX_CHARS = 262144 // 约 256KB
+
 function trimAvatar(data) {
-  if (!data || typeof data.avatar !== 'string' || data.avatar.length <= 8192) return data
+  if (!data || typeof data.avatar !== 'string') return data
+  if (data.avatar.length <= AVATAR_MAX_CHARS) return data
+
+  console.warn(
+    '[auth] 头像数据过大（' + data.avatar.length + ' 字符），已忽略。' +
+      '正常上传流程会把头像压到 256×256，出现这种情况说明数据异常。'
+  )
   const copy = Object.assign({}, data)
-  delete copy.avatar
+  copy.avatar = ''
   return copy
 }
 

@@ -30,6 +30,10 @@
 | 00B | 教材切换：student-core-system 全景 | 14 文件 / 916 行，三层齐全但机制少一半，可全读完 |
 | 01 | `@Autowired` 的变量谁赋的值 | 容器启动时创建好对象，按类型塞进变量 |
 | 02 | Mapper 为什么几乎是空的 | `extends BaseMapper<X>` 自带十几个 CRUD，通用的不用写 |
+| 03 | URL 怎么对到方法的 | 类前缀 + 方法路径拼起来，注解只负责声明这两段 |
+| 04 | JSON 变 DTO、校验失败、统一响应体 | 反序列化 → `@Valid` 只读不抛 → Advice 接住异常 → 拼 `{code,message,data}` |
+| 05 | 请求进来先过谁：JWT 鉴权链 | 过滤器链 → Filter 只「贴身份」 → Security 判权限 → Controller 拿 `Principal` |
+| 06 | 401 / 403 陷阱 + `@Transactional` 的测法 | 认证在 Filter 前发生、权限在 Filter 后判；事务只认 RuntimeException 才回滚 |
 
 ---
 
@@ -353,7 +357,341 @@ public User findByEmail(String email) {
 
 ---
 
+## 03 · URL 是怎么对到某个方法上的
+
+**原话疑问**（2026-11-09）
+
+> 接口路径和一个方法，Spring 靠什么把它们对起来？
+
+**人话解答**
+
+一次请求身上只有一条信息：`GET /api/students/2021001/scores`。**方法名 Spring 根本不看**（方法叫 `listScores` 还是 `abc` 都无所谓），它只比对注解里写的路径。
+
+四个注解，从外到内分四层，各管一段：
+
+| 注解 | 打在哪 | 管什么 | 本例 |
+|---|---|---|---|
+| `@RestController` | 类 | 这个类对外接请求；返回对象自动转 JSON | — |
+| `@RequestMapping` | 类 | **类级**路径前缀，全类共用 | `/api` |
+| `@GetMapping` | 方法 | **方法级**路径，同时限死请求方法 = GET | `/students/{studentNo}/scores` |
+| `@PathVariable` | 参数 | 把 `{}` 那段的实际值挖出来，塞进同名参数 | `2021001` → `studentNo` |
+
+⭐ 核心规则只有一条：**真实路径 = 类前缀 + 方法路径**，是加法。
+
+```
+GET /api/students/2021001/scores
+      └┬─┘ └──────────┬─────────────┘
+    类前缀          方法路径
+       └─────── 拼起来唯一匹配 ───────┘
+                    ↓
+    StudentController.listScores(studentNo = "2021001")
+```
+
+`/students/{studentNo}/scores` 里的 `{}` 是**占位符**，代表"这一段是变化的"。`@PathVariable String studentNo` 靠**名字相同**把它取出来——所以括号里的名字和参数名必须一字不差，改了名字就对不上（Spring 启动时直接报错说缺参数）。
+
+**延伸：为什么是 `@RestController` 而不是 `@Controller`**
+
+| | `@Controller` | `@RestController` |
+|---|---|---|
+| 方法返回值默认当什么 | 一个**页面名**，去找模板文件（Thymeleaf / JSP） | 一个**对象**，直接转 JSON |
+| 想返回 JSON 要额外写 | 每个方法加 `@ResponseBody` | 不用 |
+
+`@RestController` = `@Controller` + `@ResponseBody`（一次管全类）。本项目一个模板文件都没有，所以全用它。
+**实用价值**：看到 `@RestController` 就知道这个接口吐 JSON，不是吐页面。
+
+**它出现在哪**
+
+- `controller/StudentController.java:21-53` —— 3 个 GET，最干净的一份
+- `controller/ScoreController.java:26-62` —— 同一套规则，注解换成 `@PostMapping` / `@PutMapping` / `@DeleteMapping`
+
+**读代码的实用技巧**
+
+想知道一个接口的真实路径，**必须回到类上找 `@RequestMapping`**。它离方法可能三十行，读方法时视线只落在方法那一行，极易漏看 → 于是把 `/api` 又写一遍，拼成 `/api/api/...`，接口 404。
+
+同理，`@GetMapping` / `@PostMapping` / `@PutMapping` / `@DeleteMapping` 四个只是"顺带限定了请求方法"，路径规则完全一样。
+
+**自测题**
+
+给 `StudentController` 加一个新接口 `GET /api/courses/{courseId}`，查单门课程。哪个写法对？
+
+- A. 方法上 `@GetMapping("/courses/{courseId}")`，参数上 `@PathVariable String courseId`
+- B. 方法上 `@GetMapping("/api/courses/{courseId}")`，参数上 `@PathVariable String courseId`
+
+**答案：A**
+
+| 选项 | 方法路径 | 类前缀 | 拼出来 |
+|---|---|---|---|
+| A | `/courses/{courseId}` | `/api` | `/api/courses/2021001` ✅ |
+| B | `/api/courses/{courseId}` | `/api` | `/api/api/courses/2021001` ❌ 404 |
+
+B 的错误不在语法，在**没注意到类上已经写过前缀了**。
+
+---
+
+## 04 · JSON 怎么变成对象、校验失败谁抛、统一响应体谁拼
+
+**原话疑问**（2026-11-09，起点诊断三题里的第 2 题）
+
+> 前端发来一串 JSON，`@RequestBody` 之后怎么就变成一个 `ScoreCreateRequestDTO` 了？校验不过返回 400 是谁做的？返回的 `{code,message,data}` 又是谁套上去的？
+
+**人话解答**
+
+这一条其实是**四个动作串起来**的，缺哪一环都会出「测的时候看着对、其实没覆盖」的 bug。
+
+先看教材里最干净的一个写接口（`ScoreController.java:40-44`）：
+
+```java
+@PostMapping("/scores")
+public ResponseEntity<ApiResponse<Score>> create(@Valid @RequestBody ScoreCreateRequestDTO request) {
+    Score created = scoreService.create(request);                       // ① 业务
+    return ResponseEntity.status(HttpStatus.CREATED).body(ApiResponse.ok(created));  // ② 包装
+}
+```
+
+拆成四个动作：
+
+| # | 动作 | 谁做的 | 发生在哪 |
+|---|---|---|---|
+| 1 | `"{"score":95}"` 这串文本 → `ScoreCreateRequestDTO` 对象 | Spring MVC 的**消息转换器**（`MappingJackson2HttpMessageConverter`） | 进入方法**之前** |
+| 2 | 字段检查（非空、0–100、长度） | Bean Validation，被 `@Valid` **触发** | 进入方法**之前** |
+| 3 | 校验失败 → 抛 `MethodArgumentNotValidException` → 被 `@RestControllerAdvice` 接住 → 转成 400 | `GlobalExceptionHandler.java:37-45` | 第 3 步：方法**根本没执行** |
+| 4 | 成功 → 方法返回的对象 → 转成 JSON → 外面套 `{code,message,data}` | `ApiResponse` + `ResponseEntity` | 方法**返回之后** |
+
+⭐ 关键一：**`@Valid` 自己不检查，它只是开关。** 真正的检查器是 Hibernate Validator，它才去看字段上的 `@NotBlank` / `@Min`。所以：
+- 忘写 `@Valid` → 校验整段**静默不生效**，脏数据直接进 Service；
+- 写了 `@Valid` 但 DTO 字段没注解 → 也是静默通过。
+
+💡 测开的视角：**这两件事都能写出「测了但没测住」的假通过用例**——你用「故意传错值，期望 400」的用例去测，如果后端没写校验注解，用例会红，好；但如果你的用例断言只是「状态码不是 200」，那 500 也会被你判成通过。所以断言要写**具体状态码 + 错误码**，这两点恰好是 `assert_ok` / `assert_error` 干的事。
+
+⭐ 关键二：**谁把异常变观了 400，是 `@RestControllerAdvice`。** `GlobalExceptionHandler.java` 上的这个注解有两个意思：
+
+| 写法 | 意思 |
+|---|---|
+| `@RestControllerAdvice` | 拦**所有** Controller 抛出的异常（不写 `basePackages` 就是全包） |
+| `@ExceptionHandler(XxxException.class)` | 只接这个类型；**在继承关系里，Spring 挑离异常类型最近的那一个** |
+
+所以教材项目里 `BusinessException` 和 `Exception` 同时存在时，一定是 `BusinessException` 先被接住，不会掉进兜底变 500（`GlobalExceptionHandler.java:115-123` 的类注释就是在说这件事）。
+
+**⭐ 关键的第三点：正常情况下 Controller 里 `try/catch` 是「反模式」**
+
+教材这么做：
+
+```java
+// ScoreController —— 不 catch，交给 Advice
+public ResponseEntity<ApiResponse<Score>> create(...) { return ...; }
+
+// Service —— 规则不满足就 throw
+if (studentRepository.findByStudentNo(studentNo) == null) {
+    throw new BusinessException(ErrorCode.STUDENT_NOT_FOUND, HttpStatus.NOT_FOUND, "学生不存在");
+}
+```
+
+healthy 的两个接口是这么写的：
+
+```java
+// backend/.../controller/AuthController.java:51-69
+@PostMapping("/login")
+public ResponseEntity<?> login(@Valid @RequestBody UserLoginDTO loginDTO) {
+    try {
+        ...
+        return ResponseEntity.ok(response);
+    } catch (Exception e) {                 // ← 把什么都接住了
+        Map<String, Object> response = new HashMap<>();
+        response.put("code", 400);
+        response.put("message", e.getMessage());
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(response);
+    }
+}
+```
+
+同一套方法，两种代价：
+
+| | 教材（throw + Advice） | healthy（Controller 里 catch） |
+|---|---|---|
+| 状态码 | 404 / 409 / 415 / 500 各回各的 | **一律 400** |
+| 返回体 | 统一 `{code,message,data}` | `data` 键都没有（`null`） |
+| 测的时候看什么 | 状态码有区分度，**用例能精确定位是哪类错** | 400 承载了所有错误，**用例区分不出是参数错、重复提交、还是挂了** |
+| 排查 | 日志里能看到异常类型 | `e.getMessage()` 可能直接把 SQL 异常拼给用户 |
+
+**这就是测开该报的 bug**：面试验证一条「重复录入返回 400 而不是 409」，如果开发说「400 也是错啊」，你就能回：**400 和 404 在自动化里是两种断言分支，状态码被压平 = 测试判断力被压平**。
+
+**它出现在哪**
+
+- `student-core-system/.../controller/ScoreController.java:40-62` —— 正例：throw + `ResponseEntity` 状态码 201 / 200 / 204
+- `student-core-system/.../exception/GlobalExceptionHandler.java` —— 8 个 handler 的分工表
+- `healthy/backend/.../controller/AuthController.java:28-69` —— 反例
+- `healthy/backend/.../config/GlobalExceptionHandler.java` —— 只有 1 个 handler，**其余异常全部落到 Spring 默认错误页**（`timestamp/status/error/path` 的格式），这跟 `code/message/data` 不一致，前端 `http.js` 兜底会直接展示英文 `Internal Server Error`
+
+**延伸：`ApiResponse<T>` 里的 `<T>` 是什么**
+
+`ApiResponse<T>` = 「统一响应体，data 那个位置放的是什么类型由我来定」。`ApiResponse<Score>` 的 data 是一个 `Score`，`ApiResponse<List<Student>>` 的 data 是一个列表。和手册 02 的 `BaseMapper<User>` 是同一个东西——**泛型让「同一套壳、不同肉」不用写 N 份**。
+
+**自测题**
+
+`ScoreController.update` 的参数先写了 `@Valid @RequestBody ScoreUpdateRequestDTO`，但 DTO 的 `score` 字段忘了加 `@Min/@Max`。客户端传 `{"score": 999}`，会发生什么？
+
+- A. 返回 400，因为 `@Valid` 会拒绝所有超范围的值
+- B. 校验通过，一路走到 Service，**如果不另外校验就会写进库里**
+- C. 编译报错，`@Valid` 要求 DTO 至少有一个注解
+
+**答案见文末「答案区」**
+
+---
+
+## 05 · 请求进来先过谁：JWT 鉴权链
+
+**原话疑问**（2026-11-09，起点诊断三题里的第 1 题）
+
+> 我没带 token 打一个接口，为什么会返回 401？这个 401 是谁写的？带了 token 之后 Controller 怎么知道「我是谁」？
+
+**人话解答**
+
+一条请求进入 Spring Boot 的顺序，按「先到后到」是：
+
+```
+HTTP 请求
+  ↓ Tomcat
+  ↓ 一级 Filter 链（Tomcat 自带 + Spring 注册的）
+  ↓ JwtAuthorizationFilter.doFilterInternal()   ← 你的过滤器
+  │    ① 取 Authorization: Bearer xxx
+  │    ② 验签+过期
+  │    ③ 查 user → 把身份塞进 SecurityContext
+  ↓ 二级 Filter 链（Spring Security 的 UsernamePasswordAuthenticationFilter 等）
+  │    ④ FilterSecurityInterceptor 看规则：这个路径要不要登录 / 要不要 ADMIN
+  │        不通过 → 401（没身份）或 403（有身份但角色不够）
+  ↓ DispatcherServlet
+  ↓ @RestController 方法
+  ↓   Principal principal  ← 第 ③ 步塞进去的那个身份
+```
+
+看 `JwtAuthorizationFilter.java:32-49`，整个方法只有三件事：**取 token → 验 → 写身份**。注意它**从不自己返回 401**，因为：
+
+> **「token 无效」在这里只意味着「不写身份」，不意味着「拒绝」。拒绝对不对、要不要临时放行那几个白名单路径，是后面的规则决定的。**
+
+这就是为什么一个接口能同时被 `permitAll()` 和需要登录两种状态访问——**过滤器只管「你能不能带身份」，规则才管「要不要身份」**。
+
+**三个安全组件各管什么（healthy 用，教材没有）**
+
+| 组件 | 位置 | 一句话 |
+|---|---|---|
+| `JwtAuthorizationFilter extends OncePerRequestFilter` | `security/` | 带 token 就验、验过就把 `userId` 塞进 `SecurityContext`，**不拦截** |
+| `SecurityFilterChain`（`security/SecurityConfig.java:97-136`） | `config/` | 给每条路径「要不要身份、要什么角色」定规则 |
+| `authenticationEntryPoint` / `accessDeniedHandler` | 同上 105 / 86 行 | 规则判不过时，**401 / 403 的 JSON 是谁写的** |
+
+`SecurityConfig.java:115-133` 的规则表（面试可能要你复述）：
+
+| 路径 | 要求 |
+|---|---|
+| `OPTIONS /**` | `permitAll` —— CORS 预检不带 token |
+| `/auth/**` `/api/auth/**` | `permitAll` |
+| `/admin/**` `/user/admin/**` `/article/admin/**` … | `hasRole("ADMIN")` |
+| 其他 | `authenticated()`（有身份就行） |
+| 会话策略 | `STATELESS` —— 服务端不存 session，全靠 token |
+
+⚠️ **路径前缀有两套**（`/admin/**` 和 `/api/admin/**`），原因是 `@RequestMapping` 写的是 `/admin` 而不是 `/api/admin`，而 server 的 `context-path` 是 `/api`。真实路径 = context-path + 类前缀 + 方法路径，和手册 03 是同一套加法，只是多了一层前缀。事件：加一个 admin 接口忘了同时写两套，接口就会变成「登录了但没拦」。——**这是测开该写的用例（未登录打 admin 接口，期望 401 而不是 200）。**
+
+**Controller 怎么拿到「我是谁」**
+
+```java
+// healthy/.../controller/HealthInfoController.java:60-61
+@GetMapping("/info")
+public ResponseEntity<?> getHealthInfo(Principal principal) {
+    // principal.getName() 就是 Filter 里塞进 SecurityContext 的 userId
+}
+```
+
+`Principal` 是 Spring Security 注入的一个「当前登录人」代理。⚠️ 两个必踩的点：
+
+1. **有安全配置时，未登录根本到不了 Controller。** `SecurityConfig` 的 `authenticationEntryPoint` 在第 ④ 步就把请求拦下返回 401，Controller 里看到的 `Principal` **永远不是 null**——这是「能跑」的前提。
+2. **一旦有人把某条路径改成 `permitAll()`，这段前提就消失了。** 这时未登录请求会真的进入 Controller，`principal.getName()` → **NPE → 500**：错误码从「没登录」变成「服务器挂了」。测开的用例表里 **401 和 500 是两个断言分支**，只有分开断言，才能从「500」反推出「某人把权限放开了」。
+3. 顺带纠一个常见误解：**401 和 403 几乎不会落在同一个 Handler 里**。规则判「没身份」→ `authenticationEntryPoint`（401）；判「有身份但角色不够」→ `accessDeniedHandler`（403）。两者各自手写 JSON，格式容易不一致。
+
+**它出现在哪**
+
+- `healthy/backend/src/main/java/com/health/security/JwtAuthorizationFilter.java`（59 行）
+- `healthy/backend/src/main/java/com/health/config/SecurityConfig.java:97-136`
+- `healthy/backend/src/main/java/com/health/controller/HealthInfoController.java:37-126`（5 个方法全带 `Principal`）
+
+**自测题**
+
+`JwtAuthorizationFilter` 里只在 token 合法时**写身份**，从不返回 401。那么「未登录访问受保护接口返回 401」是谁做的？
+
+- A. `JwtAuthorizationFilter` 发现 token 无效就返回 401
+- B. 过滤器链后面的规则判断发现 `SecurityContext` 里没有身份，走 `authenticationEntryPoint` 返回 401
+- C. Controller 里自己写 `if (principal == null) return 401`
+
+**答案见文末「答案区」**
+
+---
+
+## 06 · 401/403 陷阱 + `@Transactional` 的测法
+
+**原话疑问**（2026-11-09）
+
+> `@Transactional` 加在哪儿才对？测开怎么测它？为什么「加了事务就安全了」不成立？
+
+### 一、`@Transactional` 放在哪
+
+healthy 的代码只加在 **ServiceImpl 的方法上**（`DietRecordServiceImpl.java` 5 处），类上没有。这条规矩来自 Spring 事务的底层实现：
+
+> Spring 给这个方法**套了一层代理**，进入前 `BEGIN`，正常返回 `COMMIT`，抛异常 `ROLLBACK`。
+> 而被代理的是**从 Controller 调进来的那个调用**——Controller 只持有 `DietRecordService` 接口，容器注入的其实是这个接口的代理对象。所以事务必须加在 **Controller → Impl 的边界上**。
+
+三件事跟着就定了：
+
+| 做法 | 结果 | 原因 |
+|---|---|---|
+| 加在 Controller | ❌ | 事务包住了整个 Controller 方法，粒度粗，而且 Service 里再调 Service 时边界乱 |
+| 加在 Mapper | ❌ | 一条 SQL 本身就是原子的，加了没意义 |
+| 加在 Impl 的 public 方法 | ✅ | 调用方拿到的是代理 |
+| **同一个类里 A 调 B（B 带注解）** | ❌ 事务不生效 | 自调用不走代理 |
+| 加在 `private` / `final` 方法 | ❌ | 代理接不住 |
+
+**回滚只认 RuntimeException**：`ScoreService.create` 抛的 `BusinessException extends RuntimeException` → 回滚；如果抛的是 `checked` 异常（比如 `IOException`），**默认不回滚**，得写 `@Transactional(rollbackFor = Exception.class)`。
+
+### 二、测开怎么测事务
+
+同一个方法里写了**两张表**（`DietRecordServiceImpl.create` 是主表 + 明细表），事务就是「要么都进、要么都不进」。
+
+**测法（三条，按成本从低到高）**
+
+| 测法 | 怎么做 | 能抓到什么 |
+|---|---|---|
+| 1. 代码审读 | 看写入是否跨两张表 / 跨两次 SQL；看该方法有没有 `@Transactional`；看抛的异常是不是 RuntimeException | 「该加没加」 |
+| 2. 异常注入 | 构造一个让**第二步**失败的数据（如明细里给的食材 id 不存在），打这个接口，然后**直接查库**断言主表也没多这一行 | 「加了但没生效」（自调用、异常类型不对） |
+| 3. 断言「落库对账」 | 每条写接口后不做 200 断言就完事，还要 `SELECT` 一次对账 | 「接口返回 200 但其实没写进去」 |
+
+⭐ 测开的独门视角：**事务是黑盒最看不见的东西**——接口返回 200 不等于数据一致。所以你的用例要**接口 + 库**双断言，这正是你手上「直连测试库对账」比纯接口断言硬的地方。这一条可以直接背下来。
+
+### 三、一个真实的「事务 + 401」叠加陷阱
+
+再回到 05 的延伸场景：**没登录打 admin 接口**。
+
+- 期望：401（Auth Entry Point）
+- 真实可能：如果 Controller 先用了 `Principal` → **NPE（500）**；如果 NPE 发生在带 `@Transactional` 的 Service 里，还会多一次回滚日志。
+- 因此这条用例**必须断言「具体状态码 = 401」**，而不是「状态码 >= 400」。这也是 `assert_error` 要传期望码的原因。
+
+**它出现在哪**
+
+- `healthy/backend/.../service/impl/DietRecordServiceImpl.java:46 / 64 / 95 / 116 / 128`
+- `healthy/backend/.../service/impl/AssistantChatServiceImpl.java:190-196`（注释明说「故意没有 `@Transactional`」——SSE 流式推送场景，长事务会一直占着连接，这是反例样本）
+- `healthy/backend/.../service/impl/HealthArticleServiceImpl.java:198 / 227 / 243 / 273`
+
+**自测题**
+
+`ScoreService.create` 里先 `studentRepository.save(created)` 保存成绩，接着一个「给成绩算等级」的步骤抛了 `IOException`（checked）。这次成绩会被回滚吗？
+
+- A. 会回滚，抛异常就回滚
+- B. 不会回滚，因为默认只回滚 RuntimeException，要写 `rollbackFor = Exception.class`
+- C. 不会回滚，因为教材项目没有数据库
+
+**答案见文末「答案区」**
+
+---
+
 ## 答案区
+
+> 约定：**文末第一段必须是「00B 自测题」**，新答案插在 00B 这一段**前面**（即紧贴本约定下面）。2026-11-09 有一次编辑按这个习惯插，导致 00B 的答案被顶到 04 后面，已修正。
 
 **00B 自测题 → 答案：B**
 
@@ -365,20 +703,46 @@ public User findByEmail(String email) {
 
 ⭐ 这也是为什么字段都写成 `private final`：**值只能在构造器里定一次，之后谁也改不了**，对象一造出来就是完整可用的状态。
 
+**04 自测题 → 答案：B**
+
+- **A 不对**：`@Valid` 只是开关，`score` 字段上什么注解都没写，检查器就**没有规则可执行**，999 一路放行。
+- **C 不对**：`@Valid` 对 DTO 里有没有注解**没有任何要求**，编译期也不检查。
+- **B 对**：校验链是「`@Valid` 触发 → 字段注解提供规则」。缺一截，链就断在那一刻且**不报错**。所以测开的用例必须**覆盖边界值本身**（0 / 100 / -1 / 101），不能只假设「框架会校验」。这也是为什么 `HealthInfoDTO.java:21-22` 特意注释 `@Min` 和 `@DecimalMin` 的区别：`@Min` 只支持整数，`height/weight/bloodSugar` 是 `Double`，**用错了会静默不生效**。
+- 💡 为什么 `@Valid` 自己不检查？它就像「开关」，真正执行规则检查的 Hibernate Validator 只认字段上的约束注解。**两样缺一，校验链静默断裂**——这是测开最常踩的「以为测了，其实没测住」。
+
+**05 自测题 → 答案：B**
+
+- **A 不对**：`JwtAuthorizationFilter` 只负责「验 token、写身份」，**永不直接返回 401/403**，你读它的代码（59 行）看不到任何 `response.setStatus`。
+- **C 不对**：Controller 里写 `if (principal == null)` 相当于把权限判断散落各处，而且**已经放行进了业务层**——真实项目靠入口统一拦。
+- **B 对**：401 是 `SecurityConfig.java:105-112` 的 `authenticationEntryPoint` 手写的 JSON。
+  ⚠️ 这段 JSON 是**手写字符串**，不是 `ApiResponse` 序列化出来的，所以**它和其他接口的响应体长得不一样、容易漏 `data` 字段**——这是测开能报的一条。
+  ⚠️ 同理，**403 是 `accessDeniedHandler`**（`SecurityConfig.java:84-94`）：已登录但角色不够才走这里。**401 和 403 是两段代码、两个入口**，这就是「用例要分两条」的原因。
+
+**06 自测题 → 答案：B**
+
+- **A 不对**：Spring 默认**只对 RuntimeException（及 Error）回滚**，checked 异常默认提交——这是这条设计历史遗留的坑。
+- **C 不对**：教材项目确实没有数据库，但题目问的是事务规则本身；就算有数据库，答案也是 B。
+- **B 对**：要「任何异常都回滚」就写 `@Transactional(rollbackFor = Exception.class)`。测开视角：**「有 `@Transactional` 注解」不等于「会回滚」**，后者还要看异常类型 —— 这就是为什么测法 2（异常注入）比读代码客观。
+
 ---
 
 ## 待补清单
 
-> 教材已换成 `student-core-system`，清单按新项目重排。标「healthy」的两条留到回读原项目时再说。
+> 教材已换成 `student-core-system`，清单按新项目重排。标「healthy」的条目留到回读原项目时再说。
+>
+> **状态口径**：✅ 已讲 = 本手册里有正文；待讲 = 有正文前只记在清单里，**别主动展开**；下次讲新点从 **07** 起。
 
 | # | 知识点 | 触发场景 | 状态 |
 |---|---|---|---|
-| 03 | `@RestController` / `@GetMapping` / `@PathVariable` 谁把 URL 对到方法的 | 读 `StudentController` 时 | 待讲 |
-| 04 | `@RequestBody` + `@Valid` 怎么把 JSON 变成 DTO，校验失败谁抛 | 读 `ScoreController.create` 时 | 待讲 |
-| 05 | `BusinessException` 怎么被 `@RestControllerAdvice` 接住 | 读 `GlobalExceptionHandler` 时 | 待讲 |
-| 06 | `ApiResponse<T>` 泛型 + `ResponseEntity` 状态码（201/204） | 读 `ScoreController` 时 | 待讲 |
-| 07 | `update()` 只 `setScore` 没 `save`，为什么数据真的改了 | 读 `ScoreService.update` 时 | 待讲 |
-| 08 | 内存 `List` 做存储的坑（多线程 / 重启丢数据 / 测开的视角） | 读完主线后 | 待讲 |
-| 09 | `@Transactional` 加在哪层、为什么 | healthy 项目 | 暂缓 |
-| 10 | `@Select` 写在接口上怎么执行 | healthy 项目 | 暂缓 |
+| 03 | `@RestController` / `@GetMapping` / `@PathVariable` 谁把 URL 对到方法的 | 读 `StudentController` 时 | ✅ 已讲 2026-11-09 |
+| 04 | `@RequestBody` + `@Valid` 怎么把 JSON 变成 DTO，校验失败谁抛、统一响应体谁拼 | 读 `ScoreController.create` 时 | ✅ 已讲 2026-11-09 |
+| 05 | JWT 鉴权链：Filter 只贴身份、规则才决定 401/403、`Principal` 从哪来 | 读 healthy 的 `security/` + `SecurityConfig` 时 | ✅ 已讲 2026-11-09（兼答原「`BusinessException` 怎么被接住」中的兜底部分） |
+| 06 | `@Transactional` 加在哪层、回滚只认 RuntimeException、测开怎么测事务 | 读 `DietRecordServiceImpl` 时 | ✅ 已讲 2026-11-09（兼并入原 09） |
+| 06B | 401 陷阱：`Principal` 为 null → NPE → 500，用例要断言具体状态码 | 补 admin 权限用例时 | ✅ 已讲 2026-11-09（06 第三节） |
+| 07 | `update()` 只 `setScore` 没 `save`，为什么数据真的改了 | 读 `ScoreService.update` 时 | 待讲 · **触发条件：动手后台项（D9–D11）遇到内存对象时才讲** |
+| 08 | 内存 `List` 做存储的坑（多线程 / 重启丢数据 / 测开的视角） | 读完主线后；也是后台项 1️⃣ 权限矩阵用例的背景 | 待讲 |
+| 10 | `@Select` 写在接口上怎么执行（healthy，MyBatis） | 补 78 接口里带自定义 SQL 的那个接口时 | 待讲 |
+| 11 | 依赖漏洞扫描（`fastjson 2.0.32` 在 classpath 上但没用） | 面试前最后一次清理 | 待讲 |
+
+**新增提醒（2026-11-09）**：原「04 校验失败谁抛」「05 `BusinessException` 怎么被接住」两条已并入新的 04；原「09 `@Transactional`」并入 06。后续新讲的知识点从 **07** 起编号。
 

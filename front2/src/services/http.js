@@ -42,6 +42,45 @@ function readToken(path) {
   }
 }
 
+/* ============================================================
+   401 统一兜底 —— 只负责「通知」，不负责「跳转」
+   ------------------------------------------------------------
+   token 过期时后端返回 HTTP 401，页面本来只会看到一行错误提示，
+   用户仍然留在站内点什么都是空的（守卫只在路由跳转时跑，管不到这里）。
+
+   这里刻意不 import router / store：http.js 是最底层，
+   反向依赖会形成 http → router → store → api → http 的循环。
+   所以只暴露一个注册口，由 main.js 注入真正的「清登录态 + 跳登录页」。
+   ============================================================ */
+let unauthorizedHandler = null
+
+/** 登录 / 注册接口自己的 401 是「账号或密码错误」，不是登录态过期，不能当成会话失效 */
+const AUTH_ENTRY_PATHS = ['/auth/login', '/auth/register']
+
+/** 并发请求同时 401（如个人中心一次发 6 个）时只处理第一次，避免连续 replace 打架 */
+const UNAUTHORIZED_QUIET_MS = 1500
+let lastUnauthorizedAt = 0
+
+/**
+ * 注册 401 处理器（只该在 main.js 调一次）
+ * @param {(ctx: { admin: boolean, path: string }) => void} fn
+ */
+export function setUnauthorizedHandler(fn) {
+  unauthorizedHandler = typeof fn === 'function' ? fn : null
+}
+
+/** 返回 true 表示这次 401 已经交给上层处理了 */
+function notifyUnauthorized(path) {
+  if (!unauthorizedHandler) return false
+  if (AUTH_ENTRY_PATHS.indexOf(path) > -1) return false
+  const now = Date.now()
+  if (now - lastUnauthorizedAt < UNAUTHORIZED_QUIET_MS) return false
+  lastUnauthorizedAt = now
+  // admin 交给上层判断：后台接口 401 要回 /admin/login，不能回用户端登录页
+  unauthorizedHandler({ admin: isAdminPath(path), path })
+  return true
+}
+
 /** 把 query 对象拼成 ?a=1&b=2，空值自动跳过 */
 function buildQuery(query) {
   if (!query) return ''
@@ -88,8 +127,9 @@ export async function request(path, { method = 'GET', body, query, timeout = TIM
   }
   clearTimeout(timer)
 
-  // token 失效：单独给 401，页面/守卫据此送回登录页
+  // token 失效：单独给 401，并通知上层清登录态 / 送回登录页
   if (res.status === 401) {
+    notifyUnauthorized(path)
     return { code: 401, message: '登录已过期，请重新登录', data: null }
   }
 
@@ -161,6 +201,7 @@ export async function requestStream(path, { body, onEvent } = {}) {
   }
 
   if (res.status === 401) {
+    notifyUnauthorized(path)
     return { code: 401, message: '登录已过期，请重新登录', data: null }
   }
   if (!res.ok) {

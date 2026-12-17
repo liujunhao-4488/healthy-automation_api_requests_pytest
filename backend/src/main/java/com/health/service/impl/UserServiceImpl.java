@@ -120,6 +120,11 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements Us
     }
 
     @Override
+    public boolean emailExists(String email) {
+        return findByEmail(email) != null;
+    }
+
+    @Override
     public User findById(Long id) {
         return userMapper.selectById(id);
     }

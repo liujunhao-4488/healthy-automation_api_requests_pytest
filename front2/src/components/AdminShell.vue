@@ -21,13 +21,19 @@ const menuOpen = ref(false)
 
 /** 后台导航对应 AdminView 内部的 tab，用 query 保持地址与选中态一致 */
 const navItems = [
+  { key: 'overview', to: '/admin?tab=overview', icon: 'dashboard', text: '运营总览' },
   { key: 'users', to: '/admin?tab=users', icon: 'users', text: '用户管理' },
   { key: 'recipe', to: '/admin?tab=recipe', icon: 'book-open', text: '食谱管理' },
   { key: 'article', to: '/admin?tab=article', icon: 'news', text: '文章管理' },
   { key: 'ingredient', to: '/admin?tab=ingredient', icon: 'apple', text: '食材管理' }
 ]
 
-const currentTab = computed(() => route.query.tab || 'users')
+/*
+ * 默认落到「运营总览」。
+ * 原来默认是 'users'，现在总览是首页，地址栏没有 tab 参数时应该高亮总览。
+ */
+const currentTab = computed(() => route.query.tab || 'overview')
+
 const adminInitial = computed(() => (store.adminName || '管')[0])
 
 async function onLogout() {

@@ -6,7 +6,7 @@
    现在用一个 tab 状态控制显示哪一栏，校验错误用对象存。
    ============================================================ */
 import { ref, reactive, onMounted, onUnmounted } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import { authApi } from '@/services/api'
 import { useAppStore } from '@/stores/app'
 import { toast } from '@/composables/useToast'
@@ -14,6 +14,7 @@ import SvgIcon from '@/components/SvgIcon.vue'
 import heroFood from '@/assets/hero-food.jpg'
 
 const router = useRouter()
+const route = useRoute()
 const store = useAppStore()
 
 /** 当前 tab：login | register */
@@ -36,6 +37,18 @@ const regErr = reactive({ name: false, email: false, password: false })
 const busy = ref(false)
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+/**
+ * 登录后回跳：401 兜底跳过来时会带 ?redirect=/record 这类原地址。
+ * 只接受站内普通页面 —— 指回登录页会「登录完还在登录页」，
+ * 指到后台会被守卫拦（普通账号拿不到后台权限），都一律回首页。
+ */
+function redirectTarget() {
+  const to = String(route.query.redirect || '')
+  if (!to.startsWith('/')) return '/'
+  if (to.startsWith('/login') || to.startsWith('/admin')) return '/'
+  return to
+}
 
 function resetErrors(obj) {
   Object.keys(obj).forEach((k) => (obj[k] = false))
@@ -67,7 +80,7 @@ async function onLogin() {
   }
   store.enter(res.data)
   toast('登录成功，正在进入工作台')
-  setTimeout(() => router.push('/'), 320)
+  setTimeout(() => router.push(redirectTarget()), 320)
 }
 
 async function onDemo() {

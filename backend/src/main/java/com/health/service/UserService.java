@@ -19,6 +19,8 @@ public interface UserService extends UserDetailsService {
 
     User findByEmail(String email);
 
+    boolean emailExists(String email);
+
     User findById(Long id);
 
     User updateProfile(Long userId, UserProfileUpdateDTO profileDTO);

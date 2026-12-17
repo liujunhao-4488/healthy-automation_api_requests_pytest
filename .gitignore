@@ -160,5 +160,7 @@ automation_ui_playwright_pytest/artifacts/
 #     浏览器验证时抓的整页 PNG，单张近 1MB、一次十余张，
 #     属于过程留证不是项目内容，不入库
 # ------------------------------------------------------------
-/.screenshots/
+# 不带前导 /：匹配任意层级的 .screenshots/（根目录与 front2/.screenshots 都要挡）
+.screenshots/
 /_pip_tmp/
+/_*.json
