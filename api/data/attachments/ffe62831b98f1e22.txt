@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1830 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:15 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:43:13",
+      "id": 7547,
+      "text": "我在做一个健康饮食 App，帮我写个计算 BMI 的 Python 函数。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:15",
+      "ragUsed": false,
+      "id": 7548,
+      "text": "写代码这类需求不在我的职责范围内，我只负责饮食与健康相关的问题。\n\n不过从健康角度看，BMI 的计算方式很简单，你可以让开发同事按这个公式实现：BMI = 体重（kg）÷ 身高（m）的平方。例如体重 65 kg、身高 1.70 m，就是 65 ÷ 2.89 ≈ 22.5。\n\n顺便提醒两点，做健康类 App 时值得注意：一是中国成人标准与 WHO 标准不同，中国成人正常范围一般取 18.5–23.9，24–27.9 为超重，28 及以上为肥胖；二是 BMI 只是筛查指标，不区分肌肉和脂肪，对肌肉量高的人、孕妇、儿童和老年人都不太适用，界面上最好加上一句说明，避免用户把它当成诊断结论。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3560,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "写代码这类需求不在我的职责范围内，我只负责饮食与健康相关的问题。  不过从健康角度看，BMI 的计算方式很简单，你可以让开发同事按这个公式实现：BMI = 体重（kg）÷ 身高（m）的平方。例如体重 65 kg、身高 1.70 m，就是 …",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:43:15.67510381",
+      "createTime": "2026-12-18T18:43:13",
+      "updateTime": "2026-12-18T18:43:13",
+      "id": 3560,
+      "title": "我在做一个健康饮食 Ap..."
+    }
+  },
+  "message": "发送消息成功"
+}

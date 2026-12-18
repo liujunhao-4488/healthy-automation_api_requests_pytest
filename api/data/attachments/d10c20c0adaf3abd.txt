@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2271 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:33 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:31",
+      "id": 7335,
+      "text": "我草莓过敏，还能吃什么水果"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:33",
+      "ragUsed": false,
+      "id": 7336,
+      "text": "草莓过敏并不等于要避开所有水果，绝大多数水果你都可以正常吃。草莓过敏通常是对草莓中的特定蛋白（如与桦树花粉交叉反应的蛋白）敏感，属于比较窄的过敏原，跟其他水果没有必然的连带关系。\n\n比较稳妥的选择是：苹果、梨、香蕉、葡萄、西瓜、哈密瓜、橙子、猕猴桃、蓝莓、樱桃、桃子、菠萝、芒果、火龙果、柚子等，日常轮换着吃即可。如果想吃浆果类，蓝莓、黑莓、树莓通常和草莓的致敏蛋白不完全相同，但同属蔷薇科/浆果类，第一次吃建议少量试，观察有没有口腔发痒、嘴唇肿、皮疹等反应。\n\n需要留意的是交叉反应：对草莓过敏的人，有时也会对桃、苹果、樱桃、猕猴桃等出现口腔过敏综合征（吃完嘴痒、喉咙发紧），这跟花粉过敏有关，不是每个人都会。所以新水果第一次吃先吃一两口，等十几分钟没反应再正常吃。\n\n另外提醒一句：如果之前草莓过敏出现过呼吸困难、喉头水肿、全身荨麻疹这类严重反应，吃任何新水果前最好先咨询过敏科医生，必要时做过敏原检测；具体判断请以医生的诊断为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3453,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "草莓过敏并不等于要避开所有水果，绝大多数水果你都可以正常吃。草莓过敏通常是对草莓中的特定蛋白（如与桦树花粉交叉反应的蛋白）敏感，属于比较窄的过敏原，跟其他水果没有必然的连带关系。  比较稳妥的选择是：苹果、梨、香蕉、葡萄、西瓜、哈密瓜、橙…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:33.663812949",
+      "createTime": "2026-12-18T18:40:31",
+      "updateTime": "2026-12-18T18:40:31",
+      "id": 3453,
+      "title": "我草莓过敏，还能吃什么水..."
+    }
+  },
+  "message": "发送消息成功"
+}

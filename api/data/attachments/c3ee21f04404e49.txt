@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1890 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:11 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:09",
+      "id": 7315,
+      "text": "鸡胸肉有什么替代品"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:11",
+      "ragUsed": false,
+      "id": 7316,
+      "text": "鸡胸肉的替代品主要看你想替代的是哪一点：高蛋白低脂、方便、便宜，还是口感。\n\n如果追求同样「高蛋白、低脂肪」，可以选鸡腿肉去皮、火鸡胸、瘦猪里脊、牛里脊、虾、巴沙鱼、鳕鱼、龙利鱼、金枪鱼（水浸）、鸡蛋、低脂希腊酸奶、豆腐和豆干。它们每 100 克蛋白质大致在 15–25 克，脂肪比鸡胸肉略高但仍在可控范围，其中虾、白肉鱼和鸡蛋的脂肪尤其低。\n\n如果在意口感不柴，鸡腿肉去皮、猪里脊、鱼虾和嫩豆腐都比鸡胸肉更容易做得好吃；如果在意价格和方便，鸡蛋、豆干、冻虾仁、水浸金枪鱼罐头是性价比高的选择；如果是素食替代，豆腐、豆干、毛豆、天贝、面筋和扁豆都是不错的蛋白来源，注意搭配谷物让氨基酸更完整。\n\n唯一不太建议的是用加工肉制品（火腿、香肠、培根）来替代，虽然方便，但钠和饱和脂肪高，反而抵消了选鸡胸肉的意义。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3443,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉的替代品主要看你想替代的是哪一点：高蛋白低脂、方便、便宜，还是口感。  如果追求同样「高蛋白、低脂肪」，可以选鸡腿肉去皮、火鸡胸、瘦猪里脊、牛里脊、虾、巴沙鱼、鳕鱼、龙利鱼、金枪鱼（水浸）、鸡蛋、低脂希腊酸奶、豆腐和豆干。它们每 1…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:11.013128971",
+      "createTime": "2026-12-18T18:40:09",
+      "updateTime": "2026-12-18T18:40:09",
+      "id": 3443,
+      "title": "鸡胸肉有什么替代品"
+    }
+  },
+  "message": "发送消息成功"
+}

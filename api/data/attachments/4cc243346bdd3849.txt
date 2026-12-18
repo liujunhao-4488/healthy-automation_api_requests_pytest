@@ -1,0 +1,11 @@
+18:39:33 I → POST /assistant/chat    200   2008ms
+18:39:33 I · AI    问「高血压怎么吃」     → 高血压饮食的核心是**减钠增钾、饮食清淡、合理膳食、吃动平衡**，这是《成人高血压食养指南》给出的食养原则。 具体可以这样做： **1. 控盐是第一位。** 指南建议每人每日食盐摄入量逐步降至 5g …
+18:39:35 I → POST /assistant/chat    200   2558ms
+18:39:35 I · AI    问「高血压怎么吃」     → 高血压的饮食核心是“减钠增钾、饮食清淡”，这是《成人高血压食养指南》提出的第一条食养原则。具体来说，每天食盐摄入量要逐步降到 5g 以下，同时多吃富含钾的食物。 在日常操作上，可以从几个方面入手： 一…
+18:39:38 I → POST /assistant/chat    200   2295ms
+18:39:38 I · AI    问「高血压怎么吃」     → 高血压饮食的核心是「减钠增钾、饮食清淡」，再配合合理膳食、控制体重和规律监测。依据《成人高血压食养指南》，具体可以这样做： **1. 减钠：把盐降下来** 每人每日食盐摄入量逐步降至 5g 以下。除了…
+18:39:38 I → DELETE /assistant/conversations/3421 200     10ms
+18:39:38 I → DELETE /assistant/conversations/3422 200     21ms
+18:39:38 I → DELETE /assistant/conversations/3423 200     59ms
+18:39:38 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s,%s) | args=(3421, 3422, 3423) | affected=6 | 1.4ms
+18:39:38 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s,%s) | args=(3421, 3422, 3423) | affected=3 | 0.9ms

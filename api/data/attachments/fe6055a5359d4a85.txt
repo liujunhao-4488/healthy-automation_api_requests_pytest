@@ -1,0 +1,5 @@
+18:40:50 I → POST /assistant/chat    200   1199ms
+18:40:50 I · AI    问「米饭的升糖指数高吗」  → 米饭的升糖指数（GI）偏高，为 73。按常用标准，GI 70 及以上属于高 GI 食物，因此白米饭属于高升糖食物。 原因是它主要由精制淀粉构成，每 100 克含碳水化合物 25.6 克、蛋白质 2.6…
+18:40:50 I → DELETE /assistant/conversations/3464 200      6ms
+18:40:50 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3464,) | affected=2 | 1.0ms
+18:40:50 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3464,) | affected=1 | 0.8ms

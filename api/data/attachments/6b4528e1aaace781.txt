@@ -1,0 +1,55 @@
+HTTP 200　（耗时 3170 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:02 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:58",
+      "id": 7367,
+      "text": "最近老犯困，怎么吃能改善"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:01",
+      "ragUsed": false,
+      "id": 7368,
+      "text": "先说结论：单纯靠吃通常不能解决「老犯困」，但把三餐结构调整好，确实能明显减少餐后困倦、稳定白天的精力。你25岁、BMI 22.8、无慢病，基础代谢约1729kcal、中度活动，估计每天总消耗在2400kcal上下，这个前提下最值得做的是「控精制碳水、保证蛋白质、规律进食时间」，而不是靠咖啡或补品硬撑。\n\n具体可以这样调整：\n\n一是午餐别吃太「白」。米饭、面条、白馒头这类精制碳水吃多了，血糖快速升高再回落，是午后犯困最常见的原因。把主食换成一半杂粮（糙米、燕麦、全麦、玉米、红薯都行），并且先吃菜和蛋白质、最后吃主食，餐后困倦会轻很多。午餐主食量控制在一拳头左右，别吃撑。\n\n二是每餐都有足量蛋白质。早餐尤其别只吃粥或只喝咖啡，加个鸡蛋、一杯牛奶或无糖豆浆，能避免上午十点就发困。按你的体重，全天蛋白质吃到70–90克比较合适，分散在三餐里。\n\n三是别长时间空腹又猛吃。三餐规律，两餐之间如果间隔超过5小时，可以加一小份酸奶、坚果或水果，避免饿过头后一顿吃太多。\n\n四是留意几个容易被忽略的因素：饮水不足（每天1.5–2升）、铁或维生素D缺乏、睡眠不足或睡眠质量差，都会表现为白天犯困。如果你已经睡够7–8小时、饮食也规律，仍然持续犯困，建议查一下血常规、铁蛋白和维生素D，具体以医生的检查结果为准。\n\n另外，餐后犯困明显的话，饭后散步10–15分钟比坐着或立刻躺下效果好得多，也和你的中度活动水平比较匹配。咖啡可以喝，但尽量放在上午，下午两点后少喝，避免影响夜间睡眠形成恶性循环。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3469,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "先说结论：单纯靠吃通常不能解决「老犯困」，但把三餐结构调整好，确实能明显减少餐后困倦、稳定白天的精力。你25岁、BMI 22.8、无慢病，基础代谢约1729kcal、中度活动，估计每天总消耗在2400kcal上下，这个前提下最值得做的是「…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:01.905922158",
+      "createTime": "2026-12-18T18:40:58",
+      "updateTime": "2026-12-18T18:40:58",
+      "id": 3469,
+      "title": "最近老犯困，怎么吃能改善"
+    }
+  },
+  "message": "发送消息成功"
+}

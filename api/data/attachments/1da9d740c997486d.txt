@@ -1,0 +1,8 @@
+18:42:36 I → POST /assistant/chat    200   2390ms
+18:42:36 I · AI    问「我能吃海虾吗」     → 可以吃海虾，前提是你对虾类不过敏。海虾是优质蛋白来源，脂肪低，还含硒、锌、碘和虾青素，日常适量吃对大多数人没问题。 需要注意几点：一是过敏人群要完全避免，虾是常见致敏食物，第一次吃或不确定是否过敏时先…
+18:42:38 I → POST /assistant/chat    200   1449ms
+18:42:38 I · AI    问「那鸡胸肉呢」       → 鸡胸肉也可以吃，而且比海虾更“百搭”：高蛋白、低脂肪，每100克生重约含蛋白质22克、脂肪2克左右，热量约110千卡，是控体重和增肌时常用的食材。 吃的时候注意两点：一是烹调方式，水煮、煎、烤、快炒都…
+18:42:38 I → GET  /assistant/conversations/3536/messages 200      4ms
+18:42:38 I → DELETE /assistant/conversations/3536 200      4ms
+18:42:38 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3536,) | affected=4 | 1.2ms
+18:42:38 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3536,) | affected=1 | 0.7ms

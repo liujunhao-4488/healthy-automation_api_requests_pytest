@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1924 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:20 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:18",
+      "id": 7389,
+      "text": "我每天该喝多少水"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:20",
+      "ragUsed": false,
+      "id": 7390,
+      "text": "一般成年人每天饮水约 1500～1700 毫升（大约 7～8 杯），这是《中国居民膳食指南》给出的参考量；实际需要量会随天气、运动量、出汗情况和饮食内容上下浮动。\n\n之所以给一个范围而不是固定数字，是因为饮水需求取决于水分总摄入和总排出：天热、运动多、出汗多时排出增加，就要相应多喝；如果当天吃了较多汤、粥、水果、蔬菜，从食物中获得的水分也会计入总量，纯饮水量可以略减。\n\n几个实用判断方法：看尿液颜色，淡黄色说明水分基本够，深黄则提示需要补水；口渴时再喝往往已经偏晚，建议少量多次、均匀分布在全天，不要一次猛灌。晨起、两餐之间、运动前后都是适合补水的时点。\n\n需要注意的情况：心衰、肾功能不全、需要限水的患者，饮水量要按医生要求来定，不能照搬这个通用量；大量出汗或长时间运动后，除了水还应适当补充含电解质的饮品。具体到个人疾病情况，请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3480,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般成年人每天饮水约 1500～1700 毫升（大约 7～8 杯），这是《中国居民膳食指南》给出的参考量；实际需要量会随天气、运动量、出汗情况和饮食内容上下浮动。  之所以给一个范围而不是固定数字，是因为饮水需求取决于水分总摄入和总排出：…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:20.002756158",
+      "createTime": "2026-12-18T18:41:18",
+      "updateTime": "2026-12-18T18:41:18",
+      "id": 3480,
+      "title": "我每天该喝多少水"
+    }
+  },
+  "message": "发送消息成功"
+}

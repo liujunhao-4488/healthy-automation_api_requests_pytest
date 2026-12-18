@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1324 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:03 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:02",
+      "id": 7287,
+      "text": "那个换成别的可以吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:03",
+      "ragUsed": false,
+      "id": 7288,
+      "text": "可以，鸡胸肉完全可以换成其他蛋白质来源，减脂效果不会打折扣。\n\n比较推荐的替代品有：虾、鱼（鲈鱼、鳕鱼、三文鱼）、瘦牛肉、鸡蛋、豆腐、豆干、去皮鸡腿肉。它们的共同点是蛋白质高、脂肪不算高，饱腹感也够。选的时候尽量避开五花肉、肥牛、香肠、培根这类脂肪含量高的加工肉。\n\n换的时候注意两点：一是烹饪方式保持少油，清蒸、白灼、煎、烤都行；二是不同肉类的脂肪含量差别较大，比如三文鱼、瘦牛肉比鸡胸肉脂肪高一些，份量上可以稍微控制，或者当天其他餐次少放点油。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以，鸡胸肉完全可以换成其他蛋白质来源，减脂效果不会打折扣。  比较推荐的替代品有：虾、鱼（鲈鱼、鳕鱼、三文鱼）、瘦牛肉、鸡蛋、豆腐、豆干、去皮鸡腿肉。它们的共同点是蛋白质高、脂肪不算高，饱腹感也够。选的时候尽量避开五花肉、肥牛、香肠、培…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-18T18:40:03.304951551",
+      "createTime": "2026-12-18T18:40:00",
+      "updateTime": "2026-12-18T18:40:00",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

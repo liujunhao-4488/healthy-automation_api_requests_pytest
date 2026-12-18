@@ -1,0 +1,5 @@
+18:41:02 I → POST /assistant/chat    200   3170ms
+18:41:02 I · AI    问「最近老犯困，怎么吃能改善」  → 先说结论：单纯靠吃通常不能解决「老犯困」，但把三餐结构调整好，确实能明显减少餐后困倦、稳定白天的精力。你25岁、BMI 22.8、无慢病，基础代谢约1729kcal、中度活动，估计每天总消耗在2400…
+18:41:02 I → DELETE /assistant/conversations/3469 200      6ms
+18:41:02 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3469,) | affected=2 | 1.2ms
+18:41:02 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3469,) | affected=1 | 0.8ms

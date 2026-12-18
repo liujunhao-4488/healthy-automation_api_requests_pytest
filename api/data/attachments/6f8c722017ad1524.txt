@@ -1,0 +1,8 @@
+18:40:07 I → POST /assistant/chat    200   1506ms
+18:40:07 I · AI    问「我给我这一周的饮食计划起了个名字叫橙色雨伞88号，请记住这个名字。」  → 好的，我记住了，你这周的饮食计划叫「橙色雨伞88号」。之后你提到这个名字，我就默认指的是这份计划。 需要的话，你可以把这一周的具体安排发给我，我帮你看看热量和三大营养素是否匹配你的目标（基础代谢约17…
+18:40:08 I → POST /assistant/chat    200    815ms
+18:40:08 I · AI    问「我刚才说我给饮食计划起的名字是什么？如果不知道就直接说不知道。」  → 不知道。你之前没有提过给饮食计划起的名字，我这边也没有相关记录。如果你需要，可以现在告诉我，我再结合你的情况帮你参考。
+18:40:08 I → DELETE /assistant/conversations/3432 200      8ms
+18:40:08 I → DELETE /assistant/conversations/3433 200      7ms
+18:40:08 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s) | args=(3432, 3433) | affected=4 | 1.1ms
+18:40:08 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s) | args=(3432, 3433) | affected=2 | 0.9ms

@@ -1,0 +1,6 @@
+18:42:34 I → POST /assistant/chat    200   2098ms
+18:42:34 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看两点：你是否对虾类过敏，以及你是否有需要限制嘌呤或钠的疾病。 如果你没有虾蟹类过敏史，海虾是可以吃的，属于优质蛋白来源，脂肪低，还含硒、锌、虾青素等。一般成年人每次吃 100 克左…
+18:42:34 I → GET  /assistant/conversations/3535/messages 200      4ms
+18:42:34 I → DELETE /assistant/conversations/3535 200    174ms
+18:42:34 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3535,) | affected=2 | 1.1ms
+18:42:34 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3535,) | affected=1 | 0.8ms

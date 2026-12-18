@@ -1,0 +1,5 @@
+18:40:31 I → POST /assistant/chat    200   1436ms
+18:40:31 I · AI    问「帮我翻译一下这个营养成分表」  → 可以帮你翻译，不过你这条消息里没有附上营养成分表的内容——表格或截图没传过来，我看不到具体项目。 你可以把表里的文字直接打出来，或者把截图重新发一次。拿到之后我会按常见的中英文对照帮你译好，比如： -…
+18:40:31 I → DELETE /assistant/conversations/3452 200      6ms
+18:40:31 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3452,) | affected=2 | 1.2ms
+18:40:31 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3452,) | affected=1 | 0.8ms

@@ -1,0 +1,5 @@
+18:40:29 I → POST /assistant/chat    200   2036ms
+18:40:29 I · AI    问「今天天气冷了，适合喝什么汤」  → 天冷时，比较适合喝温热、清淡、能暖身又不太油腻的汤。首选是**蔬菜菌菇类清汤**，比如白萝卜排骨汤、番茄豆腐汤、冬瓜海带汤、菌菇鸡汤；想更暖胃，可以喝**山药小米粥汤、南瓜浓汤**这类偏温和的；如果喜…
+18:40:29 I → DELETE /assistant/conversations/3451 200      7ms
+18:40:29 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3451,) | affected=2 | 1.2ms
+18:40:29 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3451,) | affected=1 | 0.7ms

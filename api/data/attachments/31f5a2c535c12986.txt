@@ -1,0 +1,5 @@
+18:40:36 I → POST /assistant/chat    200   2692ms
+18:40:36 I · AI    问「我妈妈的饮食建议是少吃油」  → 「少油」这个方向是对的，但更值得细化的是「少油的具体做法」，而不是单纯把油减到极少。 对您妈妈来说，可以这样落地： - 烹调方式优先蒸、煮、炖、焯、凉拌、空气炸，炒菜用不粘锅并控制油量，一天烹调油总量…
+18:40:36 I → DELETE /assistant/conversations/3454 200      7ms
+18:40:36 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3454,) | affected=2 | 1.1ms
+18:40:36 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3454,) | affected=1 | 0.9ms

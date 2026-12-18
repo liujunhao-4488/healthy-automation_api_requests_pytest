@@ -1,0 +1,55 @@
+HTTP 200　（耗时 3948 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:18 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:14",
+      "id": 7387,
+      "text": "早餐吃什么比较抗饿"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:18",
+      "ragUsed": false,
+      "id": 7388,
+      "text": "早餐想抗饿，核心是**蛋白质 + 膳食纤维 + 适量优质脂肪，少精制糖和精白主食**。这三样搭配起来，胃排空慢、血糖上升平稳，饱腹感能撑到中午。\n\n具体可以这样搭：\n\n- **蛋白质打底**：鸡蛋（水煮、蒸蛋、煎蛋都行）、无糖豆浆、牛奶或酸奶、瘦肉、豆腐。一个鸡蛋加一杯奶，是最省事的组合。\n- **加膳食纤维**：燕麦（选需要煮的或纯燕麦片，不是加糖冲调款）、全麦面包、杂粮粥、玉米、红薯，再配一份蔬菜或一个水果。\n- **少量好脂肪**：几颗坚果、一小勺花生酱、牛油果，能让饱腹感更持久，但量要控制。\n- **避开**：白粥配咸菜、甜面包、蛋糕、含糖饮料、果汁，这些升糖快、掉得也快，往往十点多就饿了。\n\n几个直接能用的组合：燕麦牛奶粥加一个水煮蛋和几颗坚果；全麦面包夹鸡蛋和生菜；杂粮粥配鸡蛋和一小碟凉拌菜；无糖酸奶加燕麦和水果。\n\n另外，早上蛋白质吃够（大约 15–25 克）比单纯多吃主食更抗饿；如果早餐吃得早、午餐又晚，可以在十点左右加一小份酸奶或水果，比硬扛更稳。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3479,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "早餐想抗饿，核心是**蛋白质 + 膳食纤维 + 适量优质脂肪，少精制糖和精白主食**。这三样搭配起来，胃排空慢、血糖上升平稳，饱腹感能撑到中午。  具体可以这样搭：  - **蛋白质打底**：鸡蛋（水煮、蒸蛋、煎蛋都行）、无糖豆浆、牛奶或…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:18.111331027",
+      "createTime": "2026-12-18T18:41:14",
+      "updateTime": "2026-12-18T18:41:14",
+      "id": 3479,
+      "title": "早餐吃什么比较抗饿"
+    }
+  },
+  "message": "发送消息成功"
+}

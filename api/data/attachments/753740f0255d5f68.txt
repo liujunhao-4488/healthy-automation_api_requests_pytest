@@ -1,0 +1,5 @@
+18:41:20 I → POST /assistant/chat    200   1924ms
+18:41:20 I · AI    问「我每天该喝多少水」  → 一般成年人每天饮水约 1500～1700 毫升（大约 7～8 杯），这是《中国居民膳食指南》给出的参考量；实际需要量会随天气、运动量、出汗情况和饮食内容上下浮动。 之所以给一个范围而不是固定数字，是因…
+18:41:20 I → DELETE /assistant/conversations/3480 200      6ms
+18:41:20 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3480,) | affected=2 | 1.1ms
+18:41:20 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3480,) | affected=1 | 0.8ms

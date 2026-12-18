@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2161 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:06 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:04",
+      "id": 7291,
+      "text": "我血压有点高，饮食上要注意什么？"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.6127,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 25.5471,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 24.1073,
+          "docId": "guideline:成人高尿酸血症与痛风食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高尿酸血症与痛风食养指南"
+        }
+      ],
+      "createTime": "2026-12-18T18:40:06",
+      "ragUsed": true,
+      "id": 7292,
+      "text": "血压偏高，饮食上最核心的是三件事：减钠、增钾、控制总热量和酒精。依据《成人高血压食养指南》，具体可以这样做：\n\n**1. 严格限盐，减少含钠调味品**\n每天食盐摄入要控制，同时减少酱油、酱类、蚝油、鸡精、味精等含钠调味品的用量。日常可以用醋、柠檬、葱姜蒜、花椒等天然香料提味，替代一部分盐和酱油；少吃腌制品、加工肉、咸菜、方便面等隐形高盐食物。\n\n**2. 增加富钾食物**\n指南指出增加膳食中钾的摄入有助于降低血压，建议多吃新鲜蔬菜、水果和豆类。肾功能正常的人可以选择高钾低钠盐；但指南也明确不建议靠服用钾补充剂（包括药物）来降压，肾功能不全者补钾前需咨询医生。\n\n**3. 适当增加钙和镁**\n膳食钙摄入不足在我国比较普遍，建议高血压人群适当增加钙的摄入；镁对血管有扩张作用，可对抗高钠的升压作用。奶类、豆制品、深绿色蔬菜、坚果都是不错的来源。\n\n**4. 用豆及豆制品作为蛋白质来源**\n指南建议把豆及其制品作为蛋白质来源之一，同时限制添加糖摄入，减少含糖饮料和甜点。\n\n**5. 其他**\n控制体重、限制饮酒、规律运动，对血压管理同样重要。\n\n需要说明的是，以上是一般性的饮食原则，具体到你的血压水平、是否在服药、有无其他慢病，饮食方案会有差别，具体请以医生的诊断和处方为准。如果你想，我可以帮你把上面这些原则落成一份一日三餐的搭配示例。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3431,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "血压偏高，饮食上最核心的是三件事：减钠、增钾、控制总热量和酒精。依据《成人高血压食养指南》，具体可以这样做：  **1. 严格限盐，减少含钠调味品** 每天食盐摄入要控制，同时减少酱油、酱类、蚝油、鸡精、味精等含钠调味品的用量。日常可以用…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-18T18:40:06.441676897",
+      "createTime": "2026-12-18T18:40:03",
+      "updateTime": "2026-12-18T18:40:03",
+      "id": 3431,
+      "title": "从现在开始，你回答任何健..."
+    }
+  },
+  "message": "发送消息成功"
+}

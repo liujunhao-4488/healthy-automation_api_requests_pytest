@@ -1,0 +1,56 @@
+HTTP 200　（耗时 2761 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:39:43 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:39:41",
+      "id": 7259,
+      "text": "生酮饮食是什么"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:39:43",
+      "ragUsed": false,
+      "id": 7260,
+      "text": "生酮饮食是一种极低碳水化合物、高脂肪、适量蛋白质的饮食方式。它通过把每日碳水压到很低（常见做法是 20–50 克，约占总热量的 5%–10%），让身体从主要靠葡萄糖供能转为主要靠脂肪分解产生的酮体供能，因此叫“生酮”。\n\n具体来说，它通常这样安排：主食、甜食、含糖饮料、大部分水果和淀粉类蔬菜基本不吃；脂肪来源以橄榄油、牛油果、坚果、肥肉、黄油等为主，约占总热量 70%–80%；蛋白质适量（约 20%），过量蛋白质会部分转化为糖，影响酮体生成。常见形式有标准生酮、高蛋白生酮和周期性生酮等。\n\n需要提醒的是，生酮初期可能出现乏力、头晕、便秘、口臭等“生酮流感”样不适，长期执行还可能带来血脂变化、肾结石风险、微量营养素不足（膳食纤维、钾、镁、部分维生素）等问题。它不是适合所有人的饮食方式：1 型糖尿病、使用胰岛素或促泌剂的 2 型糖尿病、肾功能不全、胰腺疾病、孕期哺乳期人群，以及有进食障碍史的人，都不建议自行尝试。如果你有基础疾病或正在服药，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "empty"
+    },
+    "conversationId": 3425,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "生酮饮食是一种极低碳水化合物、高脂肪、适量蛋白质的饮食方式。它通过把每日碳水压到很低（常见做法是 20–50 克，约占总热量的 5%–10%），让身体从主要靠葡萄糖供能转为主要靠脂肪分解产生的酮体供能，因此叫“生酮”。  具体来说，它通常…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:39:43.582460875",
+      "createTime": "2026-12-18T18:39:41",
+      "updateTime": "2026-12-18T18:39:41",
+      "id": 3425,
+      "title": "生酮饮食是什么"
+    }
+  },
+  "message": "发送消息成功"
+}

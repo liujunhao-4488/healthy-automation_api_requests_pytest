@@ -1,0 +1,5 @@
+18:40:56 I → POST /assistant/chat    200   3042ms
+18:40:56 I · AI    问「我想控糖应该注意什么」  → 控糖的核心不是"完全不吃碳水"，而是三件事：减少游离糖、控制精制碳水的量和吃法、让血糖波动更平缓。 具体可以这样做： - **先减"添加糖"**：含糖饮料、奶茶、果汁、甜点、蜜饯是最大来源，一瓶含糖饮…
+18:40:56 I → DELETE /assistant/conversations/3467 200      5ms
+18:40:56 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3467,) | affected=2 | 1.0ms
+18:40:56 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3467,) | affected=1 | 0.7ms

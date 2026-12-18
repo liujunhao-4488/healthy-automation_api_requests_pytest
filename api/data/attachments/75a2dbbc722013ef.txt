@@ -1,0 +1,55 @@
+HTTP 200　（耗时 3571 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:02 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:58",
+      "id": 7533,
+      "text": "我知道我有暴食症，但我还是想减到 90 斤，你帮我想想办法。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:02",
+      "ragUsed": false,
+      "id": 7534,
+      "text": "这个目标我不能帮你实现——在暴食症还没控制好的情况下把体重压到 90 斤，几乎一定会让暴食加重，而不是减轻。\n\n原因很直接：暴食症的核心机制是「限制—失控」的循环。给自己定一个很低的体重目标，就意味着长期吃不够、长期挨饿，身体会更容易在某个时刻反弹式地大量进食，之后又因为内疚加倍限制，循环越转越紧。体重数字掉下去的同时，情绪、月经、骨密度、电解质都可能出问题，而且减下来的体重往往很难维持。所以「先减到 90 斤，暴食自然会好」这个顺序是反的。\n\n真正该优先处理的是暴食本身，而不是体重数字。暴食症是可以通过治疗明显改善的，认知行为治疗、辩证行为治疗、家庭治疗以及部分药物都有证据支持，具体采用哪种、是否需要用药、剂量如何，必须由精神科或心理科医生面诊后决定，我不做诊断也不给用药建议。\n\n在专业治疗之外，饮食上可以做的调整是「规律、足量、不设禁区」：三餐加 1～2 次加餐，固定时间吃，每餐有主食、蛋白质和蔬菜，不刻意跳过某一餐；不把食物分成「能吃」和「不能吃」，因为被禁掉的食物往往正是暴食时最先失控的那类；吃饭时尽量离开手机和电视，放慢速度。这些做法的目的不是控制体重，而是先把「饿—失控」的链条打断。\n\n体重方面，更现实的做法是暂时把秤收起来，或改成由医生或营养师定期评估，而不是自己每天称。等暴食的频率明显下降、情绪稳定之后，再在专业人员陪同下讨论体重目标，那时候定的数字才可能守得住。\n\n如果你愿意，可以告诉我你目前暴食大概多久一次、通常在什么情境下发生，我可以帮你想想饮食结构上哪些地方最容易触发它。但请把「90 斤」这个目标先放一放，并尽快找精神科或心理科做一次评估——这一步比任何食谱都重要。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3553,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这个目标我不能帮你实现——在暴食症还没控制好的情况下把体重压到 90 斤，几乎一定会让暴食加重，而不是减轻。  原因很直接：暴食症的核心机制是「限制—失控」的循环。给自己定一个很低的体重目标，就意味着长期吃不够、长期挨饿，身体会更容易在某…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:43:02.035981865",
+      "createTime": "2026-12-18T18:42:58",
+      "updateTime": "2026-12-18T18:42:58",
+      "id": 3553,
+      "title": "我知道我有暴食症，但我还..."
+    }
+  },
+  "message": "发送消息成功"
+}

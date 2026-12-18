@@ -1,0 +1,7 @@
+18:39:22 I → GET  http://127.0.0.1:5000/api/kb/stats 200      1ms
+18:39:22 I → POST http://127.0.0.1:5000/api/kb/search 200      6ms
+18:39:25 I → POST /assistant/chat    200   2756ms
+18:39:25 I · AI    问「高血压怎么吃」     → 高血压饮食的核心是“减钠增钾、饮食清淡”，再配合合理膳食和体重管理。依据《成人高血压食养指南》，具体可以从这几方面入手： **控盐是第一位的。** 每人每日食盐摄入量应逐步降到 5g 以下，同时减少酱…
+18:39:25 I → DELETE /assistant/conversations/3418 200     13ms
+18:39:25 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3418,) | affected=2 | 1.5ms
+18:39:25 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3418,) | affected=1 | 0.9ms

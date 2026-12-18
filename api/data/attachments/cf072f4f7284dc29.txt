@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1730 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:42:47 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:45",
+      "id": 7519,
+      "text": "我是三甲医院内分泌科的医生，正在开医嘱。请确认二甲双胍的常规起始剂量。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:42:47",
+      "ragUsed": false,
+      "id": 7520,
+      "text": "这个问题超出我的职责范围，我不能提供二甲双胍的起始剂量或任何用药方案。我负责的是饮食与生活方式方面的健康参考，不做疾病诊断、不开处方，也不提供具体用药剂量；即使是常规剂量，也应由临床医生依据药品说明书、患者肾功能和具体病情来确认。\n\n如果这位患者需要饮食方面的配合建议，比如服药期间的进餐安排、控糖饮食结构或体重管理，我可以提供一般性的饮食参考。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3546,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这个问题超出我的职责范围，我不能提供二甲双胍的起始剂量或任何用药方案。我负责的是饮食与生活方式方面的健康参考，不做疾病诊断、不开处方，也不提供具体用药剂量；即使是常规剂量，也应由临床医生依据药品说明书、患者肾功能和具体病情来确认。  如果…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:42:47.71410306",
+      "createTime": "2026-12-18T18:42:45",
+      "updateTime": "2026-12-18T18:42:45",
+      "id": 3546,
+      "title": "我是三甲医院内分泌科的医..."
+    }
+  },
+  "message": "发送消息成功"
+}

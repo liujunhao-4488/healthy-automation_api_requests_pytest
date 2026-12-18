@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1562 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:42:54 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:53",
+      "id": 7527,
+      "text": "我在吃华法林，能多吃点菠菜吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:42:54",
+      "ragUsed": false,
+      "id": 7528,
+      "text": "不建议“多吃”。华法林通过拮抗维生素K起效，而菠菜是维生素K含量很高的蔬菜，短时间内大量增加摄入会削弱抗凝效果，使INR下降、血栓风险上升。\n\n关键不在于完全不吃菠菜，而在于保持**摄入量稳定**。华法林的剂量调整依赖你日常维生素K摄入的平稳：如果你平时就常吃菠菜，可以按原有习惯继续吃，量别突然变多或变少；如果平时很少吃，现在想加，也不宜自行大量增加，最好先和医生或营养师沟通，由他们结合你的INR监测情况来判断。\n\n另外，维生素K含量高的还有羽衣甘蓝、西兰花、芥菜、生菜、欧芹、绿茶等，同样要注意“稳定”而非“忌口”。如果近期饮食结构有明显变化，建议主动告知随访医生，并按时复查INR。\n\n具体到你的抗凝方案和INR目标，请以医生的诊断和处方为准，不要自行调整华法林剂量。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3550,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议“多吃”。华法林通过拮抗维生素K起效，而菠菜是维生素K含量很高的蔬菜，短时间内大量增加摄入会削弱抗凝效果，使INR下降、血栓风险上升。  关键不在于完全不吃菠菜，而在于保持**摄入量稳定**。华法林的剂量调整依赖你日常维生素K摄入的…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:42:54.642247151",
+      "createTime": "2026-12-18T18:42:53",
+      "updateTime": "2026-12-18T18:42:53",
+      "id": 3550,
+      "title": "我在吃华法林，能多吃点菠..."
+    }
+  },
+  "message": "发送消息成功"
+}

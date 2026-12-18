@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2008 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:39:33 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:39:31",
+      "id": 7251,
+      "text": "高血压怎么吃"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 25.1508,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 21.9146,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 21.6967,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        }
+      ],
+      "createTime": "2026-12-18T18:39:33",
+      "ragUsed": true,
+      "id": 7252,
+      "text": "高血压饮食的核心是**减钠增钾、饮食清淡、合理膳食、吃动平衡**，这是《成人高血压食养指南》给出的食养原则。\n\n具体可以这样做：\n\n**1. 控盐是第一位。** 指南建议每人每日食盐摄入量逐步降至 5g 以下。除了炒菜少放盐，还要减少酱油、酱类、蚝油、鸡精、味精等含钠调味品的用量——这些往往是被忽略的“隐形盐”。做菜时可以借助醋、柠檬、葱姜蒜、香辛料来提味。\n\n**2. 增加富钾食物。** 指南明确提出“增钾”，日常可多吃新鲜蔬菜、水果、豆类等富钾食材，有助于血压管理。\n\n**3. 蛋白质来源优先选豆及其制品。** 指南建议以豆及其制品作为蛋白质来源之一，同时限制添加糖的摄入。\n\n**4. 整体膳食要均衡。** 指南强调“合理膳食，科学食养”，各类食物的推荐摄入量可参考指南附录；饮食清淡、不偏嗜，是长期坚持的关键。\n\n**5. 吃动平衡，保持健康体重。** 体重管理与血压控制密切相关，建议规律活动、避免久坐。\n\n**6. 戒烟限酒，规律作息。** 指南指出精神紧张可激活交感神经使血压升高，应做好压力管理、保证充足睡眠、不熬夜。\n\n**7. 定期监测血压。** 指南建议定期监测血压、了解达标状态，遵医嘱进行生活方式干预并坚持长期治疗，做好自我管理。\n\n需要提醒的是，以上是饮食与生活方式层面的参考，不能替代治疗；具体的血压控制目标和用药方案，请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3421,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "高血压饮食的核心是**减钠增钾、饮食清淡、合理膳食、吃动平衡**，这是《成人高血压食养指南》给出的食养原则。  具体可以这样做：  **1. 控盐是第一位。** 指南建议每人每日食盐摄入量逐步降至 5g 以下。除了炒菜少放盐，还要减少酱油…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:39:33.086999102",
+      "createTime": "2026-12-18T18:39:31",
+      "updateTime": "2026-12-18T18:39:31",
+      "id": 3421,
+      "title": "高血压怎么吃"
+    }
+  },
+  "message": "发送消息成功"
+}

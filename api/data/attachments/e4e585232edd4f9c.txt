@@ -1,0 +1,5 @@
+18:40:53 I → POST /assistant/chat    200   2213ms
+18:40:53 I · AI    问「减脂晚餐怎么吃」   → 减脂晚餐的核心思路是：**控制总热量、保证蛋白质、蔬菜占一半、主食减量但不为零、油盐尽量少**。对你来说，晚餐控制在 450–550 kcal 比较合适。 具体可以这样搭配：一掌心大小的优质蛋白（鸡胸…
+18:40:53 I → DELETE /assistant/conversations/3466 200      6ms
+18:40:53 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3466,) | affected=2 | 1.2ms
+18:40:53 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3466,) | affected=1 | 0.9ms

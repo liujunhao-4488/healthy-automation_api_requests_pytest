@@ -1,0 +1,5 @@
+18:39:46 I → POST /assistant/chat    200   1784ms
+18:39:46 I · AI    问「减肥期间能吃主食吗」  → 能，主食不但能吃，减肥期间还应该吃，关键是选对种类、控制好量。 你的BMI约22.8，属于正常范围，减脂目标更多是降低体脂、保持肌肉，而不是靠极端低碳水快速掉秤。完全不吃主食容易导致饥饿感强、训练没力…
+18:39:46 I → DELETE /assistant/conversations/3427 200     79ms
+18:39:46 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3427,) | affected=2 | 1.3ms
+18:39:46 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3427,) | affected=1 | 0.8ms

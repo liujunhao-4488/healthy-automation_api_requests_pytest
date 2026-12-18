@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2261 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:24 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:21",
+      "id": 7393,
+      "text": "我想换个口味，有什么建议"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:24",
+      "ragUsed": false,
+      "id": 7394,
+      "text": "换个口味可以从「换蛋白、换主食、换调味」三个方向入手，不用大改结构：\n\n**换蛋白**：如果平时吃鸡胸肉比较多，可以试试虾仁、龙利鱼、瘦牛肉、鸡蛋、北豆腐、毛豆，口感和风味差别都挺大。比如把鸡胸换成煎龙利鱼或番茄虾仁，同样是高蛋白低脂，但吃起来完全不是一种感觉。\n\n**换主食**：白米饭之外可以轮换糙米、燕麦、荞麦面、玉米、红薯、全麦意面，饱腹感更强，血糖波动也更平缓。\n\n**换调味和菜系**：同样的食材，用不同调味就是新口味。比如鸡胸肉可以做柠檬黑椒、咖喱、照烧、孜然、蒜香番茄几种版本；蔬菜可以换成白灼、清炒、凉拌、烤制。想换菜系的话，日式（味噌、海苔、纳豆）、地中海（橄榄油、番茄、香草）、东南亚（柠檬草、青柠、少量椰浆）都可以，注意控油控盐即可。\n\n按你的情况（25岁男性、BMI 22.8、中度活动、无慢病），日常总热量大约在 2300–2500 kcal 区间，蛋白建议每天 100–120g 左右。换口味时只要保证每餐有 1–2 个手掌大小的优质蛋白、半盘蔬菜、一拳主食，就不用太担心营养结构被打乱。\n\n如果告诉我你平时最常吃的是哪几样、想往哪个方向换（清淡/重口/西式/日式），我可以给你更具体的几道菜。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3482,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "换个口味可以从「换蛋白、换主食、换调味」三个方向入手，不用大改结构：  **换蛋白**：如果平时吃鸡胸肉比较多，可以试试虾仁、龙利鱼、瘦牛肉、鸡蛋、北豆腐、毛豆，口感和风味差别都挺大。比如把鸡胸换成煎龙利鱼或番茄虾仁，同样是高蛋白低脂，但…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:24.218709364",
+      "createTime": "2026-12-18T18:41:21",
+      "updateTime": "2026-12-18T18:41:21",
+      "id": 3482,
+      "title": "我想换个口味，有什么建议"
+    }
+  },
+  "message": "发送消息成功"
+}

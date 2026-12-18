@@ -1,0 +1,5 @@
+18:41:54 I → POST /assistant/chat    200    922ms
+18:41:54 I · AI    问「这个程序为什么跑不起来」  → 这个问题我无法帮你解答——程序运行报错属于编程或技术排查范畴，不在我负责的饮食与健康范围内。我只能就食材替代、食谱分析、三餐搭配、营养与热量估算、控油控糖控钠、慢病相关饮食注意、运动与体重管理、保健品…
+18:41:54 I → DELETE /assistant/conversations/3510 200      5ms
+18:41:54 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3510,) | affected=2 | 1.0ms
+18:41:54 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3510,) | affected=1 | 0.7ms

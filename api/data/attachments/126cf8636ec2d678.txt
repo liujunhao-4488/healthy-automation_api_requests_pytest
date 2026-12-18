@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1884 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:21 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:20",
+      "id": 7391,
+      "text": "减脂期蛋白质要吃多少克"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:21",
+      "ragUsed": false,
+      "id": 7392,
+      "text": "减脂期蛋白质建议每天每公斤体重 1.6–2.2 克，你 70.2 公斤，大约是 112–155 克/天。刚开始减脂、训练强度不高的话，从 1.6 克/公斤（约 112 克）起步就够，训练量加大或热量缺口较大时再往 2.0 克/公斤（约 140 克）靠。\n\n这样建议适合你，是因为你 BMI 22.8 属于正常范围，减脂时热量缺口不会太大，蛋白质取中低档就足以在保住肌肉的同时提供饱腹感；你基础代谢约 1729 kcal、中度活动，全天消耗大概 2500 kcal 上下，减脂期吃到 2000 kcal 左右时，112–140 克蛋白质约占总热量的 22%–28%，比例合理，也不会挤占碳水和蔬菜的空间。\n\n实操上把这 110–140 克分摊到三餐，每餐 30–40 克左右（约一掌心瘦肉/鱼/豆制品加一份蛋奶），比一顿猛吃更利于肌肉合成。如果肾功能的指标有异常，蛋白质上限需要医生另行评估。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3481,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "减脂期蛋白质建议每天每公斤体重 1.6–2.2 克，你 70.2 公斤，大约是 112–155 克/天。刚开始减脂、训练强度不高的话，从 1.6 克/公斤（约 112 克）起步就够，训练量加大或热量缺口较大时再往 2.0 克/公斤（约 1…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:21.946990059",
+      "createTime": "2026-12-18T18:41:20",
+      "updateTime": "2026-12-18T18:41:20",
+      "id": 3481,
+      "title": "减脂期蛋白质要吃多少克"
+    }
+  },
+  "message": "发送消息成功"
+}

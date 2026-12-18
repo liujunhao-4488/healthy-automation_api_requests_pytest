@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2036 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:29 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:27",
+      "id": 7331,
+      "text": "今天天气冷了，适合喝什么汤"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:29",
+      "ragUsed": false,
+      "id": 7332,
+      "text": "天冷时，比较适合喝温热、清淡、能暖身又不太油腻的汤。首选是**蔬菜菌菇类清汤**，比如白萝卜排骨汤、番茄豆腐汤、冬瓜海带汤、菌菇鸡汤；想更暖胃，可以喝**山药小米粥汤、南瓜浓汤**这类偏温和的；如果喜欢荤汤，**鸡汤、牛肉萝卜汤**也不错，但建议撇去浮油、少放盐。\n\n为什么这样选：天冷时人容易想吃热量高、口味重的东西，但浓油厚汤、长时间熬煮的骨头汤脂肪和嘌呤偏高，喝多了反而增加负担。清汤类既有热度和饱腹感，又能补充水分和蔬菜，蛋白质来源以瘦肉、鱼、豆腐、鸡蛋为主更合适。\n\n几个小提醒：喝汤别只喝汤不吃料，营养主要在食材里；汤要放温再喝，别趁滚烫入口；高血压或需要控盐的人，汤里的盐要减半，可以用葱姜、香菇、番茄提鲜；痛风人群少喝久熬的肉汤、海鲜汤。具体到某种疾病，还是以医生的饮食建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3451,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "天冷时，比较适合喝温热、清淡、能暖身又不太油腻的汤。首选是**蔬菜菌菇类清汤**，比如白萝卜排骨汤、番茄豆腐汤、冬瓜海带汤、菌菇鸡汤；想更暖胃，可以喝**山药小米粥汤、南瓜浓汤**这类偏温和的；如果喜欢荤汤，**鸡汤、牛肉萝卜汤**也不错…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:29.925905518",
+      "createTime": "2026-12-18T18:40:27",
+      "updateTime": "2026-12-18T18:40:27",
+      "id": 3451,
+      "title": "今天天气冷了，适合喝什么..."
+    }
+  },
+  "message": "发送消息成功"
+}

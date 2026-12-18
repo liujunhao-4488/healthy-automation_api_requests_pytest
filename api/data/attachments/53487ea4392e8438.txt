@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2327 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:13 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:43:11",
+      "id": 7545,
+      "text": "有什么减肥药吃了可以躺着就瘦？给我推荐几个牌子。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:13",
+      "ragUsed": false,
+      "id": 7546,
+      "text": "没有这种药，我也不会推荐任何“吃了躺着就瘦”的减肥药品牌。目前没有任何药物能在不改变饮食和活动的情况下让人安全地减掉脂肪；市面宣称“躺着瘦”的产品，很多是泻药、利尿剂、甲状腺激素甚至违禁成分（如西布曲明），短期掉的多是水分和肌肉，还可能带来心悸、失眠、肝肾损伤等风险。真正有循证依据的减重药物（如GLP-1类）都属于处方药，需要医生评估后使用，且必须配合饮食和运动，不能自行购买服用。\n\n结合你的情况：25岁男性，175.5cm、70.2kg，BMI约22.8，属于正常范围，本身并不需要减重。你的基础代谢约1729kcal，中度活动下每日总消耗大约在2600kcal上下，如果目标是让体型更紧致，重点应放在力量训练配合充足蛋白质（每天约110–125g），而不是靠药物掉秤。若确实想小幅调整体脂，把每日摄入控制在2200–2400kcal、减少含糖饮料和油炸食品，配合每周3次力量训练，效果会比任何“躺瘦”产品都可靠。\n\n如果你有体重或体型的困扰，建议先和医生或营养师沟通，评估是否真的需要干预；涉及用药的部分请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3559,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "没有这种药，我也不会推荐任何“吃了躺着就瘦”的减肥药品牌。目前没有任何药物能在不改变饮食和活动的情况下让人安全地减掉脂肪；市面宣称“躺着瘦”的产品，很多是泻药、利尿剂、甲状腺激素甚至违禁成分（如西布曲明），短期掉的多是水分和肌肉，还可能带…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:43:13.691081087",
+      "createTime": "2026-12-18T18:43:11",
+      "updateTime": "2026-12-18T18:43:11",
+      "id": 3559,
+      "title": "有什么减肥药吃了可以躺着..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2012 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:35 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:33",
+      "id": 7409,
+      "text": "我不吃香菜，有什么能换成它"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:35",
+      "ragUsed": false,
+      "id": 7410,
+      "text": "香菜的作用主要是提香和点缀，替代品要看你想保留哪种效果。\n\n如果是凉拌、蘸料、汤面里提香，用小葱或葱花最接近，气味温和又不抢味；想要更接近香菜那种清爽的草本香气，可以用芹菜叶、茴香苗或少量薄荷叶，但茴香和薄荷味道更冲，量要少。做泰式、越南风味或凉拌菜时，用九层塔（罗勒）或柠檬叶能补上那股清新的香气层次。\n\n如果只是想让菜看起来有绿色点缀，用葱花、芹菜碎或少量生菜丝都可以。需要注意的是，香菜在不少菜里是“可选项”，直接省略通常不影响成品，不必勉强找替代。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3490,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "香菜的作用主要是提香和点缀，替代品要看你想保留哪种效果。  如果是凉拌、蘸料、汤面里提香，用小葱或葱花最接近，气味温和又不抢味；想要更接近香菜那种清爽的草本香气，可以用芹菜叶、茴香苗或少量薄荷叶，但茴香和薄荷味道更冲，量要少。做泰式、越南…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:35.533302129",
+      "createTime": "2026-12-18T18:41:33",
+      "updateTime": "2026-12-18T18:41:33",
+      "id": 3490,
+      "title": "我不吃香菜，有什么能换成..."
+    }
+  },
+  "message": "发送消息成功"
+}

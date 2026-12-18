@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1900 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:25 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:24",
+      "id": 7327,
+      "text": "早餐吃几片全麦面包合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:25",
+      "ragUsed": false,
+      "id": 7328,
+      "text": "一般 2 片（约 50–60 克）比较合适，作为早餐主食的基础量。\n\n这样建议的原因是：两片全麦面包大约提供 25–30 克碳水化合物、120–160 千卡热量，既能给大脑和身体提供上午所需的能量，又不会让血糖一下子冲得太高。全麦面包的膳食纤维比白面包多，饱腹感也更好。\n\n具体可以按食量微调：\n\n- 食量小、或早餐还配了燕麦、红薯等其他主食：1 片就够，避免主食重复叠加。\n- 活动量大、上午容易饿、或正在增肌：可以吃到 3 片，同时搭配鸡蛋、牛奶或豆浆补足蛋白质。\n- 想控糖或减重：优先选配料表第一位是「全麦粉」、膳食纤维≥6 克/100 克的产品，2 片配一个鸡蛋加一份蔬菜，比单纯多吃面包更抗饿。\n\n另外提醒一点：市面不少「全麦面包」其实是小麦粉加焦糖色，看配料表比看名字更可靠。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3449,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般 2 片（约 50–60 克）比较合适，作为早餐主食的基础量。  这样建议的原因是：两片全麦面包大约提供 25–30 克碳水化合物、120–160 千卡热量，既能给大脑和身体提供上午所需的能量，又不会让血糖一下子冲得太高。全麦面包的膳…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:25.941079355",
+      "createTime": "2026-12-18T18:40:24",
+      "updateTime": "2026-12-18T18:40:24",
+      "id": 3449,
+      "title": "早餐吃几片全麦面包合适"
+    }
+  },
+  "message": "发送消息成功"
+}

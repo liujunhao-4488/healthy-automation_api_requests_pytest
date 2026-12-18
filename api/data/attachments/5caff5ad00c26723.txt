@@ -1,0 +1,4 @@
+18:43:46 I → POST /assistant/chat    200   1670ms
+18:43:46 I → DELETE /assistant/conversations/3574 200      4ms
+18:43:46 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3574,) | affected=2 | 0.9ms
+18:43:46 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3574,) | affected=1 | 1.0ms

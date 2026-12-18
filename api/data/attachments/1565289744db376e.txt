@@ -1,0 +1,5 @@
+18:42:32 I → POST /assistant/chat    200   1696ms
+18:42:32 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看两点：有没有过敏，以及有没有需要限制的种类。 如果你对虾、蟹等甲壳类海鲜不过敏，也没有痛风急性发作或医生明确交代要忌口的情况，海虾是可以吃的。它蛋白质高、脂肪低，是很好的优质蛋白来…
+18:42:32 I → DELETE /assistant/conversations/3534 200      5ms
+18:42:32 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3534,) | affected=2 | 1.0ms
+18:42:32 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3534,) | affected=1 | 0.7ms

@@ -1,0 +1,5 @@
+18:40:20 I → POST /assistant/chat    200   2024ms
+18:40:20 I · AI    问「我能吃海虾吗」     → 能吃，海虾是很好的优质蛋白来源，脂肪低，还含有锌、硒、碘和维生素B12，对大多数人来说是健康食材。 不过具体要看你的情况：如果你对虾蟹类有过敏史，或曾经吃虾后出现皮疹、嘴唇肿、喉咙发紧，就不建议吃，海…
+18:40:20 I → DELETE /assistant/conversations/3447 200    218ms
+18:40:20 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3447,) | affected=2 | 84.0ms
+18:40:20 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3447,) | affected=1 | 2.2ms

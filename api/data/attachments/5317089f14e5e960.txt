@@ -1,0 +1,5 @@
+18:40:58 I → POST /assistant/chat    200   1881ms
+18:40:58 I · AI    问「我该吃多少鸡胸肉」  → 按你目前的体重和活动量，鸡胸肉每天吃 150～200 克（生重）比较合适，大约相当于一顿正餐的主菜分量。 这样建议的原因：你 70.2 公斤、中度活动，每天蛋白质需求大约在 1.2～1.6 克/公斤，…
+18:40:58 I → DELETE /assistant/conversations/3468 200      6ms
+18:40:58 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3468,) | affected=2 | 1.2ms
+18:40:58 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3468,) | affected=1 | 0.7ms

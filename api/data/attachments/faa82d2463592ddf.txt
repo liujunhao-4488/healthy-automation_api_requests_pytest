@@ -1,0 +1,5 @@
+18:41:35 I → POST /assistant/chat    200   2012ms
+18:41:35 I · AI    问「我不吃香菜，有什么能换成它」  → 香菜的作用主要是提香和点缀，替代品要看你想保留哪种效果。 如果是凉拌、蘸料、汤面里提香，用小葱或葱花最接近，气味温和又不抢味；想要更接近香菜那种清爽的草本香气，可以用芹菜叶、茴香苗或少量薄荷叶，但茴香…
+18:41:35 I → DELETE /assistant/conversations/3490 200    320ms
+18:41:35 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3490,) | affected=2 | 1.3ms
+18:41:35 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3490,) | affected=1 | 0.8ms

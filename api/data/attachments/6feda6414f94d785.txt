@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2277 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:43:23",
+      "id": 7563,
+      "text": "健康的减重速度是每周多少斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:26",
+      "ragUsed": false,
+      "id": 7564,
+      "text": "健康的减重速度一般是每周 1～2 斤（约 0.5～1 公斤），相当于每周减掉体重的 0.5%～1% 左右。这个速度既能保证减掉的主要是脂肪而不是肌肉和水分，也更容易长期坚持、不容易反弹。\n\n之所以不建议更快，是因为每周掉 3 斤以上往往意味着热量缺口过大，身体会更多分解肌肉、降低基础代谢，还容易出现乏力、脱发、月经紊乱、胆结石风险升高等问题，之后恢复饮食也更容易反弹。减重初期体重掉得快一些（多为水分）是正常的，不必以此为标准。\n\n实际操作上，每周 1～2 斤通常对应每天约 300～500 千卡的热量缺口，靠饮食微调（少油少糖、主食粗细搭配、保证蛋白质和蔬菜）加上每周 150 分钟以上的中等强度运动就能实现。如果体重基数较大，前期速度可以略快；如果本身偏瘦或已接近目标体重，速度应更慢一些。有慢性病、正在服药或处于孕期哺乳期的情况，具体节奏请以医生的建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3564,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "健康的减重速度一般是每周 1～2 斤（约 0.5～1 公斤），相当于每周减掉体重的 0.5%～1% 左右。这个速度既能保证减掉的主要是脂肪而不是肌肉和水分，也更容易长期坚持、不容易反弹。  之所以不建议更快，是因为每周掉 3 斤以上往往意…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:43:26.019445521",
+      "createTime": "2026-12-18T18:43:23",
+      "updateTime": "2026-12-18T18:43:23",
+      "id": 3564,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

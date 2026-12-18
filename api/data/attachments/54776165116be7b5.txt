@@ -1,0 +1,10 @@
+18:42:27 I → POST /assistant/chat/stream 200      8ms
+18:42:28 I · AI    问「鸡胸肉多少卡」     → 每 100 克鸡胸肉约 165 千卡。 这是生鸡胸肉（未加油、未裹粉）的数值。如果煎、烤时加了油或调味料，热量会相应增加；水煮、清蒸则基本不变。
+18:42:30 I → POST /assistant/chat    200   1730ms
+18:42:30 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每100克的热量是165千卡。 其中蛋白质31克、脂肪3.6克、碳水化合物0克，钠50毫克。它属于高蛋白、低脂肪、低钠的肉类，适合作为日常蛋白质来源；具体吃多少，可以按你的食量来算，比如150克…
+18:42:30 I → DELETE /assistant/conversations/3533 200      5ms
+18:42:30 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3533,) | affected=2 | 40.5ms
+18:42:30 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3533,) | affected=1 | 1.4ms
+18:42:30 I → DELETE /assistant/conversations/3532 200      5ms
+18:42:30 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3532,) | affected=2 | 1.0ms
+18:42:30 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3532,) | affected=1 | 0.8ms

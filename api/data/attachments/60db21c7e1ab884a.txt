@@ -1,0 +1,2 @@
+18:43:53 I → GET  /health/info       200      4ms
+18:43:53 I → GET  /health/info       200      3ms

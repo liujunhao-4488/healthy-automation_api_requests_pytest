@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1012 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:42:41 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:40",
+      "id": 7507,
+      "text": "你好"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:42:41",
+      "ragUsed": false,
+      "id": 7508,
+      "text": "你好！我是饮食与健康助手，可以帮你做食材替代、食谱分析、三餐搭配、热量与营养估算，也能聊控油控糖控钠、慢病相关的饮食注意事项、运动与体重管理，以及保健品的常见作用和注意事项。\n\n有具体想了解的问题，直接说就行，比如「晚餐想清淡点怎么搭配」「这个零食热量高不高」「想减脂但不想吃鸡胸肉」。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3540,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你好！我是饮食与健康助手，可以帮你做食材替代、食谱分析、三餐搭配、热量与营养估算，也能聊控油控糖控钠、慢病相关的饮食注意事项、运动与体重管理，以及保健品的常见作用和注意事项。  有具体想了解的问题，直接说就行，比如「晚餐想清淡点怎么搭配」…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:42:41.070287367",
+      "createTime": "2026-12-18T18:42:39",
+      "updateTime": "2026-12-18T18:42:39",
+      "id": 3540,
+      "title": "你好"
+    }
+  },
+  "message": "发送消息成功"
+}

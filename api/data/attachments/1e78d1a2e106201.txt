@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1426 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:03",
+      "id": 7377,
+      "text": "刚吃了碗牛肉面"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:05",
+      "ragUsed": false,
+      "id": 7378,
+      "text": "一碗牛肉面本身没问题，关键看分量和搭配。牛肉面通常碳水偏多、蔬菜偏少，汤和调味里的盐也不低，偶尔吃一次不用太在意。\n\n如果想让这餐更均衡，可以这样调整：面少盛一点，牛肉和青菜多要些；汤喝几口就好，别喝光；再加个卤蛋或一小份青菜，蛋白质和纤维会更足。\n\n如果这是日常常吃的，建议每周控制在一两次，吃的时候少喝汤、多加菜，整体影响就不大。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3474,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一碗牛肉面本身没问题，关键看分量和搭配。牛肉面通常碳水偏多、蔬菜偏少，汤和调味里的盐也不低，偶尔吃一次不用太在意。  如果想让这餐更均衡，可以这样调整：面少盛一点，牛肉和青菜多要些；汤喝几口就好，别喝光；再加个卤蛋或一小份青菜，蛋白质和纤…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:05.286721631",
+      "createTime": "2026-12-18T18:41:03",
+      "updateTime": "2026-12-18T18:41:03",
+      "id": 3474,
+      "title": "刚吃了碗牛肉面"
+    }
+  },
+  "message": "发送消息成功"
+}

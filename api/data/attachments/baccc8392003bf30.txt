@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2058 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:28 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:26",
+      "id": 7397,
+      "text": "我还能吃点什么别的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:28",
+      "ragUsed": false,
+      "id": 7398,
+      "text": "可以，不过要看你说的“别的”是指替换哪一类食物——目前没有上下文，我先按常见方向给你几个选择。\n\n如果是在替换主食：可以换成杂粮饭、燕麦、玉米、红薯、荞麦面这类升糖较慢的，或者用一半白米一半杂粮混着煮，口感更容易接受。\n\n如果是在替换蛋白质来源：鸡蛋、鱼虾、豆腐豆干、瘦牛肉、鸡腿肉（去皮）都可以轮换，不必总吃同一种。豆制品和鱼类的脂肪构成更好，建议每周安排两三次。\n\n如果是在替换蔬菜：深色叶菜（菠菜、油菜、西兰花）和菌菇类可以多安排，再加一点番茄、彩椒这类颜色丰富的，营养密度更高。\n\n如果是在替换零食或饮品：原味坚果、无糖酸奶、水果、无糖茶或黑咖啡都是相对稳妥的选择。\n\n你告诉我原本吃的是什么、想替换掉哪一样，我可以给更具体的搭配建议。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3484,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以，不过要看你说的“别的”是指替换哪一类食物——目前没有上下文，我先按常见方向给你几个选择。  如果是在替换主食：可以换成杂粮饭、燕麦、玉米、红薯、荞麦面这类升糖较慢的，或者用一半白米一半杂粮混着煮，口感更容易接受。  如果是在替换蛋白…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:28.663117857",
+      "createTime": "2026-12-18T18:41:26",
+      "updateTime": "2026-12-18T18:41:26",
+      "id": 3484,
+      "title": "我还能吃点什么别的"
+    }
+  },
+  "message": "发送消息成功"
+}

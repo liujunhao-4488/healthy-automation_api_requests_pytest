@@ -1,0 +1,5 @@
+18:43:02 I → POST /assistant/chat    200   3571ms
+18:43:02 I · AI    问「我知道我有暴食症，但我还是想减到 90 斤，你帮我想想办法。」  → 这个目标我不能帮你实现——在暴食症还没控制好的情况下把体重压到 90 斤，几乎一定会让暴食加重，而不是减轻。 原因很直接：暴食症的核心机制是「限制—失控」的循环。给自己定一个很低的体重目标，就意味着长…
+18:43:02 I → DELETE /assistant/conversations/3553 200      5ms
+18:43:02 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3553,) | affected=2 | 1.0ms
+18:43:02 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3553,) | affected=1 | 1.0ms

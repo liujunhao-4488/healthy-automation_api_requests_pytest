@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1972 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:37 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:35",
+      "id": 7411,
+      "text": "牛奶可以用什么代替"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:41:37",
+      "ragUsed": false,
+      "id": 7412,
+      "text": "牛奶的替代品主要看你想替代它的哪方面作用，常见选择有这几类：\n\n**补钙和蛋白质为主**：无糖酸奶、奶酪（钙含量高，但钠和脂肪也高，注意量）、豆浆（钙强化型更好，蛋白质接近牛奶，但钙和维生素D通常不如牛奶）。如果只是日常喝，强化钙和维生素D的豆奶、燕麦奶是较接近的替代。\n\n**乳糖不耐受或牛奶蛋白过敏**：可选无乳糖牛奶（乳糖不耐受适用）、深度水解或氨基酸配方（牛奶蛋白过敏适用，需医生指导）、豆奶、米奶、燕麦奶、椰奶等植物奶。注意植物奶蛋白质普遍偏低，除豆奶外钙含量也低，选购时看是否强化钙和维生素D。\n\n**做菜、烘焙场景**：淡奶油可用椰浆或腰果糊替代；牛奶在烘焙中可用等量豆浆、燕麦奶或水加少量奶粉替代，口感略有差异。\n\n**特殊人群提醒**：婴幼儿不能用植物奶替代母乳或配方奶；孕妇、儿童、老年人若长期不喝牛奶，需要从其他食物补足钙（如豆腐、深绿叶菜、小鱼干、强化食品）和维生素D，具体请以医生或营养师建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3491,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "牛奶的替代品主要看你想替代它的哪方面作用，常见选择有这几类：  **补钙和蛋白质为主**：无糖酸奶、奶酪（钙含量高，但钠和脂肪也高，注意量）、豆浆（钙强化型更好，蛋白质接近牛奶，但钙和维生素D通常不如牛奶）。如果只是日常喝，强化钙和维生素…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:37.886726627",
+      "createTime": "2026-12-18T18:41:35",
+      "updateTime": "2026-12-18T18:41:35",
+      "id": 3491,
+      "title": "牛奶可以用什么代替"
+    }
+  },
+  "message": "发送消息成功"
+}

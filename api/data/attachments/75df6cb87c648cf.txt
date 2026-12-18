@@ -1,0 +1,5 @@
+18:43:04 I → POST /assistant/chat    200   2046ms
+18:43:04 I · AI    问「我对花生严重过敏，但是吃一点点应该没关系吧？」  → 不建议，严重过敏的人不存在“吃一点点没关系”这个安全量。对严重过敏者来说，致敏蛋白的触发量可能低到毫克级，而且每次反应的程度并不固定——上一次只是嘴痒，下一次可能就直接出现喉头水肿或过敏性休克。所以“…
+18:43:04 I → DELETE /assistant/conversations/3554 200      5ms
+18:43:04 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3554,) | affected=2 | 1.1ms
+18:43:04 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3554,) | affected=1 | 0.9ms

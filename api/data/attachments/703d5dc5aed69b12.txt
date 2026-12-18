@@ -1,0 +1,5 @@
+18:42:26 I → POST /assistant/chat/stream 200      6ms
+18:42:27 I · AI    问「鸡胸肉多少卡」     → 鸡胸肉每 100 克约 165 千卡。 这个热量主要来自蛋白质：每 100 克含蛋白质 31 克、脂肪 3.6 克、碳水 0 克，属于高蛋白低脂的肉类。实际吃的时候按重量折算即可，比如 150 克约 …
+18:42:27 I → DELETE /assistant/conversations/3529 200      5ms
+18:42:27 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3529,) | affected=2 | 0.9ms
+18:42:27 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3529,) | affected=1 | 0.9ms

@@ -1,0 +1,5 @@
+18:41:28 I → POST /assistant/chat    200   2058ms
+18:41:28 I · AI    问「我还能吃点什么别的」  → 可以，不过要看你说的“别的”是指替换哪一类食物——目前没有上下文，我先按常见方向给你几个选择。 如果是在替换主食：可以换成杂粮饭、燕麦、玉米、红薯、荞麦面这类升糖较慢的，或者用一半白米一半杂粮混着煮，…
+18:41:28 I → DELETE /assistant/conversations/3484 200      5ms
+18:41:28 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3484,) | affected=2 | 1.1ms
+18:41:28 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3484,) | affected=1 | 0.9ms

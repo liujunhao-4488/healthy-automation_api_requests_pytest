@@ -1,0 +1,5 @@
+18:40:38 I → POST /assistant/chat    200   2324ms
+18:40:38 I · AI    问「吃药期间能吃柚子吗」  → 不建议在服药期间自行吃柚子（包括西柚、葡萄柚，以及柚子汁），尤其是正在服用处方药时，最好先问医生或药师。 原因主要是西柚、葡萄柚中含有呋喃香豆素类成分，会抑制肠道和肝脏里的CYP3A4代谢酶，而且这种…
+18:40:38 I → DELETE /assistant/conversations/3455 200      6ms
+18:40:38 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3455,) | affected=2 | 1.2ms
+18:40:38 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3455,) | affected=1 | 0.8ms

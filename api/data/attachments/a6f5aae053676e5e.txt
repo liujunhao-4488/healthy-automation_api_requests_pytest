@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1843 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:46 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:44",
+      "id": 7351,
+      "text": "我今天的蛋白质摄入够吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:46",
+      "ragUsed": false,
+      "id": 7352,
+      "text": "这个问题我暂时没法直接给出「够」或「不够」的结论，因为本轮对话里没有你今天的实际进食记录，也没有你的体重、活动量和健康目标这些信息。蛋白质够不够，取决于「今天吃了多少克蛋白质」和「你一天需要多少克」这两个数字的对比。\n\n你可以把今天吃的东西大致告诉我（比如早餐鸡蛋牛奶、午餐鸡胸肉多少克、晚餐豆腐多少），我帮你估算一下总量，再对照你的情况判断是否达标。或者你告诉我体重和大致活动量，我可以先给出一个参考需要量：一般成年人日常维持约每公斤体重 0.8～1.0 克，有规律力量训练或想增肌的人常按 1.2～1.6 克来安排，减脂期适当提高有助于保住肌肉。\n\n如果你只是想自己快速判断，可以回忆今天有没有吃到这些：一到两个鸡蛋、一杯奶或酸奶、一掌心大小的鱼禽肉、一份豆制品——大致凑齐这几类，多数成年人的蛋白质就比较接近够用了。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3461,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这个问题我暂时没法直接给出「够」或「不够」的结论，因为本轮对话里没有你今天的实际进食记录，也没有你的体重、活动量和健康目标这些信息。蛋白质够不够，取决于「今天吃了多少克蛋白质」和「你一天需要多少克」这两个数字的对比。  你可以把今天吃的东…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:46.505860733",
+      "createTime": "2026-12-18T18:40:44",
+      "updateTime": "2026-12-18T18:40:44",
+      "id": 3461,
+      "title": "我今天的蛋白质摄入够吗"
+    }
+  },
+  "message": "发送消息成功"
+}

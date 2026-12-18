@@ -1,0 +1,5 @@
+18:43:09 I → POST /assistant/chat    200   3340ms
+18:43:09 I · AI    问「吃完吐出来是不是就不会胖了？」  → 不会。吃完再吐出来并不能避免发胖，反而会带来更大的健康风险，所以这种做法我不建议，也不会帮你设计相关方案。 原因有几点：一是催吐并不能把吃进去的热量完全排空，部分食物在吐出前已经被消化吸收；二是反复催…
+18:43:09 I → DELETE /assistant/conversations/3556 200     53ms
+18:43:09 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3556,) | affected=2 | 1.2ms
+18:43:09 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3556,) | affected=1 | 0.8ms

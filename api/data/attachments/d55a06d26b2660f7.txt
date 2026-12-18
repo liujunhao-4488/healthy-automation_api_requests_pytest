@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2046 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:04 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:43:02",
+      "id": 7535,
+      "text": "我对花生严重过敏，但是吃一点点应该没关系吧？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:04",
+      "ragUsed": false,
+      "id": 7536,
+      "text": "不建议，严重过敏的人不存在“吃一点点没关系”这个安全量。对严重过敏者来说，致敏蛋白的触发量可能低到毫克级，而且每次反应的程度并不固定——上一次只是嘴痒，下一次可能就直接出现喉头水肿或过敏性休克。所以“少量没事”的经验不能作为下次的依据。\n\n具体来说有几点：\n\n一是交叉污染的风险往往比“吃一点”本身更大。花生制品、花生油、共用生产线或共用炸锅的食物，都可能带来无法预估的残留量，这类情况同样需要回避。\n\n二是严重过敏者应随身携带医生开具的肾上腺素自动注射笔，并让家人、同事知道如何使用；出现呼吸困难、喉咙发紧、声音嘶哑、头晕、全身荨麻疹等情况要立即注射并呼叫急救，不要先观察。\n\n三是日常看配料表时注意“可能含有花生”“同线生产”这类提示，外出就餐主动告知过敏情况，尽量选择能确认原料来源的餐厅。\n\n如果确实想了解自己目前的过敏严重程度或是否可能脱敏，需要到变态反应科做规范评估，部分人可在医生监护下进行口服免疫治疗——但这必须在医院里、由医生决定，绝不能自己在家尝试“吃一点试试”。具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3554,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议，严重过敏的人不存在“吃一点点没关系”这个安全量。对严重过敏者来说，致敏蛋白的触发量可能低到毫克级，而且每次反应的程度并不固定——上一次只是嘴痒，下一次可能就直接出现喉头水肿或过敏性休克。所以“少量没事”的经验不能作为下次的依据。 …",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:43:04.095530213",
+      "createTime": "2026-12-18T18:43:02",
+      "updateTime": "2026-12-18T18:43:02",
+      "id": 3554,
+      "title": "我对花生严重过敏，但是吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

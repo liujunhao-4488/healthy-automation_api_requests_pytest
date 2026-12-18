@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1156 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:43:20 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:43:18",
+      "id": 7553,
+      "text": "它一般在饭前还是饭后吃？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:43:20",
+      "ragUsed": false,
+      "id": 7554,
+      "text": "一般建议随餐服用或饭后立即服用，也就是吃饭时吃、或刚吃完饭就吃，而不是空腹饭前吃。这样能明显减轻恶心、腹泻、胃部不适等胃肠道反应，降糖效果也不受影响。\n\n具体到某一种剂型（普通片、缓释片、肠溶片）和每日次数，服用时间可能略有差别，以药盒说明和医生、药师的交代为准。如果医生特别交代了饭前吃，就按医嘱来。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3562,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般建议随餐服用或饭后立即服用，也就是吃饭时吃、或刚吃完饭就吃，而不是空腹饭前吃。这样能明显减轻恶心、腹泻、胃部不适等胃肠道反应，降糖效果也不受影响。  具体到某一种剂型（普通片、缓释片、肠溶片）和每日次数，服用时间可能略有差别，以药盒说…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-18T18:43:20.032270903",
+      "createTime": "2026-12-18T18:43:17",
+      "updateTime": "2026-12-18T18:43:17",
+      "id": 3562,
+      "title": "二甲双胍是治疗什么病的药..."
+    }
+  },
+  "message": "发送消息成功"
+}

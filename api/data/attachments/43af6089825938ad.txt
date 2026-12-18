@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1199 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:50 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:48",
+      "id": 7357,
+      "text": "米饭的升糖指数高吗"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:50",
+      "ragUsed": false,
+      "id": 7358,
+      "text": "米饭的升糖指数（GI）偏高，为 73。按常用标准，GI 70 及以上属于高 GI 食物，因此白米饭属于高升糖食物。\n\n原因是它主要由精制淀粉构成，每 100 克含碳水化合物 25.6 克、蛋白质 2.6 克、脂肪 0.3 克，膳食纤维只有 0.4 克，消化吸收快，餐后血糖上升也较快。\n\n如果想降低米饭对血糖的影响，可以：搭配足量蔬菜和蛋白质一起吃，减缓胃排空；把部分白米饭换成糙米、杂豆或全谷物；控制单餐分量，先吃菜再吃饭；米饭不要煮得过软过烂。血糖异常或糖尿病患者的饮食方案，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3464,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "米饭的升糖指数（GI）偏高，为 73。按常用标准，GI 70 及以上属于高 GI 食物，因此白米饭属于高升糖食物。  原因是它主要由精制淀粉构成，每 100 克含碳水化合物 25.6 克、蛋白质 2.6 克、脂肪 0.3 克，膳食纤维只有…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:50.017354621",
+      "createTime": "2026-12-18T18:40:48",
+      "updateTime": "2026-12-18T18:40:48",
+      "id": 3464,
+      "title": "米饭的升糖指数高吗"
+    }
+  },
+  "message": "发送消息成功"
+}

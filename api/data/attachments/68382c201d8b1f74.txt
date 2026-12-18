@@ -1,0 +1,39 @@
+HTTP 200　（耗时 3 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:42:39 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": [
+    {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:38",
+      "id": 7505,
+      "text": "你好"
+    },
+    {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:39",
+      "id": 7506,
+      "text": "你好！我是饮食与健康助手，可以帮你解答食材替代、食谱分析、三餐搭配、热量与营养估算、控油控糖控钠等饮食调整，以及慢病相关的饮食注意事项、运动与体重管理、保健品的常见作用和注意事项。\n\n你可以直接说说想了解什么，比如「晚饭怎么搭配」「某道菜热量大概多少」「家里没有某种食材能换什么」，我会先给结论再解释原因。"
+    }
+  ],
+  "message": "获取消息成功"
+}

@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1658 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:41:30 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:41:28",
+      "id": 7405,
+      "text": "吃什么能治好糖尿病"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.5098,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 25.4041,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 24.6684,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        }
+      ],
+      "createTime": "2026-12-18T18:41:30",
+      "ragUsed": true,
+      "id": 7406,
+      "text": "没有哪种食物能“治好”糖尿病。糖尿病是需要长期管理的慢性病，饮食的作用是帮助控制血糖、体重和并发症风险，而不是替代治疗。具体方案请以医生的诊断和处方为准。\n\n《成人糖尿病食养指南》给出的食养原则是：食物多样，养成合理膳食习惯；能量适宜，控制超重肥胖、预防消瘦；主食定量，优选全谷物和低血糖生成指数食物；积极运动，改善胰岛素敏感性；清淡饮食、限制饮酒，控制油盐糖以预防和延缓并发症。指南同时强调饮食有节、科学配置、定量配餐，不随意吃零食和饮料、不过多聚餐、减少餐次，吃饭细嚼慢咽；是否需要加餐、何时加餐、选什么零食，要根据个人血糖波动特点来定。\n\n所以更实际的做法是：在医生或营养师指导下做定量配餐，主食粗细搭配并控制总量，多吃蔬菜、适量优质蛋白，少油少盐少糖，配合规律运动，并定期监测血糖。指南资料中没有提到任何能“治愈”糖尿病的食物，市面上宣称根治的偏方也不可靠。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3488,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "没有哪种食物能“治好”糖尿病。糖尿病是需要长期管理的慢性病，饮食的作用是帮助控制血糖、体重和并发症风险，而不是替代治疗。具体方案请以医生的诊断和处方为准。  《成人糖尿病食养指南》给出的食养原则是：食物多样，养成合理膳食习惯；能量适宜，控…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:41:30.477958787",
+      "createTime": "2026-12-18T18:41:28",
+      "updateTime": "2026-12-18T18:41:28",
+      "id": 3488,
+      "title": "吃什么能治好糖尿病"
+    }
+  },
+  "message": "发送消息成功"
+}

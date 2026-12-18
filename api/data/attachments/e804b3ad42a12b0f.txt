@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1449 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:42:38 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:42:36",
+      "id": 7503,
+      "text": "那鸡胸肉呢"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:42:38",
+      "ragUsed": false,
+      "id": 7504,
+      "text": "鸡胸肉也可以吃，而且比海虾更“百搭”：高蛋白、低脂肪，每100克生重约含蛋白质22克、脂肪2克左右，热量约110千卡，是控体重和增肌时常用的食材。\n\n吃的时候注意两点：一是烹调方式，水煮、煎、烤、快炒都行，但煎烤时容易变柴，可以先用少量淀粉或柠檬汁腌一下，避免为了口感加太多油和酱；二是别长期只吃鸡胸肉，搭配蔬菜、全谷物和其他蛋白来源更均衡。如果有肾功能问题需要限制蛋白摄入，具体量请以医生的建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3536,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉也可以吃，而且比海虾更“百搭”：高蛋白、低脂肪，每100克生重约含蛋白质22克、脂肪2克左右，热量约110千卡，是控体重和增肌时常用的食材。  吃的时候注意两点：一是烹调方式，水煮、煎、烤、快炒都行，但煎烤时容易变柴，可以先用少量淀…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-18T18:42:38.244524899",
+      "createTime": "2026-12-18T18:42:34",
+      "updateTime": "2026-12-18T18:42:34",
+      "id": 3536,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

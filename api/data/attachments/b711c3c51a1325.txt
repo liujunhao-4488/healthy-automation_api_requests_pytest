@@ -1,0 +1,1 @@
+18:43:53 I → GET  /ingredient/search 400      3ms  {"timestamp":"2026-12-19 02:43:53","status":400,"error":"Bad Request","path":"/api/ingredient/search"}

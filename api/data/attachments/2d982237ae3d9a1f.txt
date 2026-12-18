@@ -1,0 +1,5 @@
+18:41:18 I → POST /assistant/chat    200   3948ms
+18:41:18 I · AI    问「早餐吃什么比较抗饿」  → 早餐想抗饿，核心是**蛋白质 + 膳食纤维 + 适量优质脂肪，少精制糖和精白主食**。这三样搭配起来，胃排空慢、血糖上升平稳，饱腹感能撑到中午。 具体可以这样搭： - **蛋白质打底**：鸡蛋（水煮、…
+18:41:18 I → DELETE /assistant/conversations/3479 200      5ms
+18:41:18 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3479,) | affected=2 | 0.9ms
+18:41:18 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3479,) | affected=1 | 0.7ms

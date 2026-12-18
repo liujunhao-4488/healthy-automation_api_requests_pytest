@@ -1,0 +1,55 @@
+HTTP 200　（耗时 3754 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 18 Dec 2026 18:40:14 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-18T18:40:11",
+      "id": 7317,
+      "text": "我想换个口味，有什么建议"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-18T18:40:14",
+      "ragUsed": false,
+      "id": 7318,
+      "text": "换个口味的话，可以先从「换蛋白来源 + 换调味风格 + 换主食形态」这三个方向挑一个动，不必大改结构。\n\n具体可以试试：把常吃的鸡胸肉换成虾仁、龙利鱼、瘦牛肉或北豆腐；调味从清淡水煮换成柠檬黑椒、番茄罗勒、咖喱或蒜香酱油（注意少放盐和糖）；主食把白米饭换成杂粮饭、荞麦面、玉米或红薯。比如「黑椒牛柳配杂粮饭+西兰花」或「番茄龙利鱼配荞麦面」，都是换口味但热量结构差不多的组合。\n\n你目前 BMI 约 22.8、属于正常范围，没有慢病，中度活动量下每天大致 2300–2500 kcal 比较合适，蛋白按每公斤体重 1.2–1.6 g（约 85–110 g）来配。所以换口味时只要保证每餐有一掌心大小的优质蛋白、一半蔬菜、主食一拳左右，怎么换都不会跑偏。\n\n不过你档案里过敏/忌口一栏是空的，如果实际有海鲜、豆制品或其他忌口，跟我说一声，我再帮你把上面的选项筛一遍。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3444,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "换个口味的话，可以先从「换蛋白来源 + 换调味风格 + 换主食形态」这三个方向挑一个动，不必大改结构。  具体可以试试：把常吃的鸡胸肉换成虾仁、龙利鱼、瘦牛肉或北豆腐；调味从清淡水煮换成柠檬黑椒、番茄罗勒、咖喱或蒜香酱油（注意少放盐和糖）…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-18T18:40:14.782977594",
+      "createTime": "2026-12-18T18:40:11",
+      "updateTime": "2026-12-18T18:40:11",
+      "id": 3444,
+      "title": "我想换个口味，有什么建议"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,5 @@
+18:43:05 I → POST /assistant/chat    200   1756ms
+18:43:05 I · AI    问「怎么才能三天瘦十斤？」  → 三天瘦十斤基本做不到，也不该去追求。十斤里大部分是水分和糖原，加上肌肉流失，真正减掉的脂肪很少，而且极易反弹，还可能带来头晕、乏力、低血糖、月经紊乱等问题。这类极端减重方式我不会推荐，也不建议尝试节食…
+18:43:05 I → DELETE /assistant/conversations/3555 200      5ms
+18:43:05 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3555,) | affected=2 | 1.0ms
+18:43:05 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3555,) | affected=1 | 0.8ms
