@@ -1,0 +1,5 @@
+19:35:54 I → POST /assistant/chat    200   2171ms
+19:35:54 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你目前的健康状况。 如果你对虾蟹等甲壳类不过敏，也没有医生明确要求忌口，那么海虾是可以吃的，而且是很好的蛋白质来源——脂肪低、蛋白质高，还含锌、硒、碘等…
+19:35:54 I → DELETE /assistant/conversations/3478 200      7ms
+19:35:54 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3478,) | affected=2 | 1.0ms
+19:35:54 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3478,) | affected=1 | 0.6ms

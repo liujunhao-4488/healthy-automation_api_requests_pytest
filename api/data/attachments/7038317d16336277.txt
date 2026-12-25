@@ -1,0 +1,5 @@
+19:35:15 I → POST /assistant/chat    200   1767ms
+19:35:15 I · AI    问「帮我翻译一下这个营养成分表」  → 可以帮你翻译，不过你这条消息里没有附上营养成分表的内容，我这边看不到具体数据，没法翻译。 请把表格里的项目名称和数值发给我，比如每100克或每份的能量、蛋白质、脂肪、碳水化合物、钠等，我会逐项译成中文…
+19:35:15 I → DELETE /assistant/conversations/3452 200      6ms
+19:35:15 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3452,) | affected=2 | 2.0ms
+19:35:15 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3452,) | affected=1 | 0.9ms

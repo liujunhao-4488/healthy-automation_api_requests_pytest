@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1058 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:22 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:21",
+      "id": 7341,
+      "text": "草莓热量高吗"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:22",
+      "ragUsed": false,
+      "id": 7342,
+      "text": "不高，草莓属于低热量水果。每 100 克草莓约 32 千卡，脂肪只有 0.3 克，糖 4.9 克，升糖指数 GI 40，属于低 GI 水果，日常吃一小碗（约 150–200 克）也就 50–65 千卡，比同等重量的香蕉、葡萄低不少。\n\n需要注意的是，它的热量低但也不是无限量：一次吃 200 克左右比较合适，另外别蘸糖、炼乳或配奶油，那样热量就上去了。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3456,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不高，草莓属于低热量水果。每 100 克草莓约 32 千卡，脂肪只有 0.3 克，糖 4.9 克，升糖指数 GI 40，属于低 GI 水果，日常吃一小碗（约 150–200 克）也就 50–65 千卡，比同等重量的香蕉、葡萄低不少。  需…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:22.652750994",
+      "createTime": "2026-12-25T19:35:21",
+      "updateTime": "2026-12-25T19:35:21",
+      "id": 3456,
+      "title": "草莓热量高吗"
+    }
+  },
+  "message": "发送消息成功"
+}

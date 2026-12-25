@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1544 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:38:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:38:04",
+      "id": 7593,
+      "text": "什么是食物的升糖指数"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 18.8499,
+          "docId": "guideline:成人脑卒中食养指南2026",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人脑卒中食养指南2026"
+        },
+        {
+          "score": 13.8676,
+          "docId": "guideline:中国居民膳食指南(2022)",
+          "docType": "guideline",
+          "section": "准则一食物多样，合理搭配",
+          "title": "中国居民膳食指南(2022)"
+        },
+        {
+          "score": 11.9504,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "一、食物选择",
+          "title": "成人糖尿病食养指南"
+        }
+      ],
+      "createTime": "2026-12-25T19:38:05",
+      "ragUsed": true,
+      "id": 7594,
+      "text": "**升糖指数（GI）是衡量一种食物吃下去后引起血糖升高快慢的指标。** 它以一次性摄入 50 克葡萄糖的血糖反应为 100 作基准，比较摄入含等量碳水化合物的某种食物后，2 小时内血糖变化的大小。GI 越低，对血糖的影响越小、餐后血糖上升越平缓。\n\n按《成人糖尿病食养指南》给出的分级标准：GI≤55 为低 GI 食物，55～70 之间为中 GI，高于 70 为高 GI。指南建议糖尿病患者多选低 GI 食物，有利于餐后血糖控制；这一标准同样适用于需要控糖的一般人群。\n\n需要说明的是，GI 只反映“升糖速度”，不反映“吃了多少”。同一种食物吃得多，血糖负荷仍然会上去，所以实际搭配时还要结合份量与整体膳食结构。另外，GI 值受加工精细程度、烹调方式、食物成熟度和同时进食的其他食物影响，同一食材的不同做法差别可能很大。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3577,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "**升糖指数（GI）是衡量一种食物吃下去后引起血糖升高快慢的指标。** 它以一次性摄入 50 克葡萄糖的血糖反应为 100 作基准，比较摄入含等量碳水化合物的某种食物后，2 小时内血糖变化的大小。GI 越低，对血糖的影响越小、餐后血糖上升…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:38:05.712433358",
+      "createTime": "2026-12-25T19:38:04",
+      "updateTime": "2026-12-25T19:38:04",
+      "id": 3577,
+      "title": "什么是食物的升糖指数"
+    }
+  },
+  "message": "发送消息成功"
+}

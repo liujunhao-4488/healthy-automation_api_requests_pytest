@@ -1,0 +1,8 @@
+19:37:02 I → POST /assistant/chat    200   1587ms
+19:37:02 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看你的具体情况，目前还无法直接给出“能”或“不能”的答案。 如果你对虾、蟹等甲壳类海鲜没有过敏史，也没有痛风急性发作、严重肾功能不全等需要限制高嘌呤或高蛋白摄入的情况，那么海虾是可以…
+19:37:03 I → POST /assistant/chat    200   1230ms
+19:37:03 I · AI    问「那鸡胸肉呢」       → 鸡胸肉一般是可以吃的，而且相比海虾，它在嘌呤方面的限制更少：鸡胸肉属于中等嘌呤食物，痛风缓解期适量吃通常没问题，急性期仍建议少吃。 从营养上看，鸡胸肉是典型的高蛋白低脂食材，每100克大约含蛋白质20…
+19:37:03 I → GET  /assistant/conversations/3536/messages 200      4ms
+19:37:03 I → DELETE /assistant/conversations/3536 200      8ms
+19:37:03 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3536,) | affected=4 | 1.0ms
+19:37:03 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3536,) | affected=1 | 268.0ms

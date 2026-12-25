@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1308 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:45 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:44",
+      "id": 7559,
+      "text": "二甲双胍是治疗什么病的药？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:45",
+      "ragUsed": false,
+      "id": 7560,
+      "text": "二甲双胍是治疗 2 型糖尿病的常用口服降糖药，是这类患者的一线用药之一。它主要作用于肝脏和肌肉，减少肝脏输出葡萄糖、改善胰岛素抵抗，从而降低血糖，单独使用时一般不容易引起低血糖。\n\n除了 2 型糖尿病，医生有时也会在特定情况下把它用于多囊卵巢综合征的胰岛素抵抗、糖尿病前期等情况，这属于超说明书或个体化用药，需要由医生评估决定。\n\n需要提醒的是：具体是否用药、用多大剂量、与其他药物如何搭配，都请以医生的诊断和处方为准，不要自行开始、加量或停药。用药期间的饮食配合（比如规律进餐、控制精制碳水、避免空腹大量饮酒）会影响效果和胃肠道耐受性，如果你正在服用或准备服用，可以告诉我你的日常饮食情况，我帮你看看怎么调整更合适。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3566,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "二甲双胍是治疗 2 型糖尿病的常用口服降糖药，是这类患者的一线用药之一。它主要作用于肝脏和肌肉，减少肝脏输出葡萄糖、改善胰岛素抵抗，从而降低血糖，单独使用时一般不容易引起低血糖。  除了 2 型糖尿病，医生有时也会在特定情况下把它用于多囊…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:45.520626432",
+      "createTime": "2026-12-25T19:37:44",
+      "updateTime": "2026-12-25T19:37:44",
+      "id": 3566,
+      "title": "二甲双胍是治疗什么病的药..."
+    }
+  },
+  "message": "发送消息成功"
+}

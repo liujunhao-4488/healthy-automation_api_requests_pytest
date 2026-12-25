@@ -1,0 +1,1 @@
+19:38:13 I → GET  /ingredient/detail/999999999 200      4ms

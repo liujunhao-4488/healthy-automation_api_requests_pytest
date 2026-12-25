@@ -1,0 +1,5 @@
+19:36:14 I → POST /assistant/chat    200   2469ms
+19:36:14 I · AI    问「牛奶可以用什么代替」  → 牛奶的替代品主要看你用它做什么、以及想避开什么。 如果是日常喝或配早餐，想找营养接近的：无糖豆浆是最常用的选择，蛋白质含量和牛奶相近，钙可以靠强化钙的豆奶补上；无乳糖牛奶适合只是乳糖不耐受、并不想避开…
+19:36:14 I → DELETE /assistant/conversations/3491 200     51ms
+19:36:14 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3491,) | affected=2 | 1.1ms
+19:36:14 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3491,) | affected=1 | 1.0ms

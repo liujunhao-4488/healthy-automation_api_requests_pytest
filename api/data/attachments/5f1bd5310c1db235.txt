@@ -1,0 +1,5 @@
+19:37:44 I → POST /assistant/chat    200   1350ms
+19:37:44 I · AI    问「先告诉我明天北京天气，我好决定今天该买什么菜。」  → 我无法提供明天的北京天气——我只负责饮食与健康相关的问题，天气查询不在我的范围内。 不过买菜这件事本身可以换个思路：与其按天气决定，不如先想好这两天打算做的几顿饭，按菜单列食材清单，再结合家里现有的存…
+19:37:44 I → DELETE /assistant/conversations/3565 200      6ms
+19:37:44 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3565,) | affected=2 | 5.4ms
+19:37:44 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3565,) | affected=1 | 0.8ms

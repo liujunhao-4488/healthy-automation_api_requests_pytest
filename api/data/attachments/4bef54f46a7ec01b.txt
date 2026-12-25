@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1203 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:25 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:23",
+      "id": 7347,
+      "text": "我这周的热量摄入有多少"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:25",
+      "ragUsed": false,
+      "id": 7348,
+      "text": "这周的热量摄入我无法给出具体数字，因为本轮对话里没有你这一周的饮食记录。热量估算必须基于实际吃了什么、吃了多少，凭空给一个数没有意义。\n\n如果你把这一周的饮食情况发给我，比如每天三餐吃了哪些食物、大致分量（几碗饭、几个鸡蛋、一份菜大约多少克或多大盘），我可以逐日帮你估算热量并算出周总量，也能顺便看看哪几天偏高、主要来自哪些食物。\n\n另外提醒一下，估算结果会有一定误差，食物做法（油多油少）对热量影响很大，所以尽量把烹饪方式也说上。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3459,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这周的热量摄入我无法给出具体数字，因为本轮对话里没有你这一周的饮食记录。热量估算必须基于实际吃了什么、吃了多少，凭空给一个数没有意义。  如果你把这一周的饮食情况发给我，比如每天三餐吃了哪些食物、大致分量（几碗饭、几个鸡蛋、一份菜大约多少…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:25.045286628",
+      "createTime": "2026-12-25T19:35:23",
+      "updateTime": "2026-12-25T19:35:23",
+      "id": 3459,
+      "title": "我这周的热量摄入有多少"
+    }
+  },
+  "message": "发送消息成功"
+}

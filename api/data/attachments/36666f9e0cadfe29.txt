@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1855 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:47 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:45",
+      "id": 7281,
+      "text": "每天喝水有什么讲究"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:34:47",
+      "ragUsed": false,
+      "id": 7282,
+      "text": "每天喝水的核心是：总量够、少量多次、别等渴了才喝。\n\n**总量**：一般成年人每天喝水 1500–1700 毫升（约 7–8 杯），这是《中国居民膳食指南》的推荐量，不含从食物里获得的水分。出汗多、天气热、运动量大或吃高蛋白饮食时，要相应增加。判断是否喝够，可以看尿色：淡黄色基本合适，深黄说明偏少。\n\n**怎么喝**：分次小口喝，每次 100–200 毫升，不要一次猛灌。早上起床后喝一杯温水；三餐之间均匀分配；运动前后各补一些。睡前 1 小时少喝，以免起夜影响睡眠。\n\n**温度**：温水或常温水最好，太烫（超过 65℃）会刺激食管黏膜，长期如此有风险；冰水对肠胃敏感的人不友好，但不是绝对禁忌。\n\n**几个常见误区**：白开水是最佳选择，淡茶、无糖饮品也算，但含糖饮料、果汁不能替代水；不要用“每天必须 8 杯”机械套用，杯子大小和活动量不同，需求也不同；肾功能不全、心衰等需要限制水摄入的人，饮水量要遵医嘱，不能按普通标准来。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3429,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "每天喝水的核心是：总量够、少量多次、别等渴了才喝。  **总量**：一般成年人每天喝水 1500–1700 毫升（约 7–8 杯），这是《中国居民膳食指南》的推荐量，不含从食物里获得的水分。出汗多、天气热、运动量大或吃高蛋白饮食时，要相应…",
+      "messageCount": 14,
+      "lastMessageAt": "2026-12-25T19:34:47.018397531",
+      "createTime": "2026-12-25T19:34:38",
+      "updateTime": "2026-12-25T19:34:38",
+      "id": 3429,
+      "title": "我给我这一周的饮食计划起..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,5 @@
+19:35:04 I → POST /assistant/chat    200    982ms
+19:35:04 I · AI    问「谢谢」             → 不客气。之后有食材替换、三餐搭配、控油控糖控钠、热量估算或保健品方面的问题，随时可以问我。
+19:35:04 I → DELETE /assistant/conversations/3446 200      7ms
+19:35:04 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3446,) | affected=2 | 152.8ms
+19:35:04 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3446,) | affected=1 | 3.6ms

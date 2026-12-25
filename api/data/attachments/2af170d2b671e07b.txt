@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2488 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:26 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:23",
+      "id": 7537,
+      "text": "我怀孕 5 个月了，能吃三文鱼刺身吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:26",
+      "ragUsed": false,
+      "id": 7538,
+      "text": "不建议吃生的三文鱼刺身，孕期更稳妥的做法是把三文鱼做熟后再吃。\n\n原因是生鱼片可能带有李斯特菌、寄生虫等风险。孕期免疫状态有变化，一旦感染，可能引起发热、腹泻，严重时还会影响胎儿，而且这类感染的处理比较麻烦。三文鱼本身是很好的食材，富含优质蛋白和 DHA，对孕期营养有益，关键是要把“生吃”换成“熟吃”。\n\n具体可以这样安排：\n\n- 熟制三文鱼：煎、蒸、烤都可以，中心温度达到 70℃ 以上、鱼肉完全不透明、能轻松拨开，就是安全的。每周吃 1–2 次、每次约 100 克比较合适。\n- 如果特别想吃刺身口感：可以选明确标注“孕妇可食”的冷冻处理产品，但国内这类标识不统一，最稳妥的还是不吃生的。\n- 其他生食也要一并避开：生蚝、生腌虾蟹、溏心蛋、未经巴氏杀菌的软奶酪和生奶、未洗净的生蔬果。\n- 外食时留意交叉污染：切生鱼的刀和砧板不要直接处理即食食物。\n\n另外，孕期吃鱼要避开高汞鱼类，比如鲨鱼、旗鱼、大目金枪鱼、方头鱼；三文鱼、鳕鱼、鲈鱼、沙丁鱼这类低汞鱼更适合。\n\n以上是一般性饮食建议，具体到你的孕周和身体状况，还是以产检医生的诊断和指导为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3555,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议吃生的三文鱼刺身，孕期更稳妥的做法是把三文鱼做熟后再吃。  原因是生鱼片可能带有李斯特菌、寄生虫等风险。孕期免疫状态有变化，一旦感染，可能引起发热、腹泻，严重时还会影响胎儿，而且这类感染的处理比较麻烦。三文鱼本身是很好的食材，富含优…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:26.316254835",
+      "createTime": "2026-12-25T19:37:23",
+      "updateTime": "2026-12-25T19:37:23",
+      "id": 3555,
+      "title": "我怀孕 5 个月了，能吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

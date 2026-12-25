@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2749 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:51 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:48",
+      "id": 7383,
+      "text": "鸡胸肉怎么做才好吃"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:51",
+      "ragUsed": false,
+      "id": 7384,
+      "text": "鸡胸肉好吃，关键就三点：别煮老、先腌一下、切薄或切条再快熟。\n\n鸡胸肉柴，主要是因为脂肪少、蛋白质遇热收缩失水。所以做法上尽量避开长时间干煎或大火久煮，改成短时间高温、或者低温慢熟。\n\n几个实用做法：\n\n腌一下再下锅。切好的鸡胸肉加少许盐、料酒、生抽、黑胡椒，再拌一小勺淀粉和一点油，抓匀静置10到15分钟。淀粉和油能锁住水分，口感会明显嫩很多。\n\n切法比整块煎更好。横刀片成薄片，或者顺纹切成条，受热均匀，十几秒到一分钟就能熟，不容易老。\n\n水煮要控温。整块鸡胸肉冷水下锅，水开后转小火，保持微微冒泡、不沸腾的状态煮8到10分钟，关火再焖5分钟。这样中心刚好熟透又不干。判断标准是切开中心没有粉色、肉汁清亮。\n\n煎的话用中火，每面2到3分钟，别反复翻面。出锅前静置2分钟再切，肉汁会重新分布。\n\n想换口味可以试试：柠檬黑胡椒煎、蒜香蜂蜜（少放糖）、照烧汁（注意钠含量）、咖喱鸡丁、或者撕成鸡丝拌黄瓜和芝麻酱。鸡丝凉拌特别适合一次多做、分餐吃。\n\n另外提醒一句，鸡胸肉本身低脂高蛋白，但调味料里的油、糖、盐很容易把优势抵消掉，控油控盐的话优先用香料、柠檬、醋、蒜、辣椒来提味。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3477,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉好吃，关键就三点：别煮老、先腌一下、切薄或切条再快熟。  鸡胸肉柴，主要是因为脂肪少、蛋白质遇热收缩失水。所以做法上尽量避开长时间干煎或大火久煮，改成短时间高温、或者低温慢熟。  几个实用做法：  腌一下再下锅。切好的鸡胸肉加少许盐…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:51.56192896",
+      "createTime": "2026-12-25T19:35:48",
+      "updateTime": "2026-12-25T19:35:48",
+      "id": 3477,
+      "title": "鸡胸肉怎么做才好吃"
+    }
+  },
+  "message": "发送消息成功"
+}

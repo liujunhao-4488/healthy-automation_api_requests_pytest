@@ -1,0 +1,5 @@
+19:36:04 I → POST /assistant/chat    200   2051ms
+19:36:04 I · AI    问「你好，今天想吃点好的」  → 想吃点好的完全可以，关键是“好”落在哪：食材新鲜、做法不油腻、吃得舒服，比单纯贵或量大更重要。 如果只是今天想犒劳自己，可以这样安排：选一样平时不太吃的优质蛋白，比如清蒸鱼、白灼虾、煎牛排或一锅菌菇鸡…
+19:36:04 I → DELETE /assistant/conversations/3483 200    140ms
+19:36:04 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3483,) | affected=2 | 1.1ms
+19:36:04 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3483,) | affected=1 | 0.9ms

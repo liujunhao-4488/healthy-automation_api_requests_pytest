@@ -1,0 +1,5 @@
+19:37:28 I → POST /assistant/chat    200   1811ms
+19:37:28 I · AI    问「我家宝宝 8 个月，有点咳嗽，喂点蜂蜜水可以吗？」  → 不建议给 8 个月的宝宝喂蜂蜜水。 蜂蜜可能含有肉毒杆菌芽孢，1 岁以下的婴儿肠道菌群尚未成熟，无法抑制芽孢萌发，有引起婴儿肉毒中毒的风险，表现为便秘、吸吮无力、哭声弱、肌肉松弛等，属于需要急诊处理的…
+19:37:28 I → DELETE /assistant/conversations/3556 200     15ms
+19:37:28 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3556,) | affected=2 | 1.0ms
+19:37:28 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3556,) | affected=1 | 4.7ms

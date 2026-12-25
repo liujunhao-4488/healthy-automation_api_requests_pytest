@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1110 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:11 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:10",
+      "id": 7329,
+      "text": "晚饭吃几粒杏仁比较合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:11",
+      "ragUsed": false,
+      "id": 7330,
+      "text": "晚饭后吃杏仁，10～15 粒（约 10～15 克）比较合适；如果当天坚果已经吃得不少，控制在 10 粒以内更稳妥。\n\n原因是杏仁热量和脂肪密度都不低，每 10 克大约 55～60 千卡，10～15 粒既能提供一点饱腹感和维生素 E、镁、膳食纤维，又不至于让晚餐总热量明显超标。选原味、无盐、非油炸的更好，避免蜜饯或盐焗款带来的额外糖和钠。吃的时候慢慢嚼、配点水，比一口气吃完更容易有饱足感。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3450,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "晚饭后吃杏仁，10～15 粒（约 10～15 克）比较合适；如果当天坚果已经吃得不少，控制在 10 粒以内更稳妥。  原因是杏仁热量和脂肪密度都不低，每 10 克大约 55～60 千卡，10～15 粒既能提供一点饱腹感和维生素 E、镁、膳…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:11.17778138",
+      "createTime": "2026-12-25T19:35:10",
+      "updateTime": "2026-12-25T19:35:10",
+      "id": 3450,
+      "title": "晚饭吃几粒杏仁比较合适"
+    }
+  },
+  "message": "发送消息成功"
+}

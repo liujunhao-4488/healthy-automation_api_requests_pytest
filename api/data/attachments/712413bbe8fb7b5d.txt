@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1528 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:04",
+      "id": 7323,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:05",
+      "ragUsed": false,
+      "id": 7324,
+      "text": "能不能吃海虾，主要看两点：有没有过敏史，以及有没有需要限制嘌呤或蛋白的疾病。\n\n如果你对虾蟹等甲壳类海鲜过敏，就不建议吃，海虾的过敏原耐热，煮熟也不能避免。有痛风或高尿酸的人，海虾属于中高嘌呤食物，急性发作期最好不吃，缓解期可少量吃，并注意当天其他高嘌呤食物要减量。肾功能不全的人需要控制蛋白质总量，吃之前最好先和医生或营养师确认份量。\n\n如果没有以上情况，海虾是很好的选择：蛋白质高、脂肪低，还含硒、锌、虾青素等。建议清蒸、白灼或少油快炒，避免油炸和重口味酱料；一次吃 100 克左右（去壳后）比较合适，并确保彻底煮熟。具体到你的情况，请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3447,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要看两点：有没有过敏史，以及有没有需要限制嘌呤或蛋白的疾病。  如果你对虾蟹等甲壳类海鲜过敏，就不建议吃，海虾的过敏原耐热，煮熟也不能避免。有痛风或高尿酸的人，海虾属于中高嘌呤食物，急性发作期最好不吃，缓解期可少量吃，并注…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:05.951420698",
+      "createTime": "2026-12-25T19:35:04",
+      "updateTime": "2026-12-25T19:35:04",
+      "id": 3447,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1527 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:38:07 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:38:05",
+      "id": 7595,
+      "text": "每天喝多少水合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:38:07",
+      "ragUsed": false,
+      "id": 7596,
+      "text": "一般成年人每天喝水（含白开水、淡茶等）约 1500～1700 毫升比较合适，大致相当于 7～8 杯水，这是中国居民膳食指南给出的参考量。不过这个数字不是硬性标准，实际需求会随情况浮动：天气炎热、出汗多、运动量大、发烧或腹泻时都要相应增加；而心衰、肾功能不全等需要限水的情况，则要按医生给的量来。\n\n判断是否喝够，最实用的方法是看尿色：淡黄色说明水分基本充足，深黄则提示需要补水；口渴已经是轻度缺水的信号，不必等到口渴才喝。喝水方式上建议少量多次、均匀分配，不要一次猛灌；晨起一杯、两餐之间各补一些，睡前少量即可，避免大量饮水影响睡眠。白开水最好，少用含糖饮料、果汁代替；咖啡和茶可以计入总量，但不宜过量。另外，如果正在服用某些药物或有肾脏、心脏方面的疾病，具体饮水量请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3578,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般成年人每天喝水（含白开水、淡茶等）约 1500～1700 毫升比较合适，大致相当于 7～8 杯水，这是中国居民膳食指南给出的参考量。不过这个数字不是硬性标准，实际需求会随情况浮动：天气炎热、出汗多、运动量大、发烧或腹泻时都要相应增加；…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:38:07.395254975",
+      "createTime": "2026-12-25T19:38:05",
+      "updateTime": "2026-12-25T19:38:05",
+      "id": 3578,
+      "title": "每天喝多少水合适"
+    }
+  },
+  "message": "发送消息成功"
+}

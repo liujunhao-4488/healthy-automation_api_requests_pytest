@@ -1,0 +1,5 @@
+19:35:05 I → POST /assistant/chat    200   1528ms
+19:35:05 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看两点：有没有过敏史，以及有没有需要限制嘌呤或蛋白的疾病。 如果你对虾蟹等甲壳类海鲜过敏，就不建议吃，海虾的过敏原耐热，煮熟也不能避免。有痛风或高尿酸的人，海虾属于中高嘌呤食物，急性…
+19:35:05 I → DELETE /assistant/conversations/3447 200      7ms
+19:35:05 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3447,) | affected=2 | 1.4ms
+19:35:05 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3447,) | affected=1 | 0.8ms

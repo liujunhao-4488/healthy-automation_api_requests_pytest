@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2519 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:19 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:17",
+      "id": 7337,
+      "text": "我妈妈的饮食建议是少吃油"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:19",
+      "ragUsed": false,
+      "id": 7338,
+      "text": "「少吃油」这个方向本身没错，但要落地得具体，才不至于要么吃得太清淡难坚持，要么不知不觉油还是超了。一般建议成年人每天烹调油控制在 25～30 克（大约 2～3 瓷勺），做法上多用蒸、煮、炖、焯、凉拌，少煎炸和干锅；买油时优先选植物油（菜籽油、花生油、橄榄油、玉米油等），换着用，少用猪油、黄油这类动物油；另外要留意「看不见的油」——坚果、糕点、酥皮点心、薯片、外卖里的红烧和干煸菜、芝麻酱、沙拉酱这些，往往比炒菜本身贡献更多。\n\n如果妈妈的年龄偏大，或有血脂、血压、血糖方面的问题，控油对心血管会更重要，同时也要注意别把「少油」变成「无油」——适量油脂有助于脂溶性维生素吸收，也能让饭菜好吃、更容易长期坚持。另外，少油的同时最好一并留意盐和糖，很多家常菜是「油少了但酱油、糖放得多」。\n\n需要说明的是，你提供的是你自己的健康档案（25 岁、男性、BMI 约 22.8、无慢病），而这条建议是给妈妈的，她的年龄、体重、是否有慢病我并不掌握，所以上面给的是一般性建议。如果妈妈有高血脂、糖尿病、胆囊疾病等情况，具体请以医生的诊断和处方为准。如果你愿意补充她的年龄、身高体重和慢病情况，我可以帮她算一下每日热量和用油量，再给一份更贴合的三餐搭配思路。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3454,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "「少吃油」这个方向本身没错，但要落地得具体，才不至于要么吃得太清淡难坚持，要么不知不觉油还是超了。一般建议成年人每天烹调油控制在 25～30 克（大约 2～3 瓷勺），做法上多用蒸、煮、炖、焯、凉拌，少煎炸和干锅；买油时优先选植物油（菜籽…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:19.706934731",
+      "createTime": "2026-12-25T19:35:17",
+      "updateTime": "2026-12-25T19:35:17",
+      "id": 3454,
+      "title": "我妈妈的饮食建议是少吃油"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,5 @@
+19:35:10 I → POST /assistant/chat    200   2165ms
+19:35:10 I · AI    问「早餐吃几片全麦面包合适」  → 一般建议早餐吃 1～2 片全麦面包（约 35～70 克），作为主食的一份，再搭配蛋白质和蔬菜水果，营养会更均衡。 之所以这样建议：一片普通厚度的全麦面包大约 30～35 克，热量约 80～100 千卡…
+19:35:10 I → DELETE /assistant/conversations/3449 200      7ms
+19:35:10 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3449,) | affected=2 | 1.1ms
+19:35:10 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3449,) | affected=1 | 1.0ms

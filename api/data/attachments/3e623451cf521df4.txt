@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1857 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:49 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:47",
+      "id": 7285,
+      "text": "我最近在减脂，中午一般吃鸡胸肉。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:34:49",
+      "ragUsed": false,
+      "id": 7286,
+      "text": "鸡胸肉是减脂期午餐很合适的选择：蛋白质高、脂肪低，饱腹感强，同样的热量下比肥肉、油炸肉类更划算。不过只吃鸡胸肉容易让午餐结构太单一，长期下来蛋白质够了，蔬菜和主食却可能不足，反而影响坚持度。\n\n建议午餐按「一份鸡胸肉 + 一份蔬菜 + 适量主食」来搭。鸡胸肉一掌心大小（生重约100～150克）就够；蔬菜尽量占到餐盘一半，深色叶菜、菌菇、番茄、黄瓜都可以；主食选杂粮饭、糙米、玉米、红薯这类，一拳头左右，不必完全不吃碳水，减脂期适量主食有助于控制晚上的食欲。\n\n做法上尽量用煎、烤、蒸、煮，少用油炸和重酱汁，盐和油控制住，热量差别会很明显。如果吃腻了，可以换成虾、鱼、瘦牛肉、鸡蛋或豆制品轮换，营养更全面，也更容易坚持。\n\n如果减脂期间有血糖、血脂等方面的顾虑，或正在服药，具体饮食安排请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉是减脂期午餐很合适的选择：蛋白质高、脂肪低，饱腹感强，同样的热量下比肥肉、油炸肉类更划算。不过只吃鸡胸肉容易让午餐结构太单一，长期下来蛋白质够了，蔬菜和主食却可能不足，反而影响坚持度。  建议午餐按「一份鸡胸肉 + 一份蔬菜 + 适…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:34:49.645849714",
+      "createTime": "2026-12-25T19:34:47",
+      "updateTime": "2026-12-25T19:34:47",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

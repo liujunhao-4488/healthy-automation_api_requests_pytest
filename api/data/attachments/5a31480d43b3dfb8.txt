@@ -1,0 +1,5 @@
+19:35:11 I → POST /assistant/chat    200   1110ms
+19:35:11 I · AI    问「晚饭吃几粒杏仁比较合适」  → 晚饭后吃杏仁，10～15 粒（约 10～15 克）比较合适；如果当天坚果已经吃得不少，控制在 10 粒以内更稳妥。 原因是杏仁热量和脂肪密度都不低，每 10 克大约 55～60 千卡，10～15 粒既…
+19:35:11 I → DELETE /assistant/conversations/3450 200      7ms
+19:35:11 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3450,) | affected=2 | 86.1ms
+19:35:11 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3450,) | affected=1 | 1.1ms

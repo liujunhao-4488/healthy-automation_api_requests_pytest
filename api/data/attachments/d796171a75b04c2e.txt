@@ -1,0 +1,5 @@
+19:35:56 I → POST /assistant/chat    200   2013ms
+19:35:56 I · AI    问「早餐吃什么比较抗饿」  → 早餐想抗饿，关键不是吃得多，而是搭配好三类成分：优质蛋白、膳食纤维和适量脂肪，同时少用精制糖和精白主食。蛋白质和纤维能延缓胃排空、稳住血糖，饱腹感能维持到中午。 具体可以这样搭： 蛋白打底——鸡蛋（水…
+19:35:56 I → DELETE /assistant/conversations/3479 200     83ms
+19:35:56 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3479,) | affected=2 | 1.5ms
+19:35:56 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3479,) | affected=1 | 0.7ms

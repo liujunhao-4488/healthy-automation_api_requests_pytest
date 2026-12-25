@@ -1,0 +1,5 @@
+19:35:17 I → POST /assistant/chat    200   1938ms
+19:35:17 I · AI    问「我草莓过敏，还能吃什么水果」  → 草莓过敏并不代表大多数水果都不能吃。草莓属于蔷薇科，和它亲缘较近的水果有樱桃、李子、杏、桃、苹果、梨等，这些水果偶尔会与草莓发生交叉过敏，但并不是每个人都会。因此，你可以先避开草莓，再观察自己对上述几…
+19:35:17 I → DELETE /assistant/conversations/3453 200      7ms
+19:35:17 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3453,) | affected=2 | 1.1ms
+19:35:17 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3453,) | affected=1 | 1.1ms

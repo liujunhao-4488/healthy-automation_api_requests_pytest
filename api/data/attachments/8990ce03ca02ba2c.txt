@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1767 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:15 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:13",
+      "id": 7333,
+      "text": "帮我翻译一下这个营养成分表"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 16.8781,
+          "docId": "guideline:中国居民膳食指南(2022)",
+          "docType": "guideline",
+          "section": "准则七会烹会选，会看标签",
+          "title": "中国居民膳食指南(2022)"
+        },
+        {
+          "score": 11.7182,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 11.3172,
+          "docId": "guideline:成人慢性肾脏病食养指南",
+          "docType": "guideline",
+          "section": "一、食物选择",
+          "title": "成人慢性肾脏病食养指南"
+        }
+      ],
+      "createTime": "2026-12-25T19:35:15",
+      "ragUsed": true,
+      "id": 7334,
+      "text": "可以帮你翻译，不过你这条消息里没有附上营养成分表的内容，我这边看不到具体数据，没法翻译。\n\n请把表格里的项目名称和数值发给我，比如每100克或每份的能量、蛋白质、脂肪、碳水化合物、钠等，我会逐项译成中文并说明含义。\n\n如果是英文标签，常见的对应关系大致是：Energy/Calories 能量（千焦或千卡）、Protein 蛋白质、Total Fat 脂肪（其中 Saturated Fat 饱和脂肪、Trans Fat 反式脂肪）、Carbohydrate 碳水化合物（其中 Sugars 糖、Dietary Fiber 膳食纤维）、Sodium 钠、Calcium 钙、Iron 铁、Vitamin 维生素。另外提醒一下，《中国居民膳食指南(2022)》建议选购食品时看配料表，配料按加入量由多到少排列，排在前面的成分含量较高；营养成分表则要留意「每100克」还是「每份」，两者差别很大。\n\n把表格发来，我按你实际的数值来翻译和解读。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3452,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以帮你翻译，不过你这条消息里没有附上营养成分表的内容，我这边看不到具体数据，没法翻译。  请把表格里的项目名称和数值发给我，比如每100克或每份的能量、蛋白质、脂肪、碳水化合物、钠等，我会逐项译成中文并说明含义。  如果是英文标签，常见…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:15.217091894",
+      "createTime": "2026-12-25T19:35:13",
+      "updateTime": "2026-12-25T19:35:13",
+      "id": 3452,
+      "title": "帮我翻译一下这个营养成分..."
+    }
+  },
+  "message": "发送消息成功"
+}

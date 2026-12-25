@@ -1,0 +1,6 @@
+19:34:22 I → POST http://127.0.0.1:5000/api/kb/search 200      8ms
+19:34:23 I → POST /assistant/chat    200   1798ms
+19:34:23 I · AI    问「高血压怎么吃」     → 高血压饮食的核心是「减钠增钾、饮食清淡」，这是《成人高血压食养指南》给出的第一条原则。具体来说，每天食盐摄入量要逐步降到5克以下，同时多吃富含钾的食物，比如新鲜蔬菜、水果、豆类等。 在整体搭配上，指南…
+19:34:23 I → DELETE /assistant/conversations/3420 200      8ms
+19:34:23 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3420,) | affected=2 | 1.0ms
+19:34:23 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3420,) | affected=1 | 0.6ms

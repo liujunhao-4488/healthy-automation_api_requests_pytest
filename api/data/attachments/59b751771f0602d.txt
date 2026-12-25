@@ -1,0 +1,5 @@
+19:35:23 I → POST /assistant/chat    200   1110ms
+19:35:23 I · AI    问「我今天吃了多少卡」  → 你这次没有告诉我今天吃了什么，所以我没法算出具体的热量数。 你只要把今天吃的东西大致列一下就行——比如早餐吃了什么、午餐和晚餐的主食与菜、有没有喝饮料或吃零食，分量用「一碗」「一个」「一份」这类说法描…
+19:35:23 I → DELETE /assistant/conversations/3458 200      7ms
+19:35:23 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3458,) | affected=2 | 0.9ms
+19:35:23 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3458,) | affected=1 | 0.8ms

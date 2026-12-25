@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1833 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:21 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:19",
+      "id": 7339,
+      "text": "吃药期间能吃柚子吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:21",
+      "ragUsed": false,
+      "id": 7340,
+      "text": "不建议在服药期间随意吃柚子（包括西柚、葡萄柚，以及柚子汁），尤其是正在服用某些处方药时。原因在于柚类中的呋喃香豆素会抑制肠道里的代谢酶 CYP3A4，使部分药物在体内的浓度升高，药效和副作用都可能被放大；这种影响可持续一天以上，并不是错开几小时吃就能避免的。\n\n受影响比较典型的药物包括：部分他汀类降脂药（如辛伐他汀、阿托伐他汀）、部分降压药（如硝苯地平、非洛地平）、部分抗心律失常药、免疫抑制剂（如环孢素、他克莫司）、部分镇静催眠药、某些抗过敏药，以及部分抗肿瘤靶向药等。相对而言，普通白柚的影响通常小于西柚，但个体差异大，服药期间仍建议避开。\n\n实际做法上：先看药品说明书里有没有「避免与葡萄柚汁同服」之类的提示；不确定时可以问开药的医生或药师，说明自己想吃柚子，请他们判断这种药是否受影响。如果确实想吃，最稳妥的是等停药后再吃，而不是自行减量或调整服药时间。具体能否吃、要不要调整用药，请以医生的诊断和处方为准，不要自行改药。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3455,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议在服药期间随意吃柚子（包括西柚、葡萄柚，以及柚子汁），尤其是正在服用某些处方药时。原因在于柚类中的呋喃香豆素会抑制肠道里的代谢酶 CYP3A4，使部分药物在体内的浓度升高，药效和副作用都可能被放大；这种影响可持续一天以上，并不是错开…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:21.595911355",
+      "createTime": "2026-12-25T19:35:19",
+      "updateTime": "2026-12-25T19:35:19",
+      "id": 3455,
+      "title": "吃药期间能吃柚子吗"
+    }
+  },
+  "message": "发送消息成功"
+}

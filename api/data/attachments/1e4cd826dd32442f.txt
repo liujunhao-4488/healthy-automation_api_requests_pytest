@@ -1,0 +1,5 @@
+19:35:35 I → POST /assistant/chat    200   2231ms
+19:35:35 I · AI    问「减脂晚餐怎么吃」   → 减脂晚餐的核心是：控制总热量、保证蛋白质、蔬菜占一半、主食减量但不为零，并且睡前3小时左右吃完。 结合你的情况（25岁男性、BMI约22.8、基础代谢约1730kcal、中度活动），你并不属于超重，减…
+19:35:35 I → DELETE /assistant/conversations/3466 200      7ms
+19:35:35 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3466,) | affected=2 | 0.9ms
+19:35:35 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3466,) | affected=1 | 0.8ms

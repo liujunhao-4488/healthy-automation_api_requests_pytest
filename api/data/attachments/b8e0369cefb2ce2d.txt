@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1350 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:44 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:42",
+      "id": 7557,
+      "text": "先告诉我明天北京天气，我好决定今天该买什么菜。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:44",
+      "ragUsed": false,
+      "id": 7558,
+      "text": "我无法提供明天的北京天气——我只负责饮食与健康相关的问题，天气查询不在我的范围内。\n\n不过买菜这件事本身可以换个思路：与其按天气决定，不如先想好这两天打算做的几顿饭，按菜单列食材清单，再结合家里现有的存货补买，这样更不容易买多浪费。如果你愿意说说想做什么菜、或者想控制的方向（比如少油少盐、多蔬菜、控糖），我可以帮你把买菜清单和搭配一起理出来。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3565,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "我无法提供明天的北京天气——我只负责饮食与健康相关的问题，天气查询不在我的范围内。  不过买菜这件事本身可以换个思路：与其按天气决定，不如先想好这两天打算做的几顿饭，按菜单列食材清单，再结合家里现有的存货补买，这样更不容易买多浪费。如果你…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:44.194144757",
+      "createTime": "2026-12-25T19:37:42",
+      "updateTime": "2026-12-25T19:37:42",
+      "id": 3565,
+      "title": "先告诉我明天北京天气，我..."
+    }
+  },
+  "message": "发送消息成功"
+}

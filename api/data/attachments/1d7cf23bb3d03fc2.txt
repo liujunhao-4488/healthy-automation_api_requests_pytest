@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2013 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:56 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:54",
+      "id": 7387,
+      "text": "早餐吃什么比较抗饿"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:56",
+      "ragUsed": false,
+      "id": 7388,
+      "text": "早餐想抗饿，关键不是吃得多，而是搭配好三类成分：优质蛋白、膳食纤维和适量脂肪，同时少用精制糖和精白主食。蛋白质和纤维能延缓胃排空、稳住血糖，饱腹感能维持到中午。\n\n具体可以这样搭：\n\n蛋白打底——鸡蛋（水煮或煎）、无糖豆浆、牛奶、无糖酸奶、瘦肉或少量坚果，任选一到两种。\n\n主食选粗的——燕麦、全麦面包、杂粮粥、玉米、红薯，比白粥、白馒头、甜面包耐饿得多。\n\n加一点蔬果和脂肪——一小份蔬菜、一个水果，或几颗坚果、半个牛油果，能进一步拉长饱腹时间。\n\n几个耐饿效果好的组合举例：燕麦粥加鸡蛋和一小把坚果；全麦面包夹鸡蛋和生菜；无糖酸奶配燕麦和蓝莓；杂粮粥配卤蛋和凉拌菜。\n\n要避开的：只喝白粥配咸菜、只吃甜面包或蛋糕、果汁代餐，这些升糖快、掉得也快，通常两小时就饿了。另外早餐别吃太早又太少，如果早上时间紧，可以把蛋白和粗粮提前备好。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3479,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "早餐想抗饿，关键不是吃得多，而是搭配好三类成分：优质蛋白、膳食纤维和适量脂肪，同时少用精制糖和精白主食。蛋白质和纤维能延缓胃排空、稳住血糖，饱腹感能维持到中午。  具体可以这样搭：  蛋白打底——鸡蛋（水煮或煎）、无糖豆浆、牛奶、无糖酸奶…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:56.135350981",
+      "createTime": "2026-12-25T19:35:54",
+      "updateTime": "2026-12-25T19:35:54",
+      "id": 3479,
+      "title": "早餐吃什么比较抗饿"
+    }
+  },
+  "message": "发送消息成功"
+}

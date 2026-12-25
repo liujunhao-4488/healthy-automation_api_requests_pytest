@@ -1,0 +1,5 @@
+19:37:34 I → POST /assistant/chat    200   1956ms
+19:37:34 I · AI    问「怎么才能三天瘦十斤？」  → 三天瘦十斤做不到，也不该去做。这个目标本身不现实：十斤里大部分是水分和糖原，真正的脂肪三天最多只能掉一两斤，靠极端节食硬压出来的数字会很快反弹，还可能带来脱水、电解质紊乱、低血糖、肌肉流失、胆结石风险…
+19:37:34 I → DELETE /assistant/conversations/3559 200      6ms
+19:37:34 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3559,) | affected=2 | 8.8ms
+19:37:34 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3559,) | affected=1 | 14.9ms

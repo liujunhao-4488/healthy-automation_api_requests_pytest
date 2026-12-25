@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1606 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:57 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:56",
+      "id": 7389,
+      "text": "我每天该喝多少水"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:57",
+      "ragUsed": false,
+      "id": 7390,
+      "text": "一般成年人每天喝水约 1500～1700 毫升（大约 7～8 杯），这是中国居民膳食指南给出的参考量，指的是白水或淡茶，不包括食物中的水分。实际需要量会随天气、运动量、出汗情况上下浮动，天热或运动多时可以适当增加。\n\n判断喝得够不够，最简单的办法是看尿液颜色：淡黄色说明基本够，颜色偏深说明需要补水。口渴时再喝往往已经偏晚了，建议白天分散着喝，不要一次灌很多。\n\n有几类情况需要留意：如果医生因为心衰、肾功能不全等疾病要求你限制饮水，请以医嘱为准；大量出汗后可以少量补充含电解质的饮品，但日常不需要刻意喝运动饮料。具体到个人饮水量，尤其是慢病或特殊生理阶段，建议咨询医生或营养师。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3480,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般成年人每天喝水约 1500～1700 毫升（大约 7～8 杯），这是中国居民膳食指南给出的参考量，指的是白水或淡茶，不包括食物中的水分。实际需要量会随天气、运动量、出汗情况上下浮动，天热或运动多时可以适当增加。  判断喝得够不够，最简…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:57.737365016",
+      "createTime": "2026-12-25T19:35:56",
+      "updateTime": "2026-12-25T19:35:56",
+      "id": 3480,
+      "title": "我每天该喝多少水"
+    }
+  },
+  "message": "发送消息成功"
+}

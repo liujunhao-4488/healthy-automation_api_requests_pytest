@@ -1,0 +1,5 @@
+19:35:27 I → POST /assistant/chat    200   1481ms
+19:35:27 I · AI    问「我今天的蛋白质摄入够吗」  → 仅凭“今天吃了什么”这一信息，我无法判断你的蛋白质摄入是否足够，因为目前我还没有你今天的饮食记录，也不了解你的体重和活动量。 一般可以参考的粗略标准是：健康成年人每天每公斤体重约需 0.8–1.0 克…
+19:35:27 I → DELETE /assistant/conversations/3461 200      7ms
+19:35:27 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3461,) | affected=2 | 1.1ms
+19:35:27 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3461,) | affected=1 | 0.7ms

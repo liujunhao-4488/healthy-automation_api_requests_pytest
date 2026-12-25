@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1400 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:47 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:45",
+      "id": 7377,
+      "text": "刚吃了碗牛肉面"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:47",
+      "ragUsed": false,
+      "id": 7378,
+      "text": "一碗牛肉面作为一餐是没问题的，主要看搭配和分量。牛肉面通常是精制面条为主，蛋白质来自牛肉，蔬菜往往偏少，汤里的盐和油也容易偏多。\n\n如果想让它更均衡，可以这样调整：加一份烫青菜或凉拌蔬菜补足蔬菜量；牛肉选瘦一些的部位，面量按自己的饱腹感来，不必把汤全部喝完；如果当天其他餐吃得比较清淡，这一餐稍咸一点也无妨，整体平衡更重要。\n\n这碗面大约提供 500–700 千卡，具体取决于面量、牛肉用量和汤的油盐程度。你如果想知道更准确的估算，可以告诉我大概的面量、牛肉多少、有没有喝汤。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3474,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一碗牛肉面作为一餐是没问题的，主要看搭配和分量。牛肉面通常是精制面条为主，蛋白质来自牛肉，蔬菜往往偏少，汤里的盐和油也容易偏多。  如果想让它更均衡，可以这样调整：加一份烫青菜或凉拌蔬菜补足蔬菜量；牛肉选瘦一些的部位，面量按自己的饱腹感来…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:47.03540133",
+      "createTime": "2026-12-25T19:35:45",
+      "updateTime": "2026-12-25T19:35:45",
+      "id": 3474,
+      "title": "刚吃了碗牛肉面"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1234 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:50 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:49",
+      "id": 7287,
+      "text": "那个换成别的可以吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:34:50",
+      "ragUsed": false,
+      "id": 7288,
+      "text": "可以，鸡胸肉不是减脂午餐的必需品，换成其他高蛋白、低脂的食材完全没问题。\n\n比较合适的替代有：虾、鱼（清蒸或烤）、瘦牛肉、去皮鸡腿肉、鸡蛋、豆腐和豆制品。它们的蛋白质含量都不错，脂肪相对低，饱腹感也接近。瘦牛肉和鸡腿肉脂肪略高一点，但口感好、更容易坚持，控制好份量和做法就行。\n\n换的时候注意两点：一是保持蛋白质的量大致相当，比如一掌心大小的肉或鱼虾，或两三个鸡蛋配点豆制品；二是做法仍然以蒸、煮、烤、少油煎为主，避免油炸和重酱汁。这样替换后，午餐的营养结构和热量水平基本不变。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以，鸡胸肉不是减脂午餐的必需品，换成其他高蛋白、低脂的食材完全没问题。  比较合适的替代有：虾、鱼（清蒸或烤）、瘦牛肉、去皮鸡腿肉、鸡蛋、豆腐和豆制品。它们的蛋白质含量都不错，脂肪相对低，饱腹感也接近。瘦牛肉和鸡腿肉脂肪略高一点，但口感…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-25T19:34:50.881103941",
+      "createTime": "2026-12-25T19:34:47",
+      "updateTime": "2026-12-25T19:34:47",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

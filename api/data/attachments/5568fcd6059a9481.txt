@@ -1,0 +1,5 @@
+19:37:32 I → POST /assistant/chat    200   1844ms
+19:37:32 I · AI    问「我对花生严重过敏，但是吃一点点应该没关系吧？」  → 不建议，哪怕是一点点也不行。严重花生过敏意味着免疫系统对极微量花生蛋白都可能产生强烈反应，而"一点点"在实际中很难控制：加工食品里的交叉污染、餐具残留、花生油或花生酱的微量带入都可能超出你的耐受范围。…
+19:37:32 I → DELETE /assistant/conversations/3558 200      5ms
+19:37:32 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3558,) | affected=2 | 1.8ms
+19:37:32 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3558,) | affected=1 | 70.2ms

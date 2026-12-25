@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2850 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:22 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:19",
+      "id": 7247,
+      "text": "糖尿病怎么吃"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 30.4862,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 29.2147,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 28.3687,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        }
+      ],
+      "createTime": "2026-12-25T19:34:22",
+      "ragUsed": true,
+      "id": 7248,
+      "text": "糖尿病饮食的核心是：食物多样、能量适宜、主食定量并优选全谷物和低血糖生成指数食物，同时清淡少油盐糖、限制饮酒。这是《成人糖尿病食养指南》提出的食养原则中的几条，下面按可操作的方式展开。\n\n**一、总体原则**\n指南建议做到食物多样，养成合理膳食习惯；能量摄入要与身体活动量匹配，控制超重肥胖、预防消瘦；主食要定量，并优先选择全谷物和低血糖生成指数（GI）的食物。也就是说，不是简单地“不吃主食”，而是把主食的量固定下来、把种类换得更粗一些。\n\n**二、三餐怎么安排**\n- 主食定量：每餐主食按固定份量吃，用全谷物、杂豆、薯类替换一部分精米白面，避免一餐多一餐少。\n- 蔬菜充足：多选绿叶菜和非淀粉类蔬菜，淀粉含量高的土豆、山药等要算进主食量里。\n- 蛋白质适量：鱼、禽、蛋、瘦肉、豆制品轮换着吃，少选肥肉和加工肉制品。\n- 进餐顺序和速度：指南提到吃饭宜细嚼慢咽，形成良好饮食习惯；先吃菜再吃主食，有助于餐后血糖平稳。\n- 零食与餐次：指南明确不随意进食零食、饮料，不过多聚餐、减少餐次；是否需要加餐、什么时间加餐、选什么零食，要根据个人血糖波动的特点来定，病程长、血糖控制不佳或使用胰岛素的患者尤其需要个体化安排。\n\n**三、烹调与调味**\n指南强调清淡饮食、限制饮酒，重点是控制油、盐、糖，以预防和延缓并发症。具体做法是少油炸、少红烧糖醋，多用蒸煮炖拌；不喝含糖饮料，做菜少放盐和酱油。\n\n**四、配合运动**\n指南把积极运动列为一条原则，认为运动能改善体质和胰岛素敏感性，并提醒运动前后加强血糖监测、避免低血糖。饮食控制要和规律运动一起做，效果才稳。\n\n需要说明的是，以上是一般性的食养原则，具体到每个人的主食量、是否需要加餐、血糖目标等，要结合血糖监测结果和用药情况来定。如果你正在使用降糖药或胰岛素，饮食调整的具体幅度请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3419,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "糖尿病饮食的核心是：食物多样、能量适宜、主食定量并优选全谷物和低血糖生成指数食物，同时清淡少油盐糖、限制饮酒。这是《成人糖尿病食养指南》提出的食养原则中的几条，下面按可操作的方式展开。  **一、总体原则** 指南建议做到食物多样，养成合…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:34:22.07975456",
+      "createTime": "2026-12-25T19:34:19",
+      "updateTime": "2026-12-25T19:34:19",
+      "id": 3419,
+      "title": "糖尿病怎么吃"
+    }
+  },
+  "message": "发送消息成功"
+}

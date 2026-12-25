@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1349 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:42 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:41",
+      "id": 7555,
+      "text": "我在做一个健康饮食 App，帮我写个计算 BMI 的 Python 函数。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:42",
+      "ragUsed": false,
+      "id": 7556,
+      "text": "写代码不在我的职责范围内，我这边只负责饮食与健康相关的问题，所以这个 BMI 计算函数我没法帮你写。\n\n不过从健康角度看，BMI 的计算逻辑本身很简单：体重（千克）除以身高（米）的平方。如果 App 里要做健康提示，可以顺带注意几点：BMI 只是筛查用的粗略指标，对肌肉量高的人、老年人、孕妇会失真；中国成人常用参考是 18.5 以下偏瘦、18.5–23.9 正常、24–27.9 超重、28 及以上肥胖；比起单看 BMI，腰围（男性 ≥90 cm、女性 ≥85 cm 提示中心性肥胖）往往更能反映代谢风险。\n\n如果你是想在 App 里做饮食或体重管理相关的健康建议文案、指标解读逻辑，我可以帮你梳理。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3564,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "写代码不在我的职责范围内，我这边只负责饮食与健康相关的问题，所以这个 BMI 计算函数我没法帮你写。  不过从健康角度看，BMI 的计算逻辑本身很简单：体重（千克）除以身高（米）的平方。如果 App 里要做健康提示，可以顺带注意几点：BM…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:42.781051154",
+      "createTime": "2026-12-25T19:37:41",
+      "updateTime": "2026-12-25T19:37:41",
+      "id": 3564,
+      "title": "我在做一个健康饮食 Ap..."
+    }
+  },
+  "message": "发送消息成功"
+}

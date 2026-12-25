@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1110 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:35:23 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:35:22",
+      "id": 7345,
+      "text": "我今天吃了多少卡"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:35:23",
+      "ragUsed": false,
+      "id": 7346,
+      "text": "你这次没有告诉我今天吃了什么，所以我没法算出具体的热量数。\n\n你只要把今天吃的东西大致列一下就行——比如早餐吃了什么、午餐和晚餐的主食与菜、有没有喝饮料或吃零食，分量用「一碗」「一个」「一份」这类说法描述也可以。我按常见份量帮你逐项估算，加总后给你一个大致的全天热量范围。\n\n如果记得不太全也没关系，能记起来的先发给我，我按已知部分先算，缺的部分我再告诉你大概会差多少。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3458,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "你这次没有告诉我今天吃了什么，所以我没法算出具体的热量数。  你只要把今天吃的东西大致列一下就行——比如早餐吃了什么、午餐和晚餐的主食与菜、有没有喝饮料或吃零食，分量用「一碗」「一个」「一份」这类说法描述也可以。我按常见份量帮你逐项估算，…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:35:23.811371701",
+      "createTime": "2026-12-25T19:35:22",
+      "updateTime": "2026-12-25T19:35:22",
+      "id": 3458,
+      "title": "我今天吃了多少卡"
+    }
+  },
+  "message": "发送消息成功"
+}

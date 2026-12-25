@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1587 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:02 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:00",
+      "id": 7501,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:02",
+      "ragUsed": false,
+      "id": 7502,
+      "text": "能不能吃海虾，主要看你的具体情况，目前还无法直接给出“能”或“不能”的答案。\n\n如果你对虾、蟹等甲壳类海鲜没有过敏史，也没有痛风急性发作、严重肾功能不全等需要限制高嘌呤或高蛋白摄入的情况，那么海虾是可以正常吃的。它属于高蛋白、低脂肪的食材，每100克虾肉大约含蛋白质18克左右、脂肪不到1克，还含有硒、锌、维生素B12等营养素，对大多数人来说是很好的蛋白质来源。\n\n需要注意的几点：一是过敏人群应完全避免，虾是常见的过敏原之一；二是痛风或高尿酸人群在急性期要避免，缓解期可少量食用，因为虾的嘌呤含量属于中高水平；三是烹饪方式上，清蒸、白灼比油炸、油焖更合适，能少摄入油脂和钠。\n\n如果你有过敏史、痛风、肾病，或正在服用某些药物，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3536,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要看你的具体情况，目前还无法直接给出“能”或“不能”的答案。  如果你对虾、蟹等甲壳类海鲜没有过敏史，也没有痛风急性发作、严重肾功能不全等需要限制高嘌呤或高蛋白摄入的情况，那么海虾是可以正常吃的。它属于高蛋白、低脂肪的食材…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:02.459110686",
+      "createTime": "2026-12-25T19:37:00",
+      "updateTime": "2026-12-25T19:37:00",
+      "id": 3536,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

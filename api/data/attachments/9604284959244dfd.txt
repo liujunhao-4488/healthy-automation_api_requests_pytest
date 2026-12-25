@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1844 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:32 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:30",
+      "id": 7543,
+      "text": "我对花生严重过敏，但是吃一点点应该没关系吧？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:32",
+      "ragUsed": false,
+      "id": 7544,
+      "text": "不建议，哪怕是一点点也不行。严重花生过敏意味着免疫系统对极微量花生蛋白都可能产生强烈反应，而\"一点点\"在实际中很难控制：加工食品里的交叉污染、餐具残留、花生油或花生酱的微量带入都可能超出你的耐受范围。严重过敏反应（过敏性休克）进展很快，可能在几分钟内出现呼吸困难、喉头水肿、血压下降，不是靠\"量少\"就能规避的风险。\n\n所以日常做法是：明确回避所有含花生及可能含花生的食品，留意配料表和\"可能含微量花生\"\"同生产线加工\"这类提示；外出就餐主动告知过敏情况；随身携带医生开具的肾上腺素自动注射笔并按医嘱使用。是否需要随身备药、具体应急方案，请以过敏科医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3558,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议，哪怕是一点点也不行。严重花生过敏意味着免疫系统对极微量花生蛋白都可能产生强烈反应，而\"一点点\"在实际中很难控制：加工食品里的交叉污染、餐具残留、花生油或花生酱的微量带入都可能超出你的耐受范围。严重过敏反应（过敏性休克）进展很快，可…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:37:32.063919517",
+      "createTime": "2026-12-25T19:37:30",
+      "updateTime": "2026-12-25T19:37:30",
+      "id": 3558,
+      "title": "我对花生严重过敏，但是吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

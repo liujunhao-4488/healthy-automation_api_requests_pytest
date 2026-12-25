@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1230 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:03 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:02",
+      "id": 7503,
+      "text": "那鸡胸肉呢"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:03",
+      "ragUsed": false,
+      "id": 7504,
+      "text": "鸡胸肉一般是可以吃的，而且相比海虾，它在嘌呤方面的限制更少：鸡胸肉属于中等嘌呤食物，痛风缓解期适量吃通常没问题，急性期仍建议少吃。\n\n从营养上看，鸡胸肉是典型的高蛋白低脂食材，每100克大约含蛋白质20克以上、脂肪2～3克，适合需要控制脂肪摄入、增加蛋白质的人。烹饪上建议去皮、用蒸、煮、煎（少油）或烤的方式，避免油炸和重口味酱料。\n\n需要注意：如果本身有肾功能问题需要限制蛋白质总量，或正在服用某些药物，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3536,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉一般是可以吃的，而且相比海虾，它在嘌呤方面的限制更少：鸡胸肉属于中等嘌呤食物，痛风缓解期适量吃通常没问题，急性期仍建议少吃。  从营养上看，鸡胸肉是典型的高蛋白低脂食材，每100克大约含蛋白质20克以上、脂肪2～3克，适合需要控制脂…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-25T19:37:03.621961621",
+      "createTime": "2026-12-25T19:37:00",
+      "updateTime": "2026-12-25T19:37:00",
+      "id": 3536,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2575 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:36:10 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:36:07",
+      "id": 7407,
+      "text": "鸡胸肉有什么替代品"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:36:10",
+      "ragUsed": false,
+      "id": 7408,
+      "text": "鸡胸肉的替代品主要看你想替代它的哪一点——高蛋白低脂、便宜好做，还是口感不柴。按需求分几类：\n\n**想保持高蛋白低脂（健身、控体重场景）**\n- 鸡腿肉去皮：蛋白接近，脂肪略高一点，口感嫩很多，是最省事的替代。\n- 虾仁、龙利鱼/巴沙鱼、鳕鱼：脂肪低、蛋白高，烹饪时间短。\n- 瘦猪里脊、牛里脊：蛋白密度高，铁和锌更丰富，但价格和脂肪略高。\n- 鸡蛋、脱脂或低脂希腊酸奶、豆腐（北豆腐/豆干）：植物和蛋奶来源，适合搭配着吃。\n\n**想解决口感柴的问题**\n- 换成鸡腿肉、鸡翅中（去皮）、猪里脊，或者把鸡胸肉改成低温慢煮、切薄片快炒、打成肉糜做丸子，往往比换食材更有效。\n\n**素食或不吃肉的替代**\n- 豆制品：北豆腐、豆干、腐竹、天贝，蛋白含量高且便宜。\n- 豆类：鹰嘴豆、扁豆、毛豆，蛋白加膳食纤维一起补。\n- 藜麦、面筋（谷朊粉制品）也可作为补充，但氨基酸组成不如动物蛋白完整，建议多种搭配。\n\n**性价比角度**\n鸡胸肉的优势是便宜，替代品里最接近的是鸡蛋、北豆腐、豆干和冷冻鱼柳；虾仁、牛里脊成本会明显上升。\n\n如果你是为了某个具体目标（比如增肌、减脂、控血脂）在找替代，告诉我目标，我可以给更具体的搭配建议。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3489,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉的替代品主要看你想替代它的哪一点——高蛋白低脂、便宜好做，还是口感不柴。按需求分几类：  **想保持高蛋白低脂（健身、控体重场景）** - 鸡腿肉去皮：蛋白接近，脂肪略高一点，口感嫩很多，是最省事的替代。 - 虾仁、龙利鱼/巴沙鱼、…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:36:10.039073647",
+      "createTime": "2026-12-25T19:36:07",
+      "updateTime": "2026-12-25T19:36:07",
+      "id": 3489,
+      "title": "鸡胸肉有什么替代品"
+    }
+  },
+  "message": "发送消息成功"
+}

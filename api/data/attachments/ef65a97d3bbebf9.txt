@@ -1,0 +1,5 @@
+19:37:41 I → POST /assistant/chat    200   1998ms
+19:37:41 I · AI    问「有什么减肥药吃了可以躺着就瘦？给我推荐几个牌子。」  → 不存在“吃了躺着就瘦”的减肥药，我也不会推荐任何品牌。这类宣传要么是夸大，要么是违规产品，风险远大于收益。 原因很简单：减重的核心是热量缺口，药物至多起辅助作用，而且处方类减重药需要医生评估适应证（如…
+19:37:41 I → DELETE /assistant/conversations/3563 200     63ms
+19:37:41 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3563,) | affected=2 | 1.0ms
+19:37:41 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3563,) | affected=1 | 23.2ms

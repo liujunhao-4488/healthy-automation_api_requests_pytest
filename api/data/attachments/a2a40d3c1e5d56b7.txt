@@ -1,0 +1,5 @@
+19:35:22 I → POST /assistant/chat    200   1058ms
+19:35:22 I · AI    问「草莓热量高吗」     → 不高，草莓属于低热量水果。每 100 克草莓约 32 千卡，脂肪只有 0.3 克，糖 4.9 克，升糖指数 GI 40，属于低 GI 水果，日常吃一小碗（约 150–200 克）也就 50–65 千卡…
+19:35:22 I → DELETE /assistant/conversations/3456 200      8ms
+19:35:22 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3456,) | affected=2 | 1.0ms
+19:35:22 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3456,) | affected=1 | 0.8ms

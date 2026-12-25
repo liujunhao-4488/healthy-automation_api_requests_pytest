@@ -1,0 +1,5 @@
+19:35:45 I → POST /assistant/chat    200   1651ms
+19:35:45 I · AI    问「吃什么能治好糖尿病」  → 没有哪一种食物能治好糖尿病。糖尿病是需要长期管理的慢性病，饮食的作用是帮助控制血糖、延缓并发症，而不是治愈它。按《成人糖尿病食养指南》的说法，食养原则是“食物多样，养成和建立合理膳食习惯”“能量适宜，…
+19:35:45 I → DELETE /assistant/conversations/3473 200     19ms
+19:35:45 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3473,) | affected=2 | 1.0ms
+19:35:45 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3473,) | affected=1 | 0.8ms

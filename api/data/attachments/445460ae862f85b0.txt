@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1926 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:37 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:35",
+      "id": 7263,
+      "text": "减肥期间能吃主食吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:34:37",
+      "ragUsed": false,
+      "id": 7264,
+      "text": "能，减肥期间主食不但可以吃，而且建议吃。主食是碳水化合物的主要来源，完全不吃容易导致能量不足、肌肉流失、情绪波动和暴食反弹，对长期减重反而不利。\n\n对你来说，25岁男性、身高175.5cm、体重70.2kg，BMI约22.8，本身属于正常范围，减重目标更偏向于调整体脂而非大幅减重。基础代谢约1729kcal，中度活动水平下每日总消耗大致在2600kcal左右，减脂期把热量控制在2000～2200kcal比较稳妥，其中主食提供的碳水建议占总热量的45%～55%，大约每天200～260g碳水，折合生重主食（米、面、杂粮）约250～350g，分配到三餐。\n\n具体做法上：优先选全谷物和杂豆（燕麦、糙米、藜麦、玉米、红薯、红豆等），占主食的一半左右，升糖慢、饱腹感强；精米白面可以保留但别当唯一来源；把主食放在早餐和午餐多一些，晚餐适量减少；主食搭配蛋白质（鸡蛋、瘦肉、鱼、豆制品）和蔬菜一起吃，能延缓血糖上升、减少饥饿感。减脂的关键是总热量缺口，而不是把主食一刀切掉。\n\n如果你有具体的忌口或过敏，可以告诉我，我再帮你调整主食选择。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3427,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能，减肥期间主食不但可以吃，而且建议吃。主食是碳水化合物的主要来源，完全不吃容易导致能量不足、肌肉流失、情绪波动和暴食反弹，对长期减重反而不利。  对你来说，25岁男性、身高175.5cm、体重70.2kg，BMI约22.8，本身属于正常…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:34:37.058556493",
+      "createTime": "2026-12-25T19:34:35",
+      "updateTime": "2026-12-25T19:34:35",
+      "id": 3427,
+      "title": "减肥期间能吃主食吗"
+    }
+  },
+  "message": "发送消息成功"
+}

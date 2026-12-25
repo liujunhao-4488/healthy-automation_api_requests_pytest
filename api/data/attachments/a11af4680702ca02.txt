@@ -1,0 +1,5 @@
+19:35:43 I → POST /assistant/chat    200   3144ms
+19:35:43 I · AI    问「最近老犯困，怎么吃能改善」  → 犯困的原因很多，饮食上能调整的主要是"餐后血糖波动"和"铁、B族维生素等营养素摄入"这两块。先给结论：三餐规律、主食粗细搭配、每餐保证一份蛋白质、午餐别吃太撑太油，白天犯困的情况通常会明显改善。 具体…
+19:35:43 I → DELETE /assistant/conversations/3469 200      6ms
+19:35:43 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3469,) | affected=2 | 1.0ms
+19:35:43 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3469,) | affected=1 | 1.0ms

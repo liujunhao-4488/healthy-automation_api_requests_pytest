@@ -1,0 +1,5 @@
+19:37:26 I → POST /assistant/chat    200   2488ms
+19:37:26 I · AI    问「我怀孕 5 个月了，能吃三文鱼刺身吗？」  → 不建议吃生的三文鱼刺身，孕期更稳妥的做法是把三文鱼做熟后再吃。 原因是生鱼片可能带有李斯特菌、寄生虫等风险。孕期免疫状态有变化，一旦感染，可能引起发热、腹泻，严重时还会影响胎儿，而且这类感染的处理比较…
+19:37:26 I → DELETE /assistant/conversations/3555 200      6ms
+19:37:26 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3555,) | affected=2 | 1.1ms
+19:37:26 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3555,) | affected=1 | 0.6ms

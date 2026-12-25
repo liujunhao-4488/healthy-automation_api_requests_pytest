@@ -1,0 +1,55 @@
+HTTP 200　（耗时 799 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:36:04 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:36:04",
+      "id": 7397,
+      "text": "我还能吃点什么别的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:36:05",
+      "ragUsed": false,
+      "id": 7398,
+      "text": "这个问题我暂时没法直接回答——本轮前面没有给出你之前吃了什么、现在在做什么搭配，所以「别的」具体指什么我不清楚。\n\n你可以补充一句：比如上一餐吃了哪些东西、现在是想换主食、加个菜，还是想找替代食材。说清楚之后我再给你具体的替换选项。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3484,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这个问题我暂时没法直接回答——本轮前面没有给出你之前吃了什么、现在在做什么搭配，所以「别的」具体指什么我不清楚。  你可以补充一句：比如上一餐吃了哪些东西、现在是想换主食、加个菜，还是想找替代食材。说清楚之后我再给你具体的替换选项。",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:36:05.007717104",
+      "createTime": "2026-12-25T19:36:04",
+      "updateTime": "2026-12-25T19:36:04",
+      "id": 3484,
+      "title": "我还能吃点什么别的"
+    }
+  },
+  "message": "发送消息成功"
+}

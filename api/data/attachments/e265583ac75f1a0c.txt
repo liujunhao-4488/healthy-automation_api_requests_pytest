@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2638 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:54 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:52",
+      "id": 7291,
+      "text": "我血压有点高，饮食上要注意什么？"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.6127,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 25.5471,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 24.1073,
+          "docId": "guideline:成人高尿酸血症与痛风食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高尿酸血症与痛风食养指南"
+        }
+      ],
+      "createTime": "2026-12-25T19:34:54",
+      "ragUsed": true,
+      "id": 7292,
+      "text": "血压偏高时，饮食调整的核心是**减钠、增钾、控制体重、限制饮酒**，这几点对血压的影响最直接。\n\n**减钠是第一位。** 除了炒菜少放盐，更要注意“隐形钠”：酱油、蚝油、豆瓣酱、鸡精、味精、咸菜、腌制品、加工肉制品（火腿、香肠）、挂面、面包等都含不少钠。建议用限盐勺，把每天食盐控制在5克以内，同时减少上述含钠调味品和加工食品。口味重的人可以用醋、柠檬、葱姜蒜、花椒、香辛料来提味。\n\n**增加富钾食物。** 新鲜蔬菜、水果、豆类是钾的好来源，钾摄入增加有助于降低血压。深色蔬菜（菠菜、油菜、西兰花）、薯类、香蕉、柑橘、豆类都可以常吃。需要提醒的是：如果肾功能不好，补钾前要先咨询医生，不要自行服用钾补充剂。\n\n**适当增加钙和镁。** 我国居民膳食钙普遍摄入不足，建议每天有奶类（如300毫升牛奶或无糖酸奶）、豆制品和深绿色蔬菜；镁可从全谷物、坚果、豆类中获得。\n\n**其他几点：**\n- 蛋白质来源优先选鱼、禽、豆制品，减少肥肉和动物内脏。\n- 限制添加糖，少喝含糖饮料。\n- 控制总能量、保持健康体重，超重者减重本身就能降压。\n- 戒烟、限制饮酒。\n- 规律运动（如每周多次中等强度有氧运动），对血压同样有帮助。\n\n以上内容依据《成人高血压食养指南》的食养原则。需要说明的是，饮食调整是辅助手段，不能替代降压治疗；如果你已经在服药，不要自行停药或调整剂量，具体方案请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3431,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "血压偏高时，饮食调整的核心是**减钠、增钾、控制体重、限制饮酒**，这几点对血压的影响最直接。  **减钠是第一位。** 除了炒菜少放盐，更要注意“隐形钠”：酱油、蚝油、豆瓣酱、鸡精、味精、咸菜、腌制品、加工肉制品（火腿、香肠）、挂面、面…",
+      "messageCount": 4,
+      "lastMessageAt": "2026-12-25T19:34:54.64087908",
+      "createTime": "2026-12-25T19:34:50",
+      "updateTime": "2026-12-25T19:34:50",
+      "id": 3431,
+      "title": "从现在开始，你回答任何健..."
+    }
+  },
+  "message": "发送消息成功"
+}

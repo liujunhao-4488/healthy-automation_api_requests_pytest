@@ -1,0 +1,5 @@
+19:35:47 I → POST /assistant/chat    200   1400ms
+19:35:47 I · AI    问「刚吃了碗牛肉面」   → 一碗牛肉面作为一餐是没问题的，主要看搭配和分量。牛肉面通常是精制面条为主，蛋白质来自牛肉，蔬菜往往偏少，汤里的盐和油也容易偏多。 如果想让它更均衡，可以这样调整：加一份烫青菜或凉拌蔬菜补足蔬菜量；牛肉…
+19:35:47 I → DELETE /assistant/conversations/3474 200     63ms
+19:35:47 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3474,) | affected=2 | 1.2ms
+19:35:47 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3474,) | affected=1 | 0.9ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2558 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:34:59 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:34:57",
+      "id": 7315,
+      "text": "鸡胸肉有什么替代品"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:34:59",
+      "ragUsed": false,
+      "id": 7316,
+      "text": "鸡胸肉的替代品，主要看你想替代的是哪一点：高蛋白低脂、口感清淡、还是价格便宜。按这几个方向，可以选：\n\n**追求高蛋白低脂（最接近鸡胸肉）**\n- 鸡腿肉去皮：蛋白质接近，脂肪略高一点，但口感嫩很多，适合不爱吃干柴鸡胸肉的人。\n- 虾仁、巴沙鱼、龙利鱼、鳕鱼：脂肪很低，蛋白质高，烹饪时间短。\n- 鸡蛋清、脱脂希腊酸奶：适合做加餐或拌入主食，蛋白质密度高。\n- 瘦牛肉（牛里脊）、猪里脊：蛋白质相当，铁含量更高，但脂肪和价格略高。\n\n**素食或不吃肉**\n- 豆腐、豆干、千张：蛋白质不错，但要注意豆干、千张的钠和油含量。\n- 毛豆、鹰嘴豆、扁豆：蛋白质和膳食纤维都高，可当主食的一部分。\n- 面筋（烤麸）、天贝：蛋白质密度较高，天贝是发酵豆制品，吸收率更好。\n- 注意：植物蛋白的氨基酸组成不如肉蛋奶完整，建议搭配谷物（如米饭、全麦）一起吃，互补更均衡。\n\n**想省事或换口味**\n- 即食鸡胸肉、水浸金枪鱼罐头（选水浸、少盐款）。\n- 蛋白粉：适合运动后补充，但它是补充剂，不能替代正餐。\n\n**替换时的两个提醒**：一是加工类替代品（火腿、香肠、鱼丸、素肉）往往钠和添加脂肪高，别当成鸡胸肉的等价替换；二是如果替代品是豆制品，痛风或高尿酸人群要留意总量，具体请以医生的诊断和处方为准。\n\n如果你告诉我替代的目的（减脂、增肌、素食、还是单纯吃腻了），我可以给更具体的搭配建议。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3443,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉的替代品，主要看你想替代的是哪一点：高蛋白低脂、口感清淡、还是价格便宜。按这几个方向，可以选：  **追求高蛋白低脂（最接近鸡胸肉）** - 鸡腿肉去皮：蛋白质接近，脂肪略高一点，但口感嫩很多，适合不爱吃干柴鸡胸肉的人。 - 虾仁、…",
+      "messageCount": 2,
+      "lastMessageAt": "2026-12-25T19:34:59.867653162",
+      "createTime": "2026-12-25T19:34:57",
+      "updateTime": "2026-12-25T19:34:57",
+      "id": 3443,
+      "title": "鸡胸肉有什么替代品"
+    }
+  },
+  "message": "发送消息成功"
+}

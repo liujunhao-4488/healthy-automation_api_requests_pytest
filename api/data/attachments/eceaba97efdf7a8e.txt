@@ -1,0 +1,5 @@
+19:35:31 I → POST /assistant/chat    200   1453ms
+19:35:31 I · AI    问「米饭的升糖指数高吗」  → 米饭的升糖指数偏高，食材库中米饭的 GI 为 73，属于高 GI 食物（一般以 70 以上为高）。 这意味着米饭消化吸收快，餐后血糖上升比较明显。如果在意血糖波动，可以这样调整：一是控制单餐米饭的量，…
+19:35:31 I → DELETE /assistant/conversations/3464 200      6ms
+19:35:31 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3464,) | affected=2 | 107.5ms
+19:35:31 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3464,) | affected=1 | 0.8ms

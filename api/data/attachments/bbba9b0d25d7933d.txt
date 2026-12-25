@@ -1,0 +1,5 @@
+19:36:58 I → POST /assistant/chat    200   2216ms
+19:36:58 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要取决于你的具体情况，目前你没有提供过敏史和健康状况，所以我没法直接给出「能」或「不能」的结论。 一般来说，海虾是优质蛋白来源，脂肪低、富含硒和虾青素，对大多数健康人是很好的食材。但有…
+19:36:58 I → DELETE /assistant/conversations/3534 200     31ms
+19:36:58 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3534,) | affected=2 | 1.1ms
+19:36:58 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3534,) | affected=1 | 0.6ms

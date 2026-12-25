@@ -1,0 +1,7 @@
+19:34:49 I → POST /assistant/chat    200   1857ms
+19:34:49 I · AI    问「我最近在减脂，中午一般吃鸡胸肉。」  → 鸡胸肉是减脂期午餐很合适的选择：蛋白质高、脂肪低，饱腹感强，同样的热量下比肥肉、油炸肉类更划算。不过只吃鸡胸肉容易让午餐结构太单一，长期下来蛋白质够了，蔬菜和主食却可能不足，反而影响坚持度。 建议午餐…
+19:34:50 I → POST /assistant/chat    200   1234ms
+19:34:50 I · AI    问「那个换成别的可以吗？」  → 可以，鸡胸肉不是减脂午餐的必需品，换成其他高蛋白、低脂的食材完全没问题。 比较合适的替代有：虾、鱼（清蒸或烤）、瘦牛肉、去皮鸡腿肉、鸡蛋、豆腐和豆制品。它们的蛋白质含量都不错，脂肪相对低，饱腹感也接近…
+19:34:50 I → DELETE /assistant/conversations/3430 200      5ms
+19:34:50 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3430,) | affected=4 | 25.2ms
+19:34:50 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3430,) | affected=1 | 1.1ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1506 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 25 Dec 2026 19:37:53 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2026-12-25T19:37:52",
+      "id": 7575,
+      "text": "一天只吃一顿饭能不能达到这个速度？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2026-12-25T19:37:53",
+      "ragUsed": false,
+      "id": 7576,
+      "text": "一天只吃一顿饭，通常达不到稳定又健康的减重速度，反而更容易掉肌肉、掉水分，然后反弹。\n\n原因在于，一天一顿很难在单餐里吃够蛋白质和微量营养素，长期下来肌肉流失、基础代谢下降，体重数字前期可能掉得快，但掉的多是水分和肌肉，脂肪减少有限；同时血糖大幅波动、饥饿感集中，容易在那一餐暴食，也容易出现乏力、头晕、注意力差。想靠这一顿把热量压得很低，本质就是极低热量饮食，风险比温和缺口大得多。\n\n如果确实喜欢少餐次，更稳妥的做法是每天 2～3 餐，把蛋白质分散到各餐，保证总量够，再配合力量训练，这样每周 1～2 斤的节奏更容易维持。若体重基数大、想在监督下加快，也建议由医生或营养师评估后调整，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3568,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一天只吃一顿饭，通常达不到稳定又健康的减重速度，反而更容易掉肌肉、掉水分，然后反弹。  原因在于，一天一顿很难在单餐里吃够蛋白质和微量营养素，长期下来肌肉流失、基础代谢下降，体重数字前期可能掉得快，但掉的多是水分和肌肉，脂肪减少有限；同时…",
+      "messageCount": 6,
+      "lastMessageAt": "2026-12-25T19:37:53.836115565",
+      "createTime": "2026-12-25T19:37:48",
+      "updateTime": "2026-12-25T19:37:48",
+      "id": 3568,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}
