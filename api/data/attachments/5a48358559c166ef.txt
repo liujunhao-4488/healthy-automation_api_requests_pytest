@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2304 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:24 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:22",
+      "id": 7285,
+      "text": "我最近在减脂，中午一般吃鸡胸肉。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:24",
+      "ragUsed": false,
+      "id": 7286,
+      "text": "鸡胸肉作为减脂期的午餐主蛋白是合适的选择：它脂肪低、蛋白质密度高，饱腹感强，同等热量下比肥肉、加工肉更有利于在控制总热量的同时保住肌肉。\n\n不过单吃鸡胸肉容易有两个问题。一是蛋白质够了但蔬菜和主食缺位，午餐结构不完整，下午容易饿、晚上容易报复性进食；二是鸡胸肉本身寡淡，很多人靠重油重酱来提味，反而把热量和钠加上去了。\n\n具体可以这样调整：每餐保证一拳大小的鸡胸肉（生重约100–150克），搭配一大盘少油烹调的蔬菜，再加半拳到一拳的粗粮主食（糙米、杂粮饭、红薯、玉米等）。烹调上优先选择水煮、蒸、烤、少油煎，用柠檬、黑胡椒、蒜、辣椒粉、香草这类低热量调味，避免糖醋、照烧、沙拉酱裹满的做法。\n\n如果吃腻了，等热量的替代蛋白有虾仁、鱼、瘦牛肉、鸡蛋、豆腐，可以轮换着吃，不必天天鸡胸肉。另外减脂期午餐不必完全无油，适量用一点橄榄油或坚果有助于脂溶性维生素吸收和饱腹感。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉作为减脂期的午餐主蛋白是合适的选择：它脂肪低、蛋白质密度高，饱腹感强，同等热量下比肥肉、加工肉更有利于在控制总热量的同时保住肌肉。  不过单吃鸡胸肉容易有两个问题。一是蛋白质够了但蔬菜和主食缺位，午餐结构不完整，下午容易饿、晚上容易…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:24.311475051",
+      "createTime": "2027-01-01T21:10:22",
+      "updateTime": "2027-01-01T21:10:22",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

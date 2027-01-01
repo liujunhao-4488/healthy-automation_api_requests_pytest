@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2223 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:49 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:46",
+      "id": 7409,
+      "text": "我不吃香菜，有什么能换成它"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:49",
+      "ragUsed": false,
+      "id": 7410,
+      "text": "香菜在菜里主要提供的是清新的香气和一点提味作用，换成别的食材完全可以，看你想要哪种效果：\n\n想要类似的清香气，可以用小葱、香葱或蒜苗，切碎后起锅前撒进去，气味方向最接近；芹菜叶、茴香也有类似的草本清香，但风味更重一些，用量要少。\n\n想要提鲜去腥而不强调香气，用葱花加姜末、或者少量紫苏、薄荷（凉拌、汤类里很合适）都可以。\n\n如果是凉拌菜、蘸料里靠香菜撑口感，可以用黄瓜丝、生菜丝、豆芽来补体积和爽脆感，味道上再用一点蒜末、香油、柠檬汁提起来。\n\n如果是汤面、馄饨、火锅蘸料这类收尾点缀，直接省略也行，改用葱花、白芝麻、少许香油，整体风味不会明显变差。\n\n简单说：要香气选葱、芹菜叶、茴香；要清爽口感选黄瓜丝、生菜；只是点缀的话葱花加香油最省事。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3490,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "香菜在菜里主要提供的是清新的香气和一点提味作用，换成别的食材完全可以，看你想要哪种效果：  想要类似的清香气，可以用小葱、香葱或蒜苗，切碎后起锅前撒进去，气味方向最接近；芹菜叶、茴香也有类似的草本清香，但风味更重一些，用量要少。  想要提…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:49.208458074",
+      "createTime": "2027-01-01T21:11:46",
+      "updateTime": "2027-01-01T21:11:46",
+      "id": 3490,
+      "title": "我不吃香菜，有什么能换成..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2793 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:14 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:11",
+      "id": 7361,
+      "text": "减脂晚餐怎么吃"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:14",
+      "ragUsed": false,
+      "id": 7362,
+      "text": "减脂晚餐的核心思路是：控制总热量、保证蛋白质、主食适量且偏粗、蔬菜占一半体积、少油少盐。按你的情况（25岁男性，175.5cm/70.2kg，BMI 22.8属正常范围，基础代谢约1729kcal，中度活动），减脂期全天热量大致可控制在2000–2200kcal，晚餐吃500–600kcal比较合适，蛋白质25–35g。\n\n具体可以这样搭配：一份优质蛋白（约100–150g生重的鸡胸、鱼虾、瘦牛肉、豆腐或鸡蛋），一份主食（约50–75g生重的杂粮饭、燕麦、红薯、玉米或全麦面），一大份蔬菜（200–300g，深色叶菜为主，清炒或白灼），烹调油控制在10g左右。比如：清蒸鱼150g＋杂粮饭半碗＋蒜蓉西兰花一大盘，或番茄豆腐汤＋鸡胸沙拉＋小份红薯，都是可行的组合。\n\n几个实操要点：晚餐尽量在睡前3小时吃完；主食不要完全不吃，否则容易夜间饥饿、次日暴食；汤类选清汤，避免勾芡和浓油赤酱；外食时优先选蒸、煮、烤，避开油炸和糖醋类；如果晚餐后容易饿，可以把部分蔬菜和蛋白质留到睡前1–2小时当加餐（如无糖酸奶或一小把坚果）。\n\n因为你目前没有慢性病，也没有提到过敏或忌口，所以上述通用方案适用；如果你对海鲜、豆制品等有忌口，或实际执行中发现热量不够、训练日需要更多碳水，可以再告诉我，我帮你调整具体份量。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3466,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "减脂晚餐的核心思路是：控制总热量、保证蛋白质、主食适量且偏粗、蔬菜占一半体积、少油少盐。按你的情况（25岁男性，175.5cm/70.2kg，BMI 22.8属正常范围，基础代谢约1729kcal，中度活动），减脂期全天热量大致可控制在2…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:14.267177044",
+      "createTime": "2027-01-01T21:11:11",
+      "updateTime": "2027-01-01T21:11:11",
+      "id": 3466,
+      "title": "减脂晚餐怎么吃"
+    }
+  },
+  "message": "发送消息成功"
+}

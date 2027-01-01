@@ -1,0 +1,55 @@
+HTTP 200　（耗时 3066 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:55 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:52",
+      "id": 7337,
+      "text": "我妈妈的饮食建议是少吃油"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:55",
+      "ragUsed": false,
+      "id": 7338,
+      "text": "「少吃油」这个方向是对的，但更关键的是把「少」具体化，并区分油的种类和来源。\n\n对成年人来说，烹调油每天控制在 25–30 克比较合适，大约相当于普通瓷勺 2–3 勺。如果妈妈有血脂偏高、血压高或体重超标的情况，可以再往 20–25 克靠。真正容易超标的地方往往不在炒菜，而在看不见的油：油炸和煎炸食品、酥皮点心、饼干、坚果炒货、肥肉、香肠腊肉、外卖和餐馆菜、沙拉酱和芝麻酱等。这些「隐形油」通常比炒菜多放的那一勺影响更大。\n\n具体做法上，可以这样调整：\n\n- 烹调方式优先选蒸、煮、炖、焯、凉拌、空气炸，减少煎炸和过油；炒菜时用不粘锅，油量能明显降下来。\n- 用带刻度的油壶或量勺，按天定量，比凭感觉倒可靠得多。\n- 用葱姜蒜、花椒、醋、柠檬、香菇、番茄等提味，减少对油的依赖。\n- 肉类选瘦肉、去皮禽肉、鱼虾，少选五花肉、肥牛、加工肉制品；喝汤时撇掉浮油。\n- 油的选择上，日常炒菜可用菜籽油、花生油、橄榄油等，凉拌可用亚麻籽油、橄榄油；避免反复高温煎炸的油。总油量控制比纠结某一种油更重要。\n\n需要提醒的是，少吃油不等于完全不吃油。适量的烹调油有助于脂溶性维生素吸收，也能让饭菜可口、长期坚持得下去。如果妈妈有胆囊疾病、胰腺疾病或正在服用某些药物，油脂的种类和量需要更个体化，具体请以医生的诊断和处方为准。\n\n另外，你本人的 BMI 约 22.8，属于正常范围，没有慢病记录，日常把油控制在 25–30 克、少吃油炸和加工食品即可，不需要刻意极低脂。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3454,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "「少吃油」这个方向是对的，但更关键的是把「少」具体化，并区分油的种类和来源。  对成年人来说，烹调油每天控制在 25–30 克比较合适，大约相当于普通瓷勺 2–3 勺。如果妈妈有血脂偏高、血压高或体重超标的情况，可以再往 20–25 克靠…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:55.677913487",
+      "createTime": "2027-01-01T21:10:52",
+      "updateTime": "2027-01-01T21:10:52",
+      "id": 3454,
+      "title": "我妈妈的饮食建议是少吃油"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,4 @@
+
+└─ ✔ PASSED  test_update_username_success         0.02s
+
+[清理] 已回查确认删除靶子账号 pf_a41dfe943e@example.com（userId=101468）

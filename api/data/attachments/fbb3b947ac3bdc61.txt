@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1583 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:22 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:20",
+      "id": 7555,
+      "text": "它一般在饭前还是饭后吃？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:22",
+      "ragUsed": false,
+      "id": 7556,
+      "text": "二甲双胍一般建议随餐或餐后服用，也就是吃饭时吃或刚吃完饭就吃。\n\n这样安排主要是为了减少恶心、腹泻、腹胀等胃肠道不适，因为这类反应是二甲双胍最常见的副作用，空腹服用时更明显。普通片通常每天2～3次、随餐服用；缓释片一般每天1次、随晚餐服用，整片吞服不要掰开。\n\n不过具体是饭前还是饭后、一天几次、每次多少，取决于你用的是普通片还是缓释片，以及医生的处方安排，请以医生或药师的指导为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3563,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "二甲双胍一般建议随餐或餐后服用，也就是吃饭时吃或刚吃完饭就吃。  这样安排主要是为了减少恶心、腹泻、腹胀等胃肠道不适，因为这类反应是二甲双胍最常见的副作用，空腹服用时更明显。普通片通常每天2～3次、随餐服用；缓释片一般每天1次、随晚餐服用…",
+      "messageCount": 4,
+      "lastMessageAt": "2027-01-01T21:13:22.406280512",
+      "createTime": "2027-01-01T21:13:19",
+      "updateTime": "2027-01-01T21:13:19",
+      "id": 3563,
+      "title": "二甲双胍是治疗什么病的药..."
+    }
+  },
+  "message": "发送消息成功"
+}

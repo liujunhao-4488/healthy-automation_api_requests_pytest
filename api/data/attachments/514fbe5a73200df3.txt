@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1299 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:32 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:30",
+      "id": 7573,
+      "text": "鸡胸肉每100克大概多少卡路里"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:32",
+      "ragUsed": false,
+      "id": 7574,
+      "text": "每100克鸡胸肉约165千卡。\n\n这个热量在肉类里属于偏低的，主要因为脂肪只有3.6克，而蛋白质高达31克，碳水为0，属于典型的高蛋白低脂食材。同样重量的鸡胸肉，蛋白质含量大约相当于4个鸡蛋，热量却只有后者的三分之二左右，所以常被用来做减脂或增肌期的蛋白来源。\n\n需要注意，165千卡是生鸡胸肉的数据；煎、烤后水分流失，每100克的数值会升高，具体取决于烹调方式和用油量。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3567,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "每100克鸡胸肉约165千卡。  这个热量在肉类里属于偏低的，主要因为脂肪只有3.6克，而蛋白质高达31克，碳水为0，属于典型的高蛋白低脂食材。同样重量的鸡胸肉，蛋白质含量大约相当于4个鸡蛋，热量却只有后者的三分之二左右，所以常被用来做减…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:32.13745185",
+      "createTime": "2027-01-01T21:13:30",
+      "updateTime": "2027-01-01T21:13:30",
+      "id": 3567,
+      "title": "鸡胸肉每100克大概多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

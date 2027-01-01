@@ -1,0 +1,5 @@
+21:10:41 I → POST /assistant/chat    200   1724ms
+21:10:41 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你的尿酸或肾脏情况。 如果你对虾蟹等甲壳类不过敏、平时吃海鲜没有不适，那海虾是可以吃的，它属于高蛋白、低脂肪的食材，每 100 克虾肉大约 90～100…
+21:10:41 I → DELETE /assistant/conversations/3447 200      6ms
+21:10:41 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3447,) | affected=2 | 49.8ms
+21:10:41 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3447,) | affected=1 | 0.8ms

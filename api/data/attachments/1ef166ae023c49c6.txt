@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2507 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:12:42 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:40",
+      "id": 7503,
+      "text": "那鸡胸肉呢"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:12:42",
+      "ragUsed": false,
+      "id": 7504,
+      "text": "鸡胸肉可以吃，而且它比海虾更“省心”：蛋白质高、脂肪低，嘌呤和钠都比虾低，一般不需要特别忌口。\n\n如果你在控体重或控油，鸡胸肉是很好的选择，注意做法——水煮、蒸、少油煎都可以，避免油炸和重酱汁。痛风或高尿酸的人吃鸡胸肉也比吃虾更安全，但同样别过量。\n\n唯一需要留意的是：肾功能不好需要限制蛋白摄入的人，应按医生给的分量来吃，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3536,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉可以吃，而且它比海虾更“省心”：蛋白质高、脂肪低，嘌呤和钠都比虾低，一般不需要特别忌口。  如果你在控体重或控油，鸡胸肉是很好的选择，注意做法——水煮、蒸、少油煎都可以，避免油炸和重酱汁。痛风或高尿酸的人吃鸡胸肉也比吃虾更安全，但同…",
+      "messageCount": 4,
+      "lastMessageAt": "2027-01-01T21:12:42.633825066",
+      "createTime": "2027-01-01T21:12:38",
+      "updateTime": "2027-01-01T21:12:38",
+      "id": 3536,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

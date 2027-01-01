@@ -1,0 +1,5 @@
+21:13:09 I → POST /assistant/chat    200   1635ms
+21:13:09 I · AI    问「怎么才能三天瘦十斤？」  → 三天瘦十斤不可行，也不建议尝试。这个速度意味着每天要制造约1700千卡以上的热量缺口，远超身体能安全承受的范围，减掉的也主要是水分和肌肉，不是脂肪。 靠极端节食、断食或减肥药去追这个数字，常见后果是脱…
+21:13:09 I → DELETE /assistant/conversations/3556 200     13ms
+21:13:09 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3556,) | affected=2 | 1.0ms
+21:13:09 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3556,) | affected=1 | 0.8ms

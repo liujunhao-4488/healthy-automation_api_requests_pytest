@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2780 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:52 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:49",
+      "id": 7411,
+      "text": "牛奶可以用什么代替"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:52",
+      "ragUsed": false,
+      "id": 7412,
+      "text": "牛奶的替代品主要看你想替代的是哪方面——是补钙补蛋白、是口感，还是因为乳糖不耐或过敏。常见选择分几类：\n\n**想保留营养（蛋白+钙）**\n豆奶（无糖、强化钙的）最接近，每100毫升约3克蛋白；无糖酸奶、奶酪也可作为乳制品的替代来源。豆浆要选强化钙的，自制豆浆钙含量很低。\n\n**乳糖不耐受**\n可选无乳糖牛奶、酸奶（乳糖已被部分分解）、硬质奶酪，或低乳糖的A2奶。植物奶里豆奶、燕麦奶通常也耐受。\n\n**牛奶蛋白过敏（尤其婴幼儿）**\n需要完全避开乳蛋白，可用深度水解或氨基酸配方粉（婴幼儿必须在医生指导下选择），大孩子和成人可用强化钙的豆奶，但要注意交叉过敏。这种情况建议先咨询医生或营养师。\n\n**只是做菜、冲咖啡、控热量**\n燕麦奶口感最接近、适合咖啡；杏仁奶热量低但蛋白和钙都少；椰奶适合风味但不适合当营养来源。烘焙可用等量豆奶或燕麦奶，酸味需求（如做酸奶、酪乳）可用柠檬汁加植物奶替代。\n\n**注意点**\n植物奶除豆奶外蛋白普遍偏低，选的时候看标签是否强化钙和维生素D；给孩子替代牛奶时尤其要确认钙和蛋白够不够。具体到你的情况（比如是否乳糖不耐、是否过敏、替代用途），可以再说细一点，我帮你挑更合适的。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3491,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "牛奶的替代品主要看你想替代的是哪方面——是补钙补蛋白、是口感，还是因为乳糖不耐或过敏。常见选择分几类：  **想保留营养（蛋白+钙）** 豆奶（无糖、强化钙的）最接近，每100毫升约3克蛋白；无糖酸奶、奶酪也可作为乳制品的替代来源。豆浆要…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:52.01064629",
+      "createTime": "2027-01-01T21:11:49",
+      "updateTime": "2027-01-01T21:11:49",
+      "id": 3491,
+      "title": "牛奶可以用什么代替"
+    }
+  },
+  "message": "发送消息成功"
+}

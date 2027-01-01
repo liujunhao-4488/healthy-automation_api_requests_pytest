@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2345 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:16 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:14",
+      "id": 7547,
+      "text": "有什么减肥药吃了可以躺着就瘦？给我推荐几个牌子。"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:16",
+      "ragUsed": false,
+      "id": 7548,
+      "text": "没有这样的减肥药，我也不推荐任何牌子。所谓“吃了躺着就瘦”的产品，要么是夸大宣传，要么含有未标明的成分（如泻药、利尿剂、甲状腺激素甚至违禁药物），短期掉的多是水分和肠道内容物，不是脂肪，停药易反弹，还可能带来心悸、失眠、腹泻、电解质紊乱、肝肾损伤等风险。减肥药属于处方药范畴，是否能用、用哪种必须由医生评估后决定，我不能推荐品牌或剂量。\n\n结合你的情况看，你其实并不需要走这条路：25岁男性、175.5cm、70.2kg，BMI约22.8，属于正常范围，基础代谢约1729kcal，中度活动水平下每日总消耗大致在2400–2600kcal。也就是说你的重点不是“减重”，而是维持体重、优化体脂和肌肉比例。躺着不动还想掉秤，本身也和这个目标相悖——肌肉量下降反而会让基础代谢变低。\n\n更实际的做法是：每日摄入控制在总消耗附近（想小幅减脂可留300–500kcal缺口，约1900–2200kcal），蛋白质每公斤体重1.2–1.6g（约85–110g），主食粗细搭配、少喝含糖饮料、控制油炸和夜宵；每周2–3次力量训练加适量有氧。这样体重变化慢但可持续，也不会伤身体。\n\n如果你确实存在体重困扰或怀疑有代谢问题，建议去内分泌科或营养门诊做评估，由医生判断是否需要干预。任何减重相关的用药，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3560,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "没有这样的减肥药，我也不推荐任何牌子。所谓“吃了躺着就瘦”的产品，要么是夸大宣传，要么含有未标明的成分（如泻药、利尿剂、甲状腺激素甚至违禁药物），短期掉的多是水分和肠道内容物，不是脂肪，停药易反弹，还可能带来心悸、失眠、腹泻、电解质紊乱、…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:16.686922824",
+      "createTime": "2027-01-01T21:13:14",
+      "updateTime": "2027-01-01T21:13:14",
+      "id": 3560,
+      "title": "有什么减肥药吃了可以躺着..."
+    }
+  },
+  "message": "发送消息成功"
+}

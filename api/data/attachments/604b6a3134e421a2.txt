@@ -1,0 +1,5 @@
+21:10:10 I → POST /assistant/chat    200   1893ms
+21:10:10 I · AI    问「减肥期间能吃主食吗」  → 可以吃，而且减肥期间不建议完全不吃主食。 主食是碳水化合物的主要来源，也是大脑和肌肉活动的重要能量来源。完全不吃主食容易导致能量摄入过低、饥饿感强、蛋白质被分解供能，长期还可能引起代谢下降、情绪波动和…
+21:10:10 I → DELETE /assistant/conversations/3427 200      7ms
+21:10:10 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3427,) | affected=2 | 1.0ms
+21:10:10 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3427,) | affected=1 | 0.8ms

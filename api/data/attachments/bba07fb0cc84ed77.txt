@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1541 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:30 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:29",
+      "id": 7385,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:30",
+      "ragUsed": false,
+      "id": 7386,
+      "text": "能不能吃海虾，主要取决于你有没有对虾类过敏，以及是否有需要限制嘌呤或蛋白摄入的情况。如果两者都没有，海虾是可以正常吃的，它属于优质蛋白来源，脂肪含量低，还含有硒、锌、碘等矿物质。\n\n需要注意的几点：一是如果以前吃虾出现过皮疹、嘴唇肿、喉咙发紧等反应，就不要再尝试，虾类过敏可能比较严重；二是痛风急性发作期或尿酸明显偏高时，海虾这类中高嘌呤食物要控制量，缓解期可少量吃，具体请以医生的建议为准；三是虾头、虾黄嘌呤和胆固醇相对更高，日常以吃虾肉为主更稳妥。\n\n做法上建议清蒸、白灼或少油快炒，少用油炸和重口味酱料；一定要彻底加热至虾肉变红、不透明，避免生食或半生食带来的寄生虫和细菌风险。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3478,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要取决于你有没有对虾类过敏，以及是否有需要限制嘌呤或蛋白摄入的情况。如果两者都没有，海虾是可以正常吃的，它属于优质蛋白来源，脂肪含量低，还含有硒、锌、碘等矿物质。  需要注意的几点：一是如果以前吃虾出现过皮疹、嘴唇肿、喉咙…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:30.909510813",
+      "createTime": "2027-01-01T21:11:29",
+      "updateTime": "2027-01-01T21:11:29",
+      "id": 3478,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

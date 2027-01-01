@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1730 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:11 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:09",
+      "id": 7359,
+      "text": "牛油果的热量高吗"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:11",
+      "ragUsed": false,
+      "id": 7360,
+      "text": "牛油果的热量在水果里确实偏高：每 100 克约 160 千卡，差不多是苹果、橙子这类水果的三倍左右。\n\n不过它的热量主要来自脂肪——每 100 克含脂肪 14.7 克，其中大部分是有益的不饱和脂肪酸；同时碳水只有 8.5 克、糖仅 0.7 克，升糖指数 GI 为 10，属于很低升糖的食物，膳食纤维也有 6.7 克，饱腹感比较强。\n\n所以判断它\"高不高\"要看怎么吃：如果拿它当普通水果大量吃，热量确实容易累积；但如果用它替代一部分黄油、沙拉酱、坚果等脂肪来源，或每次吃半个（约 70～80 克，热量 110～130 千卡）搭配主食蔬菜，反而是控糖、控油饮食里比较合适的选择。一般建议一天半个到一个即可。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3465,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "牛油果的热量在水果里确实偏高：每 100 克约 160 千卡，差不多是苹果、橙子这类水果的三倍左右。  不过它的热量主要来自脂肪——每 100 克含脂肪 14.7 克，其中大部分是有益的不饱和脂肪酸；同时碳水只有 8.5 克、糖仅 0.7…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:11.461248395",
+      "createTime": "2027-01-01T21:11:09",
+      "updateTime": "2027-01-01T21:11:09",
+      "id": 3465,
+      "title": "牛油果的热量高吗"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,32 @@
+HTTP 200　（耗时 4 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:14:12 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "role": "user",
+    "phone": null,
+    "createTime": "2027-01-01T21:14:13",
+    "updateTime": "2027-01-01T21:14:13",
+    "avatar": null,
+    "userId": 101470,
+    "email": "pf_5a0a07877a@example.com",
+    "username": "pf_5a0a07877a",
+    "status": 1
+  },
+  "message": "个人资料更新成功"
+}

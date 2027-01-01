@@ -1,0 +1,5 @@
+21:11:17 I → POST /assistant/chat    200   2957ms
+21:11:17 I · AI    问「我想控糖应该注意什么」  → 控糖的核心是三件事：控制精制糖和含糖饮料、让碳水来源更"慢"、把碳水和蛋白质/膳食纤维搭配着吃。具体来说： - **先砍掉"液体糖"**：含糖饮料、果汁、奶茶、甜味咖啡是升糖最快、最容易被忽略的部分，…
+21:11:17 I → DELETE /assistant/conversations/3467 200      6ms
+21:11:17 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3467,) | affected=2 | 4.1ms
+21:11:17 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3467,) | affected=1 | 23.7ms

@@ -1,0 +1,5 @@
+21:12:36 I → POST /assistant/chat    200   1878ms
+21:12:36 I · AI    问「我能吃海虾吗」     → 能不能吃海虾，主要取决于两点：你有没有海鲜过敏，以及你的身体状况（比如痛风、高尿酸、肾病等）。 如果对虾蟹类过敏，或者以前吃虾出现过皮疹、瘙痒、嘴唇肿、呼吸困难等反应，就不建议吃，这类过敏反应可能很严…
+21:12:36 I → DELETE /assistant/conversations/3534 200      6ms
+21:12:36 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3534,) | affected=2 | 1.1ms
+21:12:36 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3534,) | affected=1 | 0.7ms

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 979 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:38 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:38",
+      "id": 7321,
+      "text": "谢谢"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:39",
+      "ragUsed": false,
+      "id": 7322,
+      "text": "不客气。如果之后有食材替换、三餐搭配或控油控糖控钠方面的问题，随时可以问我。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3446,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不客气。如果之后有食材替换、三餐搭配或控油控糖控钠方面的问题，随时可以问我。",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:39.694936868",
+      "createTime": "2027-01-01T21:10:38",
+      "updateTime": "2027-01-01T21:10:38",
+      "id": 3446,
+      "title": "谢谢"
+    }
+  },
+  "message": "发送消息成功"
+}

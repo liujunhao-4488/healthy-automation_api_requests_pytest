@@ -1,0 +1,5 @@
+21:11:19 I → POST /assistant/chat    200   1747ms
+21:11:19 I · AI    问「我该吃多少鸡胸肉」  → 一次吃 100～150g 生重鸡胸肉比较合适，大约能提供 22～33g 蛋白质，热量在 110～165kcal 左右。 你 25 岁、身高 175.5cm、体重 70.2kg，BMI 22.8，属于正…
+21:11:19 I → DELETE /assistant/conversations/3468 200      6ms
+21:11:19 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3468,) | affected=2 | 1.1ms
+21:11:19 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3468,) | affected=1 | 0.6ms

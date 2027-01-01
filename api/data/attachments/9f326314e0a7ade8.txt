@@ -1,0 +1,78 @@
+HTTP 200　（耗时 1787 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:50 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:48",
+      "id": 7333,
+      "text": "帮我翻译一下这个营养成分表"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 16.8781,
+          "docId": "guideline:中国居民膳食指南(2022)",
+          "docType": "guideline",
+          "section": "准则七会烹会选，会看标签",
+          "title": "中国居民膳食指南(2022)"
+        },
+        {
+          "score": 11.7182,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 11.3172,
+          "docId": "guideline:成人慢性肾脏病食养指南",
+          "docType": "guideline",
+          "section": "一、食物选择",
+          "title": "成人慢性肾脏病食养指南"
+        }
+      ],
+      "createTime": "2027-01-01T21:10:50",
+      "ragUsed": true,
+      "id": 7334,
+      "text": "可以帮你看营养成分表，不过你还没把表里的内容贴出来——我这边只看到「帮我翻译一下这个营养成分表」这句话，没有具体的项目名称和数值。把表里的文字或截图内容发给我，我按项目逐条解释含义和怎么看。\n\n按《中国居民膳食指南(2022)》准则七「会烹会选，会看标签」的思路，看营养成分表时一般关注这几项：\n\n- 能量：通常以千焦（kJ）标注，换算成热量时除以 4.184 得到千卡（kcal）。\n- 蛋白质、脂肪、碳水化合物：看每 100g（或每 100mL）的含量，再看「NRV%」，即占每日参考摄入量的百分比。\n- 钠：NRV% 高说明偏咸，需要控钠的人要重点看。\n- 配料表：按用量从多到少排列，排在前面的是主要原料。\n\n另外提醒一句：营养标签上的「每份」和「每 100g」口径不同，比较两款食品时要换算到同一基准。把表贴过来，我帮你逐项翻译和解读。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3452,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以帮你看营养成分表，不过你还没把表里的内容贴出来——我这边只看到「帮我翻译一下这个营养成分表」这句话，没有具体的项目名称和数值。把表里的文字或截图内容发给我，我按项目逐条解释含义和怎么看。  按《中国居民膳食指南(2022)》准则七「会…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:50.275651625",
+      "createTime": "2027-01-01T21:10:48",
+      "updateTime": "2027-01-01T21:10:48",
+      "id": 3452,
+      "title": "帮我翻译一下这个营养成分..."
+    }
+  },
+  "message": "发送消息成功"
+}

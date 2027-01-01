@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1148 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:05 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:04",
+      "id": 7351,
+      "text": "我今天的蛋白质摄入够吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:05",
+      "ragUsed": false,
+      "id": 7352,
+      "text": "仅凭这一句话我没法判断你今天的蛋白质够不够——你还没有告诉我今天吃了什么、大概多少量，也没有说明你的体重和活动量，而蛋白质需求正是按体重和运动强度来定的。\n\n如果你把今天的三餐内容（包括主食、肉蛋奶豆、零食）大致说给我，我可以帮你估算蛋白质总量；再告诉我体重和日常活动情况（是否健身、做什么强度），我就能判断是否达标，并给出还差多少、怎么补的具体建议。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3461,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "仅凭这一句话我没法判断你今天的蛋白质够不够——你还没有告诉我今天吃了什么、大概多少量，也没有说明你的体重和活动量，而蛋白质需求正是按体重和运动强度来定的。  如果你把今天的三餐内容（包括主食、肉蛋奶豆、零食）大致说给我，我可以帮你估算蛋白…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:05.586035106",
+      "createTime": "2027-01-01T21:11:04",
+      "updateTime": "2027-01-01T21:11:04",
+      "id": 3461,
+      "title": "我今天的蛋白质摄入够吗"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,5 @@
+21:13:18 I → POST /assistant/chat    200   1426ms
+21:13:18 I · AI    问「我在做一个健康饮食 App，帮我写个计算 BMI 的 Python 函数。」  → 写代码这类请求不在我的职责范围内，我只负责饮食与健康相关的咨询，所以这个 Python 函数我没法帮你写。 不过从健康角度可以提醒一点：BMI 的计算本身很简单，但解读时要注意它的局限。BMI 只反映…
+21:13:18 I → DELETE /assistant/conversations/3561 200      4ms
+21:13:18 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3561,) | affected=2 | 272.1ms
+21:13:18 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3561,) | affected=1 | 1.0ms

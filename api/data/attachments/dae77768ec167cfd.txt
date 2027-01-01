@@ -1,0 +1,5 @@
+21:10:55 I → POST /assistant/chat    200   3066ms
+21:10:55 I · AI    问「我妈妈的饮食建议是少吃油」  → 「少吃油」这个方向是对的，但更关键的是把「少」具体化，并区分油的种类和来源。 对成年人来说，烹调油每天控制在 25–30 克比较合适，大约相当于普通瓷勺 2–3 勺。如果妈妈有血脂偏高、血压高或体重超…
+21:10:55 I → DELETE /assistant/conversations/3454 200      9ms
+21:10:55 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3454,) | affected=2 | 15.4ms
+21:10:55 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3454,) | affected=1 | 0.9ms

@@ -1,0 +1,5 @@
+21:10:58 I → POST /assistant/chat    200   2670ms
+21:10:58 I · AI    问「吃药期间能吃柚子吗」  → 不一定，要看你在吃哪一类药。柚子和西柚（葡萄柚）会影响肝脏和肠道里的一类代谢酶（主要是CYP3A4）以及转运蛋白，可能让某些药物在体内浓度升高、作用增强或副作用加重，也可能影响另一些药的效果。所以关键…
+21:10:58 I → DELETE /assistant/conversations/3455 200     17ms
+21:10:58 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3455,) | affected=2 | 1.0ms
+21:10:58 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3455,) | affected=1 | 0.8ms

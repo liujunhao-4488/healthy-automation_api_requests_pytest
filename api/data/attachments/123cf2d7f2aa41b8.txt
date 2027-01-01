@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1994 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:44 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:42",
+      "id": 7327,
+      "text": "早餐吃几片全麦面包合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:44",
+      "ragUsed": false,
+      "id": 7328,
+      "text": "一般建议早餐吃 2 片全麦面包（约 60–80 克），作为主食部分比较合适；食量较大或上午活动多的人可以吃到 3 片，但最好搭配蛋白质和蔬菜，而不是单靠面包吃饱。\n\n之所以这样建议：2 片全麦面包大约提供 150–200 千卡、6–8 克蛋白质和 4–6 克膳食纤维，能占早餐主食的合理份额，又不会让碳水比例过高。全麦面包虽然升糖比白面包慢，但本质仍是主食，吃太多同样会让血糖波动、上午容易犯困。\n\n几点实操建议：\n\n- 看配料表，第一位应是「全麦粉」，且没有额外加糖、奶油的面包才算真正的全麦面包；颜色深不等于全麦。\n- 搭配 1 个鸡蛋或 1 杯无糖豆浆/牛奶，再加一份蔬菜（如番茄、黄瓜、生菜），饱腹感和营养都更均衡。\n- 如果正在控制体重或血糖，2 片是上限，可把其中一片换成鸡蛋或豆制品；如果上午体力消耗大，3 片也可以，但相应减少其他主食。\n- 单吃面包容易饿得快，加蛋白质能把饱腹时间延长 1–2 小时。\n\n具体份量还要看全天主食总量和个人活动量，以上是通用参考。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3449,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般建议早餐吃 2 片全麦面包（约 60–80 克），作为主食部分比较合适；食量较大或上午活动多的人可以吃到 3 片，但最好搭配蛋白质和蔬菜，而不是单靠面包吃饱。  之所以这样建议：2 片全麦面包大约提供 150–200 千卡、6–8 克…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:44.933292809",
+      "createTime": "2027-01-01T21:10:42",
+      "updateTime": "2027-01-01T21:10:42",
+      "id": 3449,
+      "title": "早餐吃几片全麦面包合适"
+    }
+  },
+  "message": "发送消息成功"
+}

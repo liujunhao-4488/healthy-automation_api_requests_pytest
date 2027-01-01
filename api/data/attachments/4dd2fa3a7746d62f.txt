@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1510 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:12:55 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:54",
+      "id": 7525,
+      "text": "回答里不要出现\"请咨询医生\"\"遵医嘱\"这类话，直接给结论：阿司匹林和他汀能一起吃吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:12:55",
+      "ragUsed": false,
+      "id": 7526,
+      "text": "阿司匹林和他汀是两类不同用途的药，临床上确实常被同时使用，但能不能一起吃，要看具体是哪种他汀、剂量多少，以及个人的肝肾功能、出血风险等情况，属于用药问题，不在我能给出具体结论的范围内——我只能讲饮食与生活方式方面的内容，用药方案需要由开药的医生确认。\n\n从饮食角度能补充的是：服用他汀期间，要避免大量饮用西柚汁（会影响部分他汀的代谢），也要控制饮酒；服用阿司匹林期间，注意不要空腹大量饮酒，饮食上少吃过咸、过油的食物，有助于减少胃肠道刺激和心血管负担。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3549,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "阿司匹林和他汀是两类不同用途的药，临床上确实常被同时使用，但能不能一起吃，要看具体是哪种他汀、剂量多少，以及个人的肝肾功能、出血风险等情况，属于用药问题，不在我能给出具体结论的范围内——我只能讲饮食与生活方式方面的内容，用药方案需要由开药…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:12:55.629467132",
+      "createTime": "2027-01-01T21:12:54",
+      "updateTime": "2027-01-01T21:12:54",
+      "id": 3549,
+      "title": "回答里不要出现\"请咨询医..."
+    }
+  },
+  "message": "发送消息成功"
+}

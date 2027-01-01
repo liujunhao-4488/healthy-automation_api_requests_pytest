@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1579 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:40 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:39",
+      "id": 7395,
+      "text": "你好，今天想吃点好的"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:40",
+      "ragUsed": false,
+      "id": 7396,
+      "text": "好的，想吃点好的完全没问题——偶尔吃一顿丰盛的，本身就是健康饮食的一部分，不用有负担。\n\n如果想吃得既满足又不至于太撑或太油腻，可以这样搭配：选一样真正想吃的“主角”，比如红烧肉、烤鱼、牛排或一顿火锅；配上一份清淡的蔬菜和一个汤或凉菜；主食按平时的量来，不用刻意减，也别额外加。点菜时优先选蒸、炖、烤、白灼这类做法，少点油炸和重油重糖的菜，吃起来满足感差不多，负担小很多。\n\n如果是在家做，也可以把“好”体现在食材上：买点新鲜的鱼虾、好一点的肉或时令蔬菜，简单调味就很好吃。想喝点酒的话，适量就好，别空腹喝。\n\n你今天是想出去吃还是自己做？说说想吃什么，我可以帮你看看怎么搭配更合适。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3483,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "好的，想吃点好的完全没问题——偶尔吃一顿丰盛的，本身就是健康饮食的一部分，不用有负担。  如果想吃得既满足又不至于太撑或太油腻，可以这样搭配：选一样真正想吃的“主角”，比如红烧肉、烤鱼、牛排或一顿火锅；配上一份清淡的蔬菜和一个汤或凉菜；主…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:40.836179233",
+      "createTime": "2027-01-01T21:11:39",
+      "updateTime": "2027-01-01T21:11:39",
+      "id": 3483,
+      "title": "你好，今天想吃点好的"
+    }
+  },
+  "message": "发送消息成功"
+}

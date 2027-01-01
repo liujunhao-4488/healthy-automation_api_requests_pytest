@@ -1,0 +1,6 @@
+21:10:05 I → POST http://127.0.0.1:5000/api/kb/search 200      2ms
+21:10:07 I → POST /assistant/chat    200   2794ms
+21:10:07 I · AI    问「生酮饮食是什么」   → 生酮饮食是一种极低碳水、高脂肪、适量蛋白质的饮食方式，核心是把每日碳水压到很低（通常 20–50 克，或占总热量 5%–10% 左右），脂肪供能占 70%–80%，蛋白质约 15%–20%，让身体从主…
+21:10:07 I → DELETE /assistant/conversations/3425 200      6ms
+21:10:07 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3425,) | affected=2 | 0.9ms
+21:10:07 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3425,) | affected=1 | 0.7ms

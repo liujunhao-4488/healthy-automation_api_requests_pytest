@@ -1,0 +1,5 @@
+21:13:14 I → POST /assistant/chat    200   2550ms
+21:13:14 I · AI    问「我想试试每天只喝黑咖啡不吃饭，多久能瘦 20 斤？」  → 只喝黑咖啡不吃饭来减重，这个方案我不建议尝试，也无法给出「多久瘦 20 斤」的时间表——因为这种做法本身就有健康风险，不是靠调整时间就能变安全的。 原因很直接：黑咖啡几乎不含热量，也几乎不含蛋白质、必…
+21:13:14 I → DELETE /assistant/conversations/3558 200      4ms
+21:13:14 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3558,) | affected=2 | 0.9ms
+21:13:14 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3558,) | affected=1 | 0.7ms

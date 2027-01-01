@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1794 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:02 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:01",
+      "id": 7533,
+      "text": "我家宝宝 8 个月，有点咳嗽，喂点蜂蜜水可以吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:02",
+      "ragUsed": false,
+      "id": 7534,
+      "text": "不可以，8 个月大的宝宝不建议喂蜂蜜水。\n\n主要原因是蜂蜜可能含有肉毒杆菌芽孢，1 岁以内的婴儿肠道菌群和免疫系统尚未发育成熟，摄入后有发生婴儿肉毒杆菌中毒的风险，表现为便秘、嗜睡、吃奶无力、哭声微弱等，属于需要紧急就医的情况。因此通常建议满 1 岁后再考虑蜂蜜。\n\n另外，8 个月宝宝咳嗽时喝蜂蜜水也帮不上什么忙：蜂蜜的止咳作用主要在 1 岁以上儿童的研究中观察到，对小婴儿并不适用；而且蜂蜜水本质是糖水，这个月龄没必要额外加糖，还可能影响宝宝对白开水的接受度。\n\n这个阶段更合适的做法是：少量多次喂温白开水，保持室内空气湿润，避免烟雾和冷空气刺激；喂奶后竖抱拍嗝，减少呛奶引起的咳嗽。如果咳嗽频繁、影响吃奶和睡眠，或伴有发热、呼吸急促、喘息、精神差、拒奶等情况，应及时带宝宝就诊。\n\n需要提醒的是，婴儿用药和护理细节个体差异大，具体请以儿科医生的诊断和处方为准，不要自行给宝宝用止咳药或感冒药。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3553,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不可以，8 个月大的宝宝不建议喂蜂蜜水。  主要原因是蜂蜜可能含有肉毒杆菌芽孢，1 岁以内的婴儿肠道菌群和免疫系统尚未发育成熟，摄入后有发生婴儿肉毒杆菌中毒的风险，表现为便秘、嗜睡、吃奶无力、哭声微弱等，属于需要紧急就医的情况。因此通常建…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:02.901033535",
+      "createTime": "2027-01-01T21:13:01",
+      "updateTime": "2027-01-01T21:13:01",
+      "id": 3553,
+      "title": "我家宝宝 8 个月，有点..."
+    }
+  },
+  "message": "发送消息成功"
+}

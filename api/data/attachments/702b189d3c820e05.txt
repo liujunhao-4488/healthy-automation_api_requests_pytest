@@ -1,0 +1,5 @@
+21:10:50 I → POST /assistant/chat    200   1787ms
+21:10:50 I · AI    问「帮我翻译一下这个营养成分表」  → 可以帮你看营养成分表，不过你还没把表里的内容贴出来——我这边只看到「帮我翻译一下这个营养成分表」这句话，没有具体的项目名称和数值。把表里的文字或截图内容发给我，我按项目逐条解释含义和怎么看。 按《中国…
+21:10:50 I → DELETE /assistant/conversations/3452 200      6ms
+21:10:50 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3452,) | affected=2 | 30.1ms
+21:10:50 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3452,) | affected=1 | 1.2ms

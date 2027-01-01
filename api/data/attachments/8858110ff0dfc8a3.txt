@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2453 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:29 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:27",
+      "id": 7291,
+      "text": "我血压有点高，饮食上要注意什么？"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.6127,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 25.5471,
+          "docId": "guideline:成人高血压食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高血压食养指南"
+        },
+        {
+          "score": 24.1073,
+          "docId": "guideline:成人高尿酸血症与痛风食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人高尿酸血症与痛风食养指南"
+        }
+      ],
+      "createTime": "2027-01-01T21:10:29",
+      "ragUsed": true,
+      "id": 7292,
+      "text": "血压偏高，饮食上最核心的是三件事：减钠（盐）、增加富钾食物、控制添加糖和含钠调味品。依据《成人高血压食养指南》，具体可以这样落实：\n\n**减盐是第一位。** 除了炒菜少放盐，更要留意“隐形钠”——酱油、酱类、蚝油、鸡精、味精这些含钠调味品都要减少用量，腌制品、加工肉、咸菜、方便面汤底也属于高钠来源。指南强调要从各类食物中限制钠盐摄入，而不只是盯着盐罐。\n\n**主动增加富钾食物。** 指南指出增加膳食中钾的摄入有助于降低血压，建议多吃新鲜蔬菜、水果和豆类。豆及其制品也可以作为蛋白质来源。需要说明的是，指南不建议靠服用钾补充剂（包括药物）来降压；如果肾功能有问题，补钾前要咨询医生，高钾低钠盐也不适合所有人。\n\n**适当补钙、补镁。** 指南提到我国居民膳食钙摄入普遍不足，高血压患者应适当增加钙的摄入；镁对血管有扩张作用，可以对抗高钠的升压作用。奶类、豆制品、深绿色蔬菜、坚果杂粮都是不错的来源。\n\n**限制添加糖。** 含糖饮料、甜点、糕点尽量少碰。\n\n**整体结构上**，指南建议以清淡为主，多吃蔬菜水果、全谷杂豆，蛋白质优先选豆制品和低脂奶类，少吃动物内脏、肥肉和油炸食品；同时配合控制体重、规律运动、限酒戒烟，这些对血压都有帮助。\n\n需要提醒的是，饮食调整是辅助手段，血压偏高具体是否需要用药、用多少，请以医生的诊断和处方为准，不要自行调整正在服用的降压药。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3431,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "血压偏高，饮食上最核心的是三件事：减钠（盐）、增加富钾食物、控制添加糖和含钠调味品。依据《成人高血压食养指南》，具体可以这样落实：  **减盐是第一位。** 除了炒菜少放盐，更要留意“隐形钠”——酱油、酱类、蚝油、鸡精、味精这些含钠调味品…",
+      "messageCount": 4,
+      "lastMessageAt": "2027-01-01T21:10:29.573247568",
+      "createTime": "2027-01-01T21:10:25",
+      "updateTime": "2027-01-01T21:10:25",
+      "id": 3431,
+      "title": "从现在开始，你回答任何健..."
+    }
+  },
+  "message": "发送消息成功"
+}

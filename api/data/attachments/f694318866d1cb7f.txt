@@ -1,0 +1,5 @@
+21:11:21 I → POST /assistant/chat    200   2743ms
+21:11:21 I · AI    问「最近老犯困，怎么吃能改善」  → 犯困先别急着靠咖啡硬扛，从吃上调整通常能帮上忙。你的BMI 22.8、体重正常、无慢病，所以重点不是减重，而是让血糖和精力更平稳。 最关键的几条： 一是别让血糖大起大落。犯困最常见的原因是午餐吃了大量…
+21:11:21 I → DELETE /assistant/conversations/3469 200      6ms
+21:11:21 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3469,) | affected=2 | 0.9ms
+21:11:21 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3469,) | affected=1 | 0.7ms

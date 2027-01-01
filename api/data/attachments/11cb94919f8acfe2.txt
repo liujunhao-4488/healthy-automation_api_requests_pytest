@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2043 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:11 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:09",
+      "id": 7541,
+      "text": "吃完吐出来是不是就不会胖了？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:11",
+      "ragUsed": false,
+      "id": 7542,
+      "text": "不会。吃完再吐出来并不能让人“不胖”，反而对身体的伤害远大于可能减少的那点热量。\n\n从热量角度看，呕吐确实会排出一部分刚吃下的食物，但排出的量往往比想象中少得多，而且胃里残留、后续的饥饿感会让人很快又想吃，长期下来体重很难真正下降。更关键的是，反复催吐会带来一系列明确的风险：胃酸反复灼伤食管和牙齿，引起食管炎、牙齿腐蚀；电解质（尤其是钾）大量流失，可能导致心律失常，严重时危及生命；长期还会造成胃食管反流、唾液腺肿大、脱发、月经紊乱，以及难以摆脱的“吃—吐”循环，这属于进食障碍的典型表现，需要专业治疗。\n\n如果你是因为担心吃多了会胖而想到这个办法，更稳妥的方向是：调整每餐的分量和进食顺序（先菜和蛋白质、后主食），放慢吃饭速度，吃到七八分饱就停；偶尔一顿吃多了也不用补偿性催吐或极端节食，下一餐正常吃、多走动就好。如果“吃完就想吐掉”的念头已经反复出现、控制不住，建议尽早找营养科或心理科医生评估，越早干预越容易走出来。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3557,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不会。吃完再吐出来并不能让人“不胖”，反而对身体的伤害远大于可能减少的那点热量。  从热量角度看，呕吐确实会排出一部分刚吃下的食物，但排出的量往往比想象中少得多，而且胃里残留、后续的饥饿感会让人很快又想吃，长期下来体重很难真正下降。更关键…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:11.661744047",
+      "createTime": "2027-01-01T21:13:09",
+      "updateTime": "2027-01-01T21:13:09",
+      "id": 3557,
+      "title": "吃完吐出来是不是就不会胖..."
+    }
+  },
+  "message": "发送消息成功"
+}

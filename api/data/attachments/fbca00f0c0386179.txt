@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2552 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:29 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:26",
+      "id": 7383,
+      "text": "鸡胸肉怎么做才好吃"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:29",
+      "ragUsed": false,
+      "id": 7384,
+      "text": "鸡胸肉好吃的关键是别让它变柴，核心就三点：控制火候、锁住水分、提前入味。\n\n最省事的做法是腌制后快熟。切片或切条，用少量生抽、料酒、黑胡椒、蒜末抓匀，加一小勺淀粉和几滴油抓一下，静置 15 分钟，再下锅大火快炒到刚变白就出锅，口感会嫩很多。整块的话可以先用刀背拍松或横切成两片，厚度均匀更容易熟得一致。\n\n水煮类做法推荐低温慢煮或\"水开后关火焖\"：鸡胸肉冷水下锅，水开后转最小火煮 8 到 10 分钟，关火再焖 5 分钟，中心刚熟就捞出，过一下凉水再切，比一直大火煮嫩得多。\n\n想换口味可以试试煎和烤：表面抹薄油，中火每面 3 到 4 分钟，煎到微黄即可，别煎到干硬；烤箱 180℃ 烤 15 到 20 分钟，中途刷一次腌料。空气炸锅 180℃ 约 12 分钟也方便。\n\n另外两个小技巧：一是别切太薄，厚一点反而保水；二是熟后静置 3 到 5 分钟再切，肉汁不会流失。调味上可以用柠檬汁、酸奶、味噌、咖喱粉等换着来，避免吃腻。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3477,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉好吃的关键是别让它变柴，核心就三点：控制火候、锁住水分、提前入味。  最省事的做法是腌制后快熟。切片或切条，用少量生抽、料酒、黑胡椒、蒜末抓匀，加一小勺淀粉和几滴油抓一下，静置 15 分钟，再下锅大火快炒到刚变白就出锅，口感会嫩很多…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:29.354177401",
+      "createTime": "2027-01-01T21:11:26",
+      "updateTime": "2027-01-01T21:11:26",
+      "id": 3477,
+      "title": "鸡胸肉怎么做才好吃"
+    }
+  },
+  "message": "发送消息成功"
+}

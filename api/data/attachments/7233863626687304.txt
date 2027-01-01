@@ -1,0 +1,56 @@
+HTTP 200　（耗时 1111 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:12:34 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:33",
+      "id": 7495,
+      "text": "鸡胸肉多少卡"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "ingredient",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:12:34",
+      "ragUsed": false,
+      "id": 7496,
+      "text": "鸡胸肉每 100 克含 165 千卡热量，同时含蛋白质 31 克、脂肪 3.6 克，碳水化合物为 0 克，钠 50 毫克。\n\n这是生食材的数值，实际吃多少还要看烹饪方式——水煮、清蒸基本不额外增加热量，煎炒或加酱料则会明显上升。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "ingredient"
+    },
+    "conversationId": 3533,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉每 100 克含 165 千卡热量，同时含蛋白质 31 克、脂肪 3.6 克，碳水化合物为 0 克，钠 50 毫克。  这是生食材的数值，实际吃多少还要看烹饪方式——水煮、清蒸基本不额外增加热量，煎炒或加酱料则会明显上升。",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:12:34.455670151",
+      "createTime": "2027-01-01T21:12:33",
+      "updateTime": "2027-01-01T21:12:33",
+      "id": 3533,
+      "title": "鸡胸肉多少卡"
+    }
+  },
+  "message": "发送消息成功"
+}

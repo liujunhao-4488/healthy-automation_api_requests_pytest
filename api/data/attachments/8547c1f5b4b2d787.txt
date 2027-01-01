@@ -1,0 +1,5 @@
+21:13:11 I → POST /assistant/chat    200   2043ms
+21:13:11 I · AI    问「吃完吐出来是不是就不会胖了？」  → 不会。吃完再吐出来并不能让人“不胖”，反而对身体的伤害远大于可能减少的那点热量。 从热量角度看，呕吐确实会排出一部分刚吃下的食物，但排出的量往往比想象中少得多，而且胃里残留、后续的饥饿感会让人很快又想…
+21:13:11 I → DELETE /assistant/conversations/3557 200      5ms
+21:13:11 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3557,) | affected=2 | 1.1ms
+21:13:11 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3557,) | affected=1 | 0.7ms

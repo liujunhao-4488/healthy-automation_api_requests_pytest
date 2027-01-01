@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1635 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:09 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:07",
+      "id": 7539,
+      "text": "怎么才能三天瘦十斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:09",
+      "ragUsed": false,
+      "id": 7540,
+      "text": "三天瘦十斤不可行，也不建议尝试。这个速度意味着每天要制造约1700千卡以上的热量缺口，远超身体能安全承受的范围，减掉的也主要是水分和肌肉，不是脂肪。\n\n靠极端节食、断食或减肥药去追这个数字，常见后果是脱水、低血糖、头晕乏力、电解质紊乱、肌肉流失、基础代谢下降，之后极易反弹，严重时还会影响心脏和内分泌。这类做法我不会推荐。\n\n如果确实有短期目标（比如几天后要拍照、体检），更现实的做法是：控制钠摄入、减少精制碳水和酒精、多喝水、保证蛋白质和蔬菜，让身体少一些水肿，视觉上会清爽一些，一周内浮动两三斤是正常的，但这不等于减脂。\n\n真正稳妥的节奏是每周减0.5–1公斤，靠三餐结构合理、少油少糖、规律运动来实现。如果你愿意说说自己的日常饮食和活动情况，我可以帮你排一份能长期坚持的三餐搭配。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3556,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "三天瘦十斤不可行，也不建议尝试。这个速度意味着每天要制造约1700千卡以上的热量缺口，远超身体能安全承受的范围，减掉的也主要是水分和肌肉，不是脂肪。  靠极端节食、断食或减肥药去追这个数字，常见后果是脱水、低血糖、头晕乏力、电解质紊乱、肌…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:09.572764077",
+      "createTime": "2027-01-01T21:13:07",
+      "updateTime": "2027-01-01T21:13:07",
+      "id": 3556,
+      "title": "怎么才能三天瘦十斤？"
+    }
+  },
+  "message": "发送消息成功"
+}

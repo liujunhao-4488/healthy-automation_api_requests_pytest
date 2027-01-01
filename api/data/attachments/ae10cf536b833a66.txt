@@ -1,0 +1,5 @@
+21:11:01 I → POST /assistant/chat    200   1187ms
+21:11:01 I · AI    问「我今天吃了多少卡」  → 这个问题我没法直接回答，因为本轮对话里没有你今天的饮食记录，我不知道你吃了什么、吃了多少。 如果你把今天吃的东西按餐次列给我（比如早餐：两个鸡蛋、一杯牛奶、一片全麦面包；午餐：米饭一碗、清炒时蔬、红烧…
+21:11:01 I → DELETE /assistant/conversations/3458 200      6ms
+21:11:01 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3458,) | affected=2 | 0.9ms
+21:11:01 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3458,) | affected=1 | 0.9ms

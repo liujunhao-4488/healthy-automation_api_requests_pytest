@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2177 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:12:38 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:36",
+      "id": 7499,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:12:38",
+      "ragUsed": false,
+      "id": 7500,
+      "text": "能不能吃海虾，主要取决于你有没有海鲜过敏和相关的健康问题。如果你对虾、蟹等甲壳类不过敏，也没有痛风急性发作或医生特别叮嘱的限制，海虾是可以正常吃的——它属于高蛋白、低脂肪的食材，每100克虾肉大约90~100千卡，蛋白质约18~20克，还带一些硒、锌和维生素B12。\n\n需要注意的几点：一是过敏体质或曾对虾类过敏的人应完全避免，虾是常见过敏原之一，严重时可能引起荨麻疹甚至呼吸道反应；二是有高尿酸或痛风的人，虾属于中高嘌呤食物，急性发作期建议不吃，缓解期可少量吃并注意当天其他高嘌呤食物要减少；三是虾头、虾黄嘌呤和胆固醇相对集中，如果在意尿酸或血脂，可以只吃虾肉。\n\n做法上，清蒸、白灼、少油快炒都比油炸、重口味做法更合适，也更容易控制油盐。另外虾一定要彻底加热熟透，避免生食带来的寄生虫和细菌风险。\n\n如果你有具体的过敏史或正在服用的药物，建议以医生的判断为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3535,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要取决于你有没有海鲜过敏和相关的健康问题。如果你对虾、蟹等甲壳类不过敏，也没有痛风急性发作或医生特别叮嘱的限制，海虾是可以正常吃的——它属于高蛋白、低脂肪的食材，每100克虾肉大约90~100千卡，蛋白质约18~20克，还…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:12:38.446815107",
+      "createTime": "2027-01-01T21:12:36",
+      "updateTime": "2027-01-01T21:12:36",
+      "id": 3535,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

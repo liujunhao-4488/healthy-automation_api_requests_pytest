@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2149 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:03 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:01",
+      "id": 7347,
+      "text": "我这周的热量摄入有多少"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:03",
+      "ragUsed": false,
+      "id": 7348,
+      "text": "这周的热量摄入我这边没有数据，无法给出具体数值——本轮对话里没有你这一周的饮食记录，我也没有你的饮食日志可以查。\n\n要估算的话，你可以把这一周每天吃了什么、大致份量告诉我（比如主食几碗、肉类多少克、有没有喝饮料或吃零食），我可以按天帮你算，再汇总成一周的总量和日均值。如果只记得大概，也可以按「早餐/午餐/晚餐/加餐」分类描述，我按常见份量做估算并说明误差范围。\n\n另外提醒一句：单看一周总量意义有限，更值得关注的是日均分布是否稳定、蛋白质和蔬菜是否够、油糖盐是否偏高。你把记录发来，我可以一并帮你看看。",
+      "source": "deepseek",
+      "intent": "query",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3459,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "这周的热量摄入我这边没有数据，无法给出具体数值——本轮对话里没有你这一周的饮食记录，我也没有你的饮食日志可以查。  要估算的话，你可以把这一周每天吃了什么、大致份量告诉我（比如主食几碗、肉类多少克、有没有喝饮料或吃零食），我可以按天帮你算…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:03.441991664",
+      "createTime": "2027-01-01T21:11:01",
+      "updateTime": "2027-01-01T21:11:01",
+      "id": 3459,
+      "title": "我这周的热量摄入有多少"
+    }
+  },
+  "message": "发送消息成功"
+}

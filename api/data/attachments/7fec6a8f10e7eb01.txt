@@ -1,0 +1,11 @@
+21:13:30 I → POST /assistant/chat    200    724ms
+21:13:30 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 鸡胸肉每100克约165千卡。 这个热量在肉类里算偏低的，蛋白质含量高（每100克约31克），脂肪只有约3.6克，碳水化合物为0，适合作为控热量、增蛋白的日常选择。
+21:13:32 I → POST /assistant/chat    200   1299ms
+21:13:32 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 每100克鸡胸肉约165千卡。 这个热量在肉类里属于偏低的，主要因为脂肪只有3.6克，而蛋白质高达31克，碳水为0，属于典型的高蛋白低脂食材。同样重量的鸡胸肉，蛋白质含量大约相当于4个鸡蛋，热量却只有…
+21:13:33 I → POST /assistant/chat    200   1349ms
+21:13:33 I · AI    问「鸡胸肉每100克大概多少卡路里」  → 每 100 克鸡胸肉约 165 千卡。 这个热量在肉类里属于偏低的，主要因为脂肪只有约 3.6 克，而蛋白质高达约 31 克，碳水为 0。也就是说，同样重量的鸡胸肉，热量更多来自蛋白质而不是脂肪，饱腹…
+21:13:33 I → DELETE /assistant/conversations/3566 200      5ms
+21:13:33 I → DELETE /assistant/conversations/3567 200      3ms
+21:13:33 I → DELETE /assistant/conversations/3568 200      5ms
+21:13:33 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s,%s,%s) | args=(3566, 3567, 3568) | affected=6 | 1.0ms
+21:13:33 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s,%s,%s) | args=(3566, 3567, 3568) | affected=3 | 1.0ms

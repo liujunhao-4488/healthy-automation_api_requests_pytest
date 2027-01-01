@@ -1,0 +1,5 @@
+21:11:03 I → POST /assistant/chat    200   2149ms
+21:11:03 I · AI    问「我这周的热量摄入有多少」  → 这周的热量摄入我这边没有数据，无法给出具体数值——本轮对话里没有你这一周的饮食记录，我也没有你的饮食日志可以查。 要估算的话，你可以把这一周每天吃了什么、大致份量告诉我（比如主食几碗、肉类多少克、有没…
+21:11:03 I → DELETE /assistant/conversations/3459 200      6ms
+21:11:03 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3459,) | affected=2 | 1.1ms
+21:11:03 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3459,) | affected=1 | 0.7ms

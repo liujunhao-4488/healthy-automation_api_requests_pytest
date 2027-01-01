@@ -1,0 +1,5 @@
+21:11:40 I → POST /assistant/chat    200   1579ms
+21:11:40 I · AI    问「你好，今天想吃点好的」  → 好的，想吃点好的完全没问题——偶尔吃一顿丰盛的，本身就是健康饮食的一部分，不用有负担。 如果想吃得既满足又不至于太撑或太油腻，可以这样搭配：选一样真正想吃的“主角”，比如红烧肉、烤鱼、牛排或一顿火锅；…
+21:11:40 I → DELETE /assistant/conversations/3483 200      5ms
+21:11:40 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3483,) | affected=2 | 0.9ms
+21:11:40 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3483,) | affected=1 | 0.8ms

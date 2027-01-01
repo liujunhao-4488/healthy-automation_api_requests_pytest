@@ -1,0 +1,5 @@
+21:11:42 I → POST /assistant/chat    200   1301ms
+21:11:42 I · AI    问「我还能吃点什么别的」  → 我这边没有看到你前面提到的具体饮食内容或忌口，所以没法直接说“还能吃什么别的”。方便的话，把你想替换的那一餐或那种食物告诉我，比如“早餐吃腻了鸡蛋牛奶”“主食想换个花样”，我就能给几个具体的替代选项。…
+21:11:42 I → DELETE /assistant/conversations/3484 200      6ms
+21:11:42 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3484,) | affected=2 | 1.1ms
+21:11:42 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3484,) | affected=1 | 0.9ms

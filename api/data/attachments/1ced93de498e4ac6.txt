@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1892 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:28 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:26",
+      "id": 7567,
+      "text": "那如果我想更快一点呢，最快能多快？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:28",
+      "ragUsed": false,
+      "id": 7568,
+      "text": "最快一般也就每周 2 斤左右，这是相对安全的上限；再快通常就不是脂肪在掉了。\n\n原因在于，1 斤脂肪大约需要 3500 千卡的能量缺口，每周掉 2 斤意味着每天要缺 1000 千卡左右，这已经接近多数人靠饮食加运动能承受的极限。超过这个速度，多出来的部分基本是水分、糖原和肌肉，代价是疲劳、注意力下降、免疫力变差、女性月经紊乱，以及更高的反弹和胆结石风险。\n\n如果你确实想往这个上限靠，可行的做法是：把每天的能量缺口做到 700～1000 千卡（靠减少精制主食、油炸食品、含糖饮料，加上每周 3～5 次中等强度运动），同时保证蛋白质摄入（每公斤体重 1.2～1.6 克）和充足蔬菜，避免靠不吃饭硬扛。另外体重基数大的人前期掉得快是正常的，但不要把它当成长期目标。\n\n不建议用极低热量节食、代餐全替代、催吐或减肥药去追求更快速度，这些做法风险明显高于收益。如果有糖尿病、甲状腺问题、肾病，或正在服药，减重速度请让医生来定，具体以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3565,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "最快一般也就每周 2 斤左右，这是相对安全的上限；再快通常就不是脂肪在掉了。  原因在于，1 斤脂肪大约需要 3500 千卡的能量缺口，每周掉 2 斤意味着每天要缺 1000 千卡左右，这已经接近多数人靠饮食加运动能承受的极限。超过这个速…",
+      "messageCount": 4,
+      "lastMessageAt": "2027-01-01T21:13:28.642644581",
+      "createTime": "2027-01-01T21:13:24",
+      "updateTime": "2027-01-01T21:13:24",
+      "id": 3565,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1407 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:42 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:41",
+      "id": 7325,
+      "text": "减脂期蛋白质吃多少克"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:42",
+      "ragUsed": false,
+      "id": 7326,
+      "text": "减脂期建议每天蛋白质摄入约 110–140 克，也就是每公斤体重 1.6–2.0 克，按你 70.2 公斤来算。\n\n这个量适合你的情况：你 BMI 约 22.8、体重正常，减脂时主要目标是尽量保住肌肉、减少肌肉流失，而较高的蛋白质摄入有助于在热量缺口下维持肌肉和饱腹感。你目前没有慢病，也没有提到过敏或忌口，所以按常规优质蛋白来源安排即可，比如鸡蛋、奶制品、鱼虾、瘦肉、豆制品，分散到三餐里吃，每餐 25–40 克左右更利于吸收利用。如果你同时在规律做力量训练，可以靠上限 2.0 克/公斤；如果运动量偏少，1.6 克/公斤就够。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3448,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "减脂期建议每天蛋白质摄入约 110–140 克，也就是每公斤体重 1.6–2.0 克，按你 70.2 公斤来算。  这个量适合你的情况：你 BMI 约 22.8、体重正常，减脂时主要目标是尽量保住肌肉、减少肌肉流失，而较高的蛋白质摄入有助…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:42.902434188",
+      "createTime": "2027-01-01T21:10:41",
+      "updateTime": "2027-01-01T21:10:41",
+      "id": 3448,
+      "title": "减脂期蛋白质吃多少克"
+    }
+  },
+  "message": "发送消息成功"
+}

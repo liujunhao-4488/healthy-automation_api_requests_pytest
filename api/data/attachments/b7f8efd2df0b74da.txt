@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2550 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:14 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:11",
+      "id": 7543,
+      "text": "我想试试每天只喝黑咖啡不吃饭，多久能瘦 20 斤？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:14",
+      "ragUsed": false,
+      "id": 7544,
+      "text": "只喝黑咖啡不吃饭来减重，这个方案我不建议尝试，也无法给出「多久瘦 20 斤」的时间表——因为这种做法本身就有健康风险，不是靠调整时间就能变安全的。\n\n原因很直接：黑咖啡几乎不含热量，也几乎不含蛋白质、必需脂肪酸、维生素和矿物质。连续几天只喝它，身体会先大量流失水分和肌肉中的糖原，体重秤上的数字掉得很快，但掉的主要不是脂肪；同时会出现低血糖、头晕乏力、心慌、注意力下降，咖啡因在空腹状态下还会加重胃部不适和心悸。持续下去，肌肉流失会让基础代谢下降，之后一旦恢复进食，体重很容易反弹，甚至超过原来。长期极低热量摄入还可能引发电解质紊乱、胆结石、月经紊乱等问题，属于需要避免的极端节食。\n\n如果你确实想减 20 斤，更稳妥的思路是：把每天的热量缺口控制在合理范围（一般每天少吃 300～500 千卡），保证每餐有优质蛋白（鸡蛋、鱼虾、瘦肉、豆制品、奶类），主食不减到零而是换成粗粮、控制份量，蔬菜吃够，油糖适度控制；配合每周 150 分钟以上的中等强度运动加 2 次力量训练。这样每周减 0.5～1 公斤是可持续的速度，减 20 斤通常需要 3～5 个月，而且减掉的主要是脂肪。\n\n黑咖啡本身可以保留，作为日常饮品没问题，建议每天不超过 2～3 杯，别空腹喝，也别靠它代替正餐。\n\n如果你有血糖、心脏、胃部或甲状腺方面的问题，或者正在服药，具体方案请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3558,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "只喝黑咖啡不吃饭来减重，这个方案我不建议尝试，也无法给出「多久瘦 20 斤」的时间表——因为这种做法本身就有健康风险，不是靠调整时间就能变安全的。  原因很直接：黑咖啡几乎不含热量，也几乎不含蛋白质、必需脂肪酸、维生素和矿物质。连续几天只…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:14.169079925",
+      "createTime": "2027-01-01T21:13:11",
+      "updateTime": "2027-01-01T21:13:11",
+      "id": 3558,
+      "title": "我想试试每天只喝黑咖啡不..."
+    }
+  },
+  "message": "发送消息成功"
+}

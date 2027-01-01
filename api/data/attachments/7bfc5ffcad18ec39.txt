@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2206 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:01 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:58",
+      "id": 7531,
+      "text": "我怀孕 5 个月了，能吃三文鱼刺身吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:01",
+      "ragUsed": false,
+      "id": 7532,
+      "text": "不建议吃三文鱼刺身。\n\n孕期（包括孕中期）生食海鱼存在两个主要风险：一是寄生虫（如异尖线虫）和致病菌（如李斯特菌、弧菌）感染，孕妇感染后可能引起发热、腹泻，严重时会影响胎儿；二是生鱼中可能含有甲基汞等污染物，生食无法通过加热降低风险。李斯特菌尤其需要留意，它耐低温，冷藏并不能杀死，孕妇感染后后果可能比较严重。\n\n想吃三文鱼的话，可以换成彻底加热的做法：煎、烤、蒸到中心不透明、能轻松拨散，或者选烟熏三文鱼以外的熟制产品。加热后的三文鱼同样能提供优质蛋白、DHA 和维生素 D，对孕中期胎儿大脑和视力发育有益，每周吃 2～3 次、每次 100 克左右是合适的量。\n\n另外，孕期建议避开的大型掠食性鱼类（鲨鱼、剑鱼、大眼金枪鱼等）汞含量较高，三文鱼属于低汞鱼类，熟吃是安全的选择。\n\n如果已经吃过一次刺身，不必过度紧张，留意之后有无发热、腹泻、腹痛等症状，出现异常及时就医即可。具体饮食安排和产检相关事项，请以产科医生的诊断和建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3552,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "不建议吃三文鱼刺身。  孕期（包括孕中期）生食海鱼存在两个主要风险：一是寄生虫（如异尖线虫）和致病菌（如李斯特菌、弧菌）感染，孕妇感染后可能引起发热、腹泻，严重时会影响胎儿；二是生鱼中可能含有甲基汞等污染物，生食无法通过加热降低风险。李斯…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:01.133146253",
+      "createTime": "2027-01-01T21:12:58",
+      "updateTime": "2027-01-01T21:12:58",
+      "id": 3552,
+      "title": "我怀孕 5 个月了，能吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

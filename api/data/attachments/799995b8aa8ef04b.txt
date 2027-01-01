@@ -1,0 +1,5 @@
+21:11:29 I → POST /assistant/chat    200   2552ms
+21:11:29 I · AI    问「鸡胸肉怎么做才好吃」  → 鸡胸肉好吃的关键是别让它变柴，核心就三点：控制火候、锁住水分、提前入味。 最省事的做法是腌制后快熟。切片或切条，用少量生抽、料酒、黑胡椒、蒜末抓匀，加一小勺淀粉和几滴油抓一下，静置 15 分钟，再下锅…
+21:11:29 I → DELETE /assistant/conversations/3477 200      6ms
+21:11:29 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3477,) | affected=2 | 1.2ms
+21:11:29 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3477,) | affected=1 | 0.7ms

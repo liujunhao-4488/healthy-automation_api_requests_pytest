@@ -1,0 +1,5 @@
+21:11:39 I → POST /assistant/chat    200   2101ms
+21:11:39 I · AI    问「我想换个口味，有什么建议」  → 换个口味可以从「换蛋白源、换主食、换调味风格」三个方向入手，不用大改结构。 蛋白源方面，如果平时以鸡胸肉、鸡蛋为主，可以轮换到鱼虾（清蒸鲈鱼、白灼虾）、瘦牛肉、豆腐豆制品、去皮鸭肉，口感差别大且蛋白质…
+21:11:39 I → DELETE /assistant/conversations/3482 200      6ms
+21:11:39 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3482,) | affected=2 | 1.0ms
+21:11:39 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3482,) | affected=1 | 0.9ms

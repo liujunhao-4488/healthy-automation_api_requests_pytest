@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1950 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:44 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:42",
+      "id": 7589,
+      "text": "每天喝多少水合适"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:44",
+      "ragUsed": false,
+      "id": 7590,
+      "text": "一般成年人每天饮水约1500～1700毫升（中国居民膳食指南的推荐量），大致相当于7～8杯水。这是\"喝进去的水\"，不包括食物中的水分；如果算上饭菜、汤、水果里的水，全天总摄入水量通常在2000毫升以上。\n\n实际需要量因人而异，可以这样调整：\n\n- 出汗多、运动量大、天气炎热或空气干燥时，要相应多喝；运动后可按每丢失1公斤体重补1～1.5升来估。\n- 发热、腹泻、呕吐时会额外丢失水分，需要增加饮水，严重时还要补充电解质。\n- 心衰、肾功能不全、肝硬化腹水等需要限水的疾病，饮水量要遵医嘱，不能套用上面的通用量。\n\n判断喝得够不够，最实用的办法是看尿色：淡黄色、清亮说明基本充足；深黄或明显偏少提示需要补水。口渴感出现时身体其实已经轻度缺水，所以最好少量多次、主动喝，不要一次猛灌。\n\n白开水是最优选择，淡茶、无糖饮品也可以；含糖饮料、果汁不宜用来替代饮水。晨起一杯、餐间补水、睡前少量，是比较容易坚持的节奏。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3575,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一般成年人每天饮水约1500～1700毫升（中国居民膳食指南的推荐量），大致相当于7～8杯水。这是\"喝进去的水\"，不包括食物中的水分；如果算上饭菜、汤、水果里的水，全天总摄入水量通常在2000毫升以上。  实际需要量因人而异，可以这样调整…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:13:44.685780849",
+      "createTime": "2027-01-01T21:13:42",
+      "updateTime": "2027-01-01T21:13:42",
+      "id": 3575,
+      "title": "每天喝多少水合适"
+    }
+  },
+  "message": "发送消息成功"
+}

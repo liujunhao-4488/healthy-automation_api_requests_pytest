@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1724 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:41 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:39",
+      "id": 7323,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:41",
+      "ragUsed": false,
+      "id": 7324,
+      "text": "能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你的尿酸或肾脏情况。\n\n如果你对虾蟹等甲壳类不过敏、平时吃海鲜没有不适，那海虾是可以吃的，它属于高蛋白、低脂肪的食材，每 100 克虾肉大约 90～100 千卡，蛋白质约 18～20 克，还含硒、锌、维生素 B12。建议清蒸、白灼或少油快炒，每天水产类总量控制在 40～75 克（生重）左右，一次吃 6～10 只中等大小的虾比较合适；虾头、虾黄胆固醇和嘌呤相对高，可以少吃。\n\n需要留意的情况：有海鲜过敏史的人应完全避免，虾是常见过敏原；痛风或高尿酸人群在急性发作期最好不吃，缓解期可少量吃并注意当天其他高嘌呤食物要减少；肾功能不全者需要按医生给的蛋白质总量来安排。\n\n如果你不确定自己属于哪种情况，或者正在服药、处于孕期哺乳期，具体请以医生的诊断和建议为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3447,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要看两点：你有没有海鲜过敏，以及你的尿酸或肾脏情况。  如果你对虾蟹等甲壳类不过敏、平时吃海鲜没有不适，那海虾是可以吃的，它属于高蛋白、低脂肪的食材，每 100 克虾肉大约 90～100 千卡，蛋白质约 18～20 克，还…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:41.43287335",
+      "createTime": "2027-01-01T21:10:39",
+      "updateTime": "2027-01-01T21:10:39",
+      "id": 3447,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}

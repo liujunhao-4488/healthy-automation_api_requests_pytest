@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1090 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:25 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:24",
+      "id": 7377,
+      "text": "刚吃了碗牛肉面"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:25",
+      "ragUsed": false,
+      "id": 7378,
+      "text": "一碗牛肉面作为一餐是可以的，关键看汤和面的量。牛肉面通常碳水偏多、蛋白质中等，主要问题是汤里的钠和油偏高，蔬菜往往不足。\n\n如果想让它更均衡，可以这样调整：面吃七八分饱、汤少喝或不喝；加一份青菜或凉拌菜补膳食纤维；牛肉选瘦一点的部位，不要额外加辣油和卤汁。这样一顿的热量大致在 500～700 千卡之间，具体取决于面量和汤油。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3474,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一碗牛肉面作为一餐是可以的，关键看汤和面的量。牛肉面通常碳水偏多、蛋白质中等，主要问题是汤里的钠和油偏高，蔬菜往往不足。  如果想让它更均衡，可以这样调整：面吃七八分饱、汤少喝或不喝；加一份青菜或凉拌菜补膳食纤维；牛肉选瘦一点的部位，不要…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:25.131891433",
+      "createTime": "2027-01-01T21:11:24",
+      "updateTime": "2027-01-01T21:11:24",
+      "id": 3474,
+      "title": "刚吃了碗牛肉面"
+    }
+  },
+  "message": "发送消息成功"
+}

@@ -1,0 +1,2 @@
+21:09:47 I → GET  /user/profile      200      5ms
+21:09:47 I → GET  /admin/overview    200     42ms

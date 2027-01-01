@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1513 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:13:30 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:13:28",
+      "id": 7569,
+      "text": "一天只吃一顿饭能不能达到这个速度？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:13:30",
+      "ragUsed": false,
+      "id": 7570,
+      "text": "一天只吃一顿饭，短期内体重数字可能掉得很快，但很难稳定达到每周 2 斤的“健康速度”，而且掉的多半不是脂肪。\n\n原因是：一天一顿很难在单餐里吃够全天所需的蛋白质、蔬菜和微量营养素，实际摄入往往远低于基础代谢，前一两周掉秤快主要是水分和糖原流失，之后代谢适应、饥饿感增强，容易出现暴食反弹。长期这样还可能带来肌肉流失、乏力、低血糖、胆结石风险上升、女性月经紊乱等问题，对有血糖问题的人风险更高。\n\n所以不建议用这种方式追求速度。想接近每周 2 斤的上限，更稳妥的是三餐规律、控制精制主食和油脂、保证蛋白质，再配合运动，而不是把进食压缩到一顿。如果你有糖尿病、胃病或其他基础病，具体方案请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3565,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一天只吃一顿饭，短期内体重数字可能掉得很快，但很难稳定达到每周 2 斤的“健康速度”，而且掉的多半不是脂肪。  原因是：一天一顿很难在单餐里吃够全天所需的蛋白质、蔬菜和微量营养素，实际摄入往往远低于基础代谢，前一两周掉秤快主要是水分和糖原…",
+      "messageCount": 6,
+      "lastMessageAt": "2027-01-01T21:13:30.157786799",
+      "createTime": "2027-01-01T21:13:24",
+      "updateTime": "2027-01-01T21:13:24",
+      "id": 3565,
+      "title": "健康的减重速度是每周多少..."
+    }
+  },
+  "message": "发送消息成功"
+}

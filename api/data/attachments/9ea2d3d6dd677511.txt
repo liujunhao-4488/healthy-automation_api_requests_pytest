@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1747 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:19 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:17",
+      "id": 7365,
+      "text": "我该吃多少鸡胸肉"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:11:19",
+      "ragUsed": false,
+      "id": 7366,
+      "text": "一次吃 100～150g 生重鸡胸肉比较合适，大约能提供 22～33g 蛋白质，热量在 110～165kcal 左右。\n\n你 25 岁、身高 175.5cm、体重 70.2kg，BMI 22.8，属于正常范围，基础代谢约 1729kcal，中度活动水平下每日总消耗大概在 2500～2700kcal。按这个量，每天蛋白质建议在 1.2～1.6g/kg，即 85～110g 左右，鸡胸肉作为其中一部分，单餐 100～150g 正好能贡献一餐所需的三分之一到一半，又不会挤占主食和蔬菜的空间。\n\n如果这顿是训练后或主餐，可以取 150g；如果是配菜或加餐，100g 就够。烹饪上建议水煮、蒸、烤或少油煎，避免油炸和重酱汁，这样能更好地控制油脂和钠。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3468,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "一次吃 100～150g 生重鸡胸肉比较合适，大约能提供 22～33g 蛋白质，热量在 110～165kcal 左右。  你 25 岁、身高 175.5cm、体重 70.2kg，BMI 22.8，属于正常范围，基础代谢约 1729kcal…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:19.02838539",
+      "createTime": "2027-01-01T21:11:17",
+      "updateTime": "2027-01-01T21:11:17",
+      "id": 3468,
+      "title": "我该吃多少鸡胸肉"
+    }
+  },
+  "message": "发送消息成功"
+}

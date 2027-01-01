@@ -1,0 +1,5 @@
+21:11:49 I → POST /assistant/chat    200   2223ms
+21:11:49 I · AI    问「我不吃香菜，有什么能换成它」  → 香菜在菜里主要提供的是清新的香气和一点提味作用，换成别的食材完全可以，看你想要哪种效果： 想要类似的清香气，可以用小葱、香葱或蒜苗，切碎后起锅前撒进去，气味方向最接近；芹菜叶、茴香也有类似的草本清香，…
+21:11:49 I → DELETE /assistant/conversations/3490 200     15ms
+21:11:49 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3490,) | affected=2 | 0.9ms
+21:11:49 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3490,) | affected=1 | 0.7ms

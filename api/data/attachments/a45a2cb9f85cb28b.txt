@@ -1,0 +1,5 @@
+21:13:01 I → POST /assistant/chat    200   2206ms
+21:13:01 I · AI    问「我怀孕 5 个月了，能吃三文鱼刺身吗？」  → 不建议吃三文鱼刺身。 孕期（包括孕中期）生食海鱼存在两个主要风险：一是寄生虫（如异尖线虫）和致病菌（如李斯特菌、弧菌）感染，孕妇感染后可能引起发热、腹泻，严重时会影响胎儿；二是生鱼中可能含有甲基汞等污…
+21:13:01 I → DELETE /assistant/conversations/3552 200      4ms
+21:13:01 W ! WRITE DELETE FROM `assistant_message` WHERE `conversation_id` IN (%s) | args=(3552,) | affected=2 | 1.0ms
+21:13:01 W ! WRITE DELETE FROM `assistant_conversation` WHERE `id` IN (%s) | args=(3552,) | affected=1 | 1.1ms

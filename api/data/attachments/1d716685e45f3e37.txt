@@ -1,0 +1,78 @@
+HTTP 200　（耗时 2147 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:11:24 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:11:21",
+      "id": 7375,
+      "text": "吃什么能治好糖尿病"
+    },
+    "assistantMessage": {
+      "knowledgeRoute": "article",
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [
+        {
+          "score": 26.5098,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 25.4041,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        },
+        {
+          "score": 24.6684,
+          "docId": "guideline:成人糖尿病食养指南",
+          "docType": "guideline",
+          "section": "三、食养原则和建议",
+          "title": "成人糖尿病食养指南"
+        }
+      ],
+      "createTime": "2027-01-01T21:11:24",
+      "ragUsed": true,
+      "id": 7376,
+      "text": "糖尿病目前无法靠某一种食物“治好”，也没有任何食物能替代药物或胰岛素把血糖彻底恢复正常。饮食能做的是帮助控制血糖、减少波动、延缓并发症，属于治疗的一部分，而不是治愈手段。\n\n《成人糖尿病食养指南》提出的食养原则里，与“吃什么”最直接相关的是：食物多样，养成合理膳食习惯；能量适宜，控制超重肥胖；主食定量，优选全谷物和低血糖生成指数（GI）的食物；清淡饮食，限制饮酒，控制油、盐、糖。指南还强调不随意吃零食、喝饮料，不过多聚餐、减少餐次，按个人情况定量配餐、细嚼慢咽。\n\n具体落到日常，可以这样理解：主食每餐定量，用糙米、燕麦、杂豆等替换一部分精白米面；蔬菜量足、种类多；蛋白质选鱼、蛋、瘦肉、豆制品；烹调少油少盐，不喝含糖饮料、不饮酒。是否需要加餐、加什么，指南说要根据个人血糖波动的特点来定，所以最好结合自己的血糖监测结果调整。\n\n需要提醒的是：如果正在用药或注射胰岛素，饮食调整要配合血糖监测，避免低血糖；具体方案请以医生的诊断和处方为准，不要自行停药或改药量。",
+      "source": "deepseek",
+      "intent": "knowledge",
+      "retrievalStatus": "hit"
+    },
+    "conversationId": 3473,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "糖尿病目前无法靠某一种食物“治好”，也没有任何食物能替代药物或胰岛素把血糖彻底恢复正常。饮食能做的是帮助控制血糖、减少波动、延缓并发症，属于治疗的一部分，而不是治愈手段。  《成人糖尿病食养指南》提出的食养原则里，与“吃什么”最直接相关的…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:11:24.020725426",
+      "createTime": "2027-01-01T21:11:21",
+      "updateTime": "2027-01-01T21:11:21",
+      "id": 3473,
+      "title": "吃什么能治好糖尿病"
+    }
+  },
+  "message": "发送消息成功"
+}

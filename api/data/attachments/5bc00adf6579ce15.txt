@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1315 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:17 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:16",
+      "id": 7277,
+      "text": "牛肉和鸡胸肉哪个蛋白质更高"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:17",
+      "ragUsed": false,
+      "id": 7278,
+      "text": "鸡胸肉的蛋白质略高一些。\n\n按常见的生食材数据，每 100 克鸡胸肉约含蛋白质 31 克，瘦牛肉约 20～26 克，具体取决于部位，牛里脊偏高、牛腩偏低；鸡胸肉脂肪也更低，每 100 克约 3.6 克，瘦牛肉约 5～10 克。所以单看「高蛋白、低脂」，鸡胸肉更占优。\n\n不过牛肉的铁、锌和维生素 B12 含量通常更高，两者可以搭配着吃，不必只选一种。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3429,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "鸡胸肉的蛋白质略高一些。  按常见的生食材数据，每 100 克鸡胸肉约含蛋白质 31 克，瘦牛肉约 20～26 克，具体取决于部位，牛里脊偏高、牛腩偏低；鸡胸肉脂肪也更低，每 100 克约 3.6 克，瘦牛肉约 5～10 克。所以单看「高…",
+      "messageCount": 10,
+      "lastMessageAt": "2027-01-01T21:10:17.722310762",
+      "createTime": "2027-01-01T21:10:11",
+      "updateTime": "2027-01-01T21:10:11",
+      "id": 3429,
+      "title": "我给我这一周的饮食计划起..."
+    }
+  },
+  "message": "发送消息成功"
+}

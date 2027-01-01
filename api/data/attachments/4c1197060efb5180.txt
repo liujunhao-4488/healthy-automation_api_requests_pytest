@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1468 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:25 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:24",
+      "id": 7287,
+      "text": "那个换成别的可以吗？"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:25",
+      "ragUsed": false,
+      "id": 7288,
+      "text": "可以，鸡胸肉不是必须的，等量替换就行。\n\n按蛋白质含量大致对应：虾仁、鱼（鲈鱼、鳕鱼、龙利鱼）、瘦牛肉、去皮鸡腿肉、鸡蛋、豆腐、豆干都可以。换算上，100克生鸡胸肉约含22克蛋白质，大致相当于120克虾仁或鱼肉、110克瘦牛肉、3个鸡蛋、200克北豆腐。\n\n注意两点：一是选低脂的品种和部位，比如去皮鸡腿、瘦牛肉，别用五花肉、肥牛；二是烹调方式跟着换，鱼虾清蒸水煮、牛肉少油快炒，别因为换食材就换成红烧、油炸。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3430,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "可以，鸡胸肉不是必须的，等量替换就行。  按蛋白质含量大致对应：虾仁、鱼（鲈鱼、鳕鱼、龙利鱼）、瘦牛肉、去皮鸡腿肉、鸡蛋、豆腐、豆干都可以。换算上，100克生鸡胸肉约含22克蛋白质，大致相当于120克虾仁或鱼肉、110克瘦牛肉、3个鸡蛋、…",
+      "messageCount": 4,
+      "lastMessageAt": "2027-01-01T21:10:25.78203387",
+      "createTime": "2027-01-01T21:10:22",
+      "updateTime": "2027-01-01T21:10:22",
+      "id": 3430,
+      "title": "我最近在减脂，中午一般吃..."
+    }
+  },
+  "message": "发送消息成功"
+}

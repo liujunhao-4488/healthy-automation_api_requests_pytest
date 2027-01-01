@@ -1,0 +1,55 @@
+HTTP 200　（耗时 2623 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:10:37 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:10:34",
+      "id": 7317,
+      "text": "我想换个口味，有什么建议"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:10:37",
+      "ragUsed": false,
+      "id": 7318,
+      "text": "换个口味可以从三个方向入手，看你更想换哪一种：\n\n一是换蛋白质来源。如果平时以鸡胸肉、鸡蛋为主，可以换成鱼虾（清蒸鲈鱼、白灼虾）、瘦牛肉、豆腐豆制品或低脂奶制品，口感和风味差别大，蛋白质质量也都不错。\n\n二是换主食和做法。白米饭吃腻了可以换成杂粮饭、荞麦面、玉米、红薯、燕麦，或者把米饭做成炒饭、焖饭、拌饭，同样分量下饱腹感更强、升糖更平缓。\n\n三是换调味风格。用柠檬、香草、蒜、姜、醋、少量辣椒、咖喱粉、黑胡椒来替代重油重盐的做法，比如柠檬香草烤鱼、番茄炖牛肉、蒜香蒸鸡腿、泰式凉拌鸡丝，口味变化明显但油盐不会超标。\n\n以你的情况（25岁男性、BMI约22.8、中度活动、无慢病），每天大致需要2200–2400千卡，蛋白质可以按每公斤体重1.2–1.6克安排，也就是每天85–110克左右。上面这些替换基本都能在这个框架内自由组合，不用刻意算得太细。\n\n如果你告诉我平时常吃的几样菜，或者有没有不吃的食材，我可以直接给你配一份换口味的一周菜单。",
+      "source": "deepseek",
+      "intent": "advice",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3444,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "换个口味可以从三个方向入手，看你更想换哪一种：  一是换蛋白质来源。如果平时以鸡胸肉、鸡蛋为主，可以换成鱼虾（清蒸鲈鱼、白灼虾）、瘦牛肉、豆腐豆制品或低脂奶制品，口感和风味差别大，蛋白质质量也都不错。  二是换主食和做法。白米饭吃腻了可以…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:10:37.611021321",
+      "createTime": "2027-01-01T21:10:34",
+      "updateTime": "2027-01-01T21:10:34",
+      "id": 3444,
+      "title": "我想换个口味，有什么建议"
+    }
+  },
+  "message": "发送消息成功"
+}

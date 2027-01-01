@@ -1,0 +1,55 @@
+HTTP 200　（耗时 1878 ms）
+
+【响应头】
+Vary: Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Fri, 01 Jan 2027 21:12:36 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+
+【响应体】
+{
+  "code": 200,
+  "data": {
+    "userMessage": {
+      "role": "user",
+      "cards": [],
+      "messageType": "text",
+      "createTime": "2027-01-01T21:12:34",
+      "id": 7497,
+      "text": "我能吃海虾吗"
+    },
+    "assistantMessage": {
+      "role": "assistant",
+      "cards": [],
+      "messageType": "text",
+      "sources": [],
+      "createTime": "2027-01-01T21:12:36",
+      "ragUsed": false,
+      "id": 7498,
+      "text": "能不能吃海虾，主要取决于两点：你有没有海鲜过敏，以及你的身体状况（比如痛风、高尿酸、肾病等）。\n\n如果对虾蟹类过敏，或者以前吃虾出现过皮疹、瘙痒、嘴唇肿、呼吸困难等反应，就不建议吃，这类过敏反应可能很严重，需要严格回避。如果没有过敏史，健康人适量吃海虾是没问题的，它是优质蛋白，脂肪低，还含锌、硒、虾青素等。\n\n有几种情况需要留意：痛风或高尿酸人群，海虾属于中高嘌呤食物，急性发作期应避免，缓解期可少量吃，同时注意当天其他高嘌呤食物要减少；肾功能不全者需要控制蛋白质总量，吃之前最好和医生确认份量；孕妇、婴幼儿吃虾要彻底煮熟，避免生食或半生。\n\n做法上，清蒸、白灼比油炸、重口味爆炒更合适，能少油少盐。第一次吃或不确定是否过敏时，先少量尝试，观察有无不适。如果你有具体的疾病或正在服药，具体请以医生的诊断和处方为准。",
+      "source": "deepseek",
+      "intent": "chat",
+      "retrievalStatus": "not_attempted"
+    },
+    "conversationId": 3534,
+    "contextMessage": null,
+    "conversation": {
+      "summary": "能不能吃海虾，主要取决于两点：你有没有海鲜过敏，以及你的身体状况（比如痛风、高尿酸、肾病等）。  如果对虾蟹类过敏，或者以前吃虾出现过皮疹、瘙痒、嘴唇肿、呼吸困难等反应，就不建议吃，这类过敏反应可能很严重，需要严格回避。如果没有过敏史，健…",
+      "messageCount": 2,
+      "lastMessageAt": "2027-01-01T21:12:36.564027835",
+      "createTime": "2027-01-01T21:12:34",
+      "updateTime": "2027-01-01T21:12:34",
+      "id": 3534,
+      "title": "我能吃海虾吗"
+    }
+  },
+  "message": "发送消息成功"
+}
